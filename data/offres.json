@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "derniere_maj": "2026-11-28T13:49:28+00:00",
+ "derniere_maj": "2026-11-29T13:55:44+00:00",
  "canal": "API France Travail — Offres d'emploi v2",
  "requete": "community manager",
  "code_rome": "E1101",
@@ -11,8 +11,8 @@
     "codeROME": "E1101"
    },
    "ok": true,
-   "recuperees": 72,
-   "total_api": 72
+   "recuperees": 71,
+   "total_api": 71
   },
   {
    "label": "mots-clés « community manager »",
@@ -20,11 +20,11 @@
     "motsCles": "community manager"
    },
    "ok": true,
-   "recuperees": 118,
-   "total_api": 118
+   "recuperees": 114,
+   "total_api": 114
   }
  ],
- "nombre_offres": 118,
+ "nombre_offres": 114,
  "offres": [
   {
    "id": "216ZCJH",
@@ -60,6 +60,38 @@
    "date_publication": "2026-11-28",
    "date_actualisation": "2026-11-28",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216ZCJH",
+   "requetes": [
+    "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9310560",
+   "intitule": "Community Manager et Content Creator (H/F)",
+   "entreprise": "Entreprise non précisée",
+   "lieu": "59 - Villeneuve-d'Ascq",
+   "departement": "59",
+   "code_postal": "59491",
+   "contrat": "CDI",
+   "type_contrat": "CDI",
+   "nature_contrat": "Contrat travail",
+   "alternance": false,
+   "duree_travail": null,
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "4 An(s)",
+   "qualification": null,
+   "secteur": null,
+   "naf": null,
+   "rome_code": "E1101",
+   "rome_libelle": "Community manager",
+   "appellation": "Community manager",
+   "competences": [],
+   "qualites": [],
+   "description": "Qui sommes-nous ?\n\nNée à Lille en 2004, CLUB CAFÉ est aujourd'hui le 3e acteur du marché français du coffee shop. Avec plus de 55 établissements, notre enseigne poursuit activement son développement et nourrit de belles ambitions pour les années à venir.\n\nNotre univers associe gourmandise, convivialité et créativité autour d'une identité de marque affirmée.\n\nVotre mission\n\nNous recherchons un(e) Community Manager & Content Creator créatif(ve), autonome et opérationnel(le), capable de faire vivre notre marque sur les réseaux sociaux et de produire ses propres contenus.\n\nVéritable ambassadeur(rice) de l'univers CLUB CAFÉ, vous aurez pour objectif de développer notre visibilité, notre communauté et l'attractivité de nos boutiques.\n\nVos principales missions\n\n* Gérer et développer nos comptes Instagram, TikTok et Facebook.\n* Définir la ligne éditoriale et construire le calendrier de publication.\n* Imaginer et réaliser des contenus photo et vidéo : prises de vues, mise en scène des produits, Reels, stories et montage vidéo.\n* Organiser et réaliser des tournages en boutique et au siège.\n* Animer les communautés et développer l'engagement.\n* Mettre en avant les nouveautés produits, les temps forts commerciaux et les ouvertures de boutiques.\n* Créer des contenus destinés à accompagner et valoriser notre réseau de franchisés.\n* Suivre les performances et proposer des axes d'amélioration.\n\nLe profil recherché\n\n* Formation en communication, marketing digital ou création de contenus.\n* Expérience de 4 à 7 ans sur un poste similaire.\n* Excellente maîtrise des réseaux sociaux et de leurs codes.\n* Très bonnes compétences en photographie, vidéo et montage.\n* Créativité, sens esthétique et excellentes qualités rédactionnelles.\n* Autonomie, organisation, réactivité et force de proposition.\n* Une sensibilité aux univers food, coffee shop, restauration ou retail sera appréciée.\n\nLes petits plus qui feront la différence\n\n* Pilotage de production créative : organisation et coordination de productions de contenus et de supports de communication.\n* Publicité digitale : gestion et optimisation de campagnes sponsorisées (Meta Ads, TikTok Ads.).\n* Marketing d'influence : identification de créateurs, partenariats et coordination de campagnes d'influence.\n\nCes compétences constituent de véritables atouts, sans être des prérequis indispensables.\n\nPourquoi rejoindre CLUB CAFÉ ?\n\n* Intégrer une enseigne reconnue et en pleine croissance.\n* Participer activement au développement et au rayonnement d'une marque ambitieuse.\n* Évoluer dans un univers gourmand, riche en opportunités créatives.\n* Bénéficier d'une réelle autonomie et pouvoir concrétiser ses idées.\n* Rejoindre une entreprise dynamique, à taille humaine, avec de beaux projets de développement.\n\nVous aimez les réseaux sociaux, la création de contenus et les marques qui ont de l'ambition ? Vous souhaitez mettre votre créativité au service d'une enseigne en plein développement ?\n\nRejoignez l'aventure CLUB CAFÉ !\n\nRémunération : 28 000,00€ à 38 000,00€ par an\n\nLieu du poste : Télétravail hybride (Villeneuve-d'Ascq (59))",
+   "date_publication": "2026-11-28",
+   "date_actualisation": "2026-11-28",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9310560",
    "requetes": [
     "code ROME E1101",
     "mots-clés « community manager »"
@@ -280,7 +312,7 @@
    "qualites": [],
    "description": "REJOIGNEZ UNE AGENCE EN PLEINE CROISSANCE !\n\nVous aimez la gastronomie, les belles maisons, les restaurants, les chefs et l'hôtellerie haut de gamme ?\n\nVous avez le sens de l'image, une vraie sensibilité esthétique et aimez raconter des histoires à travers les réseaux sociaux ?\n\nVous savez qu'un compte Instagram ne se résume pas à publier du contenu : il s'agit de construire un univers, de retranscrire l'identité d'une maison et de créer une véritable expérience de marque.\n\nAlors, vous êtes peut-être notre prochain-e Social Media Manager !\n\nChez Culinary Agency, nous sommes spécialisés dans la communication digitale des acteurs de la gastronomie et de l'Hospitality. Nous accompagnons des restaurants, chefs, hôtels et marques dans le développement de leur image et de leur présence sur les réseaux sociaux.\n\nDans le cadre de notre croissance et du développement de notre portefeuille clients, nous recrutons un-e Social Media Manager en CDI pour renforcer notre équipe.\n\nVOS MISSIONS\n\nEn lien direct avec les clients, notre directrice stratégique et opérationnelle et nos équipes de création de contenu, vous prenez en main la gestion quotidienne des réseaux sociaux de votre portefeuille.\n\nVous serez responsable d'environ 7 à 8 comptes clients, avec pour objectif de développer leur visibilité, leur engagement et la cohérence de leur image de marque.\n\nVos missions s'articuleront autour de trois grands axes :\n\n1\\. STRATÉGIE ÉDITORIALE & IDENTITÉ DE MARQUE\n\n* Participer à la définition des identités visuelles des nouveaux clients sur les réseaux sociaux.\n* Construire des calendriers éditoriaux mensuels adaptés à chaque établissement ou marque.\n* Comprendre et retranscrire les codes, le positionnement et l'univers de chaque client.\n* Imaginer des prises de parole et des storytelling cohérents avec l'identité de chaque maison.\n\n2\\. CRÉATION DE CONTENU & GESTION INSTAGRAM\n\n* Créer des stories et carrousels visuellement soignés.\n* Monter des stories vidéo et adapter les contenus aux différents formats Instagram.\n* Rédiger des captions engageantes, avec une attention particulière portée au ton et à l'identité de chaque client.\n* Programmer et diffuser les publications aux moments et dans les conditions les plus pertinents.\n* Veiller à la bonne exploitation des contenus produits par nos équipes de création (photos, vidéos et Reels).\n\n3\\. ANIMATION & PERFORMANCE\n\n* Assurer la modération des comptes : réponses aux commentaires et aux messages privés.\n* Veiller à la cohérence et à la qualité des publications.\n* Suivre les tendances Social Media, Instagram, Food et Hospitality.\n* Identifier les nouveaux formats et les opportunités permettant d'améliorer la visibilité et les performances des comptes.\n\nVOTRE RYTHME DE PRODUCTION\n\nVous évoluerez sur un portefeuille de 7 à 8 clients, avec un rythme pouvant aller jusqu'à :\n\n4 stories par semaine et par client.\n\n1 carrousel par semaine et par client.\n\n4 Reels diffusés par semaine et par client.\n\nVous travaillerez en coordination avec nos équipes de création de contenu, qui vous accompagneront dans la production des contenus photo et vidéo.\n\nVous serez accompagné-e à votre arrivée par notre directrice des opérations et une Social Media Manager senior. L'objectif : vous permettre de prendre progressivement vos marques et de gérer votre portefeuille en autonomie.\n\nLE PROFIL QUE NOUS RECHERCHONS\n\nNous recherchons une personne ayant déjà une première expérience professionnelle en Social Media Management.\n\nUne expérience dans la restauration, la gastronomie, l'hôtellerie ou l'Hospitality sera particulièrement appréciée.\n\nDeux critères sont indispensables pour ce poste :\n\n1\\. Vous avez déjà géré plusieurs comptes Social Media simultanément.\n\nVous avez une expérience concrète de la gestion de plusieurs comptes clients en parallèle. Vous savez jongler entre différents univers, respecter des calendriers éditoriaux et adapter votre communication à chaque marque.\n\nUne première expérience en agence ou dans un environnement multi-clients est particulièrement pertinente.\n\n2\\. Vous avez un véritable intérêt pour la gastronomie et les univers haut de gamme.\n\nRestaurants, chefs, belles maisons, hôtels, expériences gastronomiques. Ces univers vous attirent sincèrement.\n\nVous n'avez pas nécessairement besoin d'y avoir travaillé, mais vous devez avoir envie de les découvrir, d'en comprendre les codes et de savoir les mettre en valeur.\n\nAu-delà de ces deux indispensables, vous êtes une personne qui :\n\n* Possède un véritable œil esthétique et une forte sensibilité à l'image.\n* Maîtrise les codes d'Instagram et des formats courts.\n* Aime créer des contenus visuels et monter des vidéos.\n* Possède de bonnes capacités rédactionnelles et une orthographe irréprochable.\n* Est curieuse, créative et attentive aux tendances Social Media.\n* Fait preuve de rigueur, d'organisation et d'une grande attention aux détails.\n* Sait gérer plusieurs projets et priorités en simultané.\n* Est autonome, réactive et apprécie le t...",
    "date_publication": "2026-11-27",
-   "date_actualisation": "2026-11-28",
+   "date_actualisation": "2026-11-29",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9228597",
    "requetes": [
     "mots-clés « community manager »"
@@ -345,7 +377,7 @@
    "qualites": [],
    "description": "Rattaché(e) à la Direction, vous aurez pour mission principale de développer la présence en ligne de notre structure et d'animer notre communauté. Vos responsabilités incluent :\nGestion des réseaux sociaux : Animation quotidienne de nos comptes (Facebook, Instagram, TikTok, etc.) et planification des publications.\nCréation de contenu : Conception de visuels attractifs, rédaction de posts engageants et réalisation de formats courts (vidéos, reels, stories) pour valoriser notre savoir-faire.\nModération : Interaction avec la communauté, réponse aux commentaires et aux messages privés, et gestion de l'e-réputation.\nVeille et analyse : Suivi des tendances du secteur de la coiffure/barbering, veille concurrentielle et analyse régulière des performances (KPIs) pour ajuster la stratégie de contenu.\n\nVous êtes passionné(e) par le digital et possédez une excellente maîtrise des codes des réseaux sociaux.\nCompétences techniques :\nExcellentes capacités rédactionnelles et orthographe irréprochable.\nMaîtrise des outils de création graphique (type Canva ou suite Adobe).\nConnaissance des outils de programmation (type Meta Business Suite).\nCapacité à analyser des statistiques simples pour mesurer l'impact des publications.\nQualités personnelles :\nCréativité et force de proposition.\nAutonomie et rigueur dans l'organisation.\nRéactivité et sens de l'écoute.\nModalités pratiques",
    "date_publication": "2026-11-26",
-   "date_actualisation": "2026-11-26",
+   "date_actualisation": "2026-11-28",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XSBY",
    "requetes": [
     "code ROME E1101",
@@ -700,38 +732,6 @@
    ]
   },
   {
-   "id": "9187280",
-   "intitule": "Animateur H/F",
-   "entreprise": "Entreprise non précisée",
-   "lieu": "75 - Paris",
-   "departement": "75",
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Débutant accepté",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Webmaster animateur / Webmaster animatrice",
-   "competences": [],
-   "qualites": [],
-   "description": "À propos de l'entreprise\nLes Petites Flèches sont des bars à fléchettes connectées qui proposent de la location de cible de fléchettes à l'heure, ainsi qu'une offre de boisson et restauration. 3 bars existent à Paris, situés à Pigalle, Parmentier et Strasbourg-Saint-Denis.\n\nÀ propos du poste\nEn tant qu'animateur.ice, vous accompagnez vous encadrerez des tournois de fléchettes.\n\nResponsabilités\n\n* Préparation de tournois de fléchettes : mise en place des tableaux, création des équipes et préparation des jeux.\n* Animation : explication des jeux, coordination des équipes, dynamisme et engouement\n* Coordination : mettre à l'aise les clients, leur montrer les différents endroits pour poser leurs affaires, aider à débarrasser les verres, être disponible pour toute question\n* Échanger avec les collègues au bar sur les besoins observés afin d'assurer un accompagnement cohérent.\n\nProfil recherché\n\nCompétences requises: vous aimer animer des activités, vous êtes dynamique, à l'écoute et organisé.e.\n\nContrat proposé\n\nCDI de 10h/semaine\n\nRémunération : 544,00€ par mois\n\nLangue:\n* Français (Requis)\n\nLieu du poste : En présentiel",
-   "date_publication": "2026-11-25",
-   "date_actualisation": "2026-11-25",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9187280",
-   "requetes": [
-    "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
    "id": "9187154",
    "intitule": "Manager H/F",
    "entreprise": "Entreprise non précisée",
@@ -988,7 +988,7 @@
    "qualites": [],
    "description": "Création - Community management - Photo - Vidéo\n\nCDI - Temps plein (43 h) - Annualisation des heures - Du mardi au samedi\n\nPrise de poste : début / mi-mars 2027\n\nRémunération : 2 400 - 2 550 € brut/mois + variable sur objectifs\n\nLieu : Cherbourg-en-Cotentin - bureau & établissements\n\nMaison Rivage, ce sont sept lieux de vie à Cherbourg-en-Cotentin, du centre-ville jusqu'au port : Madame, Mirage, Les Burgers de Colette, Le Vice City, Le Cartel, L'Étrille et Gambino. Et le groupe grandit : plusieurs ouvertures d'établissements sont à venir. Pour raconter tout cela, nous cherchons un profil créatif qui sera nos yeux et notre voix : sur le terrain, appareil photo en main, et sur nos réseaux, au quotidien.\n\nVOS MISSIONS\n\nRéseaux sociaux & communautés\n\n* Animer le compte Instagram du groupe et les comptes Instagram et Facebook des sept établissements\n* Construire le calendrier éditorial de chaque compte avec les responsables de lieux\n* Publier au quotidien : posts, carrousels, stories, reels\n* Répondre aux messages et commentaires, faire vivre les communautés\n* Jeux concours et campagnes sponsorisées (Meta Ads)\n\nPhoto & vidéo\n\n* Shooter et filmer sur le terrain : plats, cocktails, lieux, équipes, ambiances\n* Couvrir en live les soirées et les temps forts de nos établissements\n* Retoucher, monter et décliner les contenus pour chaque réseau\n\nProgrammation & événements\n\n* Communiquer sur la programmation : soirées DJ, afterworks, matchs, concerts, rendez-vous récurrents\n* En binôme avec le programmateur, de l'annonce à la couverture de l'événement\n\nSupports & lancements\n\n* Print & physique : menus, affiches, flyers, PLV, signalétique, goodies, cartes de visite, dans le respect des chartes de chaque lieu\n* Digital : site internet (Webflow), fiches Google My Business, newsletters\n* Suivi du studio graphique partenaire et relation avec les imprimeurs\n* Imaginer et porter la communication des prochaines ouvertures du groupe : identité de lancement, signalétique, affiches, décoration\n\nReporting\n\n* Suivre et analyser les statistiques des réseaux sociaux et du site internet, mesurer le retour de chaque action\n* Produire des reportings réguliers pour la direction\n\nVOTRE PROFIL\n\nSavoir-faire\n\n* Une formation ou une première expérience réussie en communication, création de contenus ou photo/vidéo\n* Un vrai œil de photographe : maîtrise d'un hybride plein format (le groupe est équipé d'un Sony A7 III), du flash déporté et de la lumière\n* À l'aise avec le matériel vidéo et le montage, du reel au film court\n* Maîtrise de la suite Adobe sur Mac (nous travaillons sous macOS) : Lightroom, Photoshop, Premiere Pro, Illustrator ou InDesign\n* Maîtrise ou vraie appétence pour l'IA, notamment Claude, que l'équipe utilise au quotidien : pour créer, rédiger, retoucher et gagner du temps\n* Un plus : Webflow, Canva, Meta Business Suite\n\nSavoir-être\n\n* Savoir s'adapter à la charte éditoriale de chaque établissement\n* Une culture des réseaux sociaux et des tendances (Instagram, Facebook, LinkedIn, TikTok)\n* Organisé-e et autonome : vous gérez plusieurs comptes et plusieurs lieux en parallèle\n* Un vrai tempérament créatif : vous imaginez des idées, des formats et des concepts, pas seulement leur exécution\n* Vous aimez le terrain, l'ambiance des bars et des restaurants, et l'énergie des soirées\n* Présent-e au moins un soir par semaine (jeudi, vendredi ou samedi), parfois deux selon la programmation, pour couvrir les temps forts : vous savez vous organiser en conséquence\n\nPour candidater, joignez un portfolio (photos, vidéos, comptes gérés) : c'est lui qui parlera pour vous.\n\nCE QU'ON VOUS OFFRE\n\n* Un CDI à temps plein (43 h, annualisation des heures), du mardi au samedi : vos dimanches et lundis sont à vous\n* 2 400 à 2 550 € brut par mois selon expérience, plus une part variable sur objectifs\n* Une mutuelle d'entreprise\n* Le matériel photo et vidéo fourni par le groupe\n* Une vraie liberté créative sur sept lieux aux identités fortes\n* Une équipe dynamique & soudée, dans un groupe en plein développement, avec plusieurs ouvertures à venir\n\nCOMMENT ÇA SE PASSE\n\n1\\. Vous postulez : CV et portfolio en ligne, en quelques minutes.\n\n2\\. On s'appelle : un premier échange pour faire connaissance.\n\n3\\. On se rencontre : au bureau, votre parcours, vos envies, notre façon de travailler.\n\n4\\. Mise en situation : un court shooting ou une proposition de contenus sur l'un de nos lieux.\n\nChez Maison Rivage, on recrute d'abord une personnalité : le savoir-faire, on le partage.",
    "date_publication": "2026-11-25",
-   "date_actualisation": "2026-11-28",
+   "date_actualisation": "2026-11-29",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9156179",
    "requetes": [
     "mots-clés « community manager »"
@@ -1430,37 +1430,6 @@
    ]
   },
   {
-   "id": "9090206",
-   "intitule": "Social Media Manager H/F",
-   "entreprise": "Entreprise non précisée",
-   "lieu": "75 - Paris",
-   "departement": "75",
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Débutant accepté",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1124",
-   "rome_libelle": "Social media manager - Responsable des médias sociaux",
-   "appellation": "Social media manager",
-   "competences": [],
-   "qualites": [],
-   "description": "Notre client est un groupe international dans la distribution de produits techniques basé à Paris.En tant que Social Media Manager H/F, vos missions principales seront les suivantes :\n\nDéfinir et déployer la stratégie de communication sur les réseaux sociaux afin de développer la visibilité des marques ;\nÉtablir le calendrier éditorial et organiser la publication des contenus sur les canaux retenus ;\nCréer, adapter et publier des contenus éditoriaux, visuels et vidéos adaptés aux différentes plateformes ;\nAnimer les communautés en ligne et répondre aux sollicitations afin de maintenir une relation suivie avec les audiences ;\nSuivre les tendances des réseaux sociaux et proposer des formats de contenu adaptés aux usages ;\nCoordonner les actions avec les différentes parties prenantes afin d'assurer une communication cohérente ;\nMesurer les performances des publications et des campagnes pour identifier les leviers d'amélioration ;\nProduire des reportings réguliers pour suivre l'engagement, la portée et l'évolution des communautés.\nLes conditions proposées pour ce poste sont les suivantes :\n\nContrat à durée indéterminée ;\nRémunération fixe comprise entre € et € ;\nPart variable et avantages VF, non inclus dans la rémunération fixe.\n\nSi ce poste de Social Media Manager H/F correspond à votre parcours, nous vous invitons à transmettre votre candidature.",
-   "date_publication": "2026-11-22",
-   "date_actualisation": "2026-11-22",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9090206",
-   "requetes": [
-    "mots-clés « community manager »"
-   ]
-  },
-  {
    "id": "9088981",
    "intitule": " Chef de projet MOA CRM - Déploiement ServiceNow CSM / Paris (75) - Freelance (H/F)",
    "entreprise": "Collective.work",
@@ -1712,38 +1681,6 @@
    ]
   },
   {
-   "id": "9032835",
-   "intitule": "Manager H/F",
-   "entreprise": "Entreprise non précisée",
-   "lieu": "91 - Essonne",
-   "departement": "91",
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Débutant accepté",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Community manager",
-   "competences": [],
-   "qualites": [],
-   "description": "À propos du poste\nEn tant que manager, vous coordonnez les activités de restauration et veillez à la qualité du service, à la sécurité alimentaire et à la bonne organisation de l'équipe. Vous contribuez à une expérience accueillante pour les client(e)s et à un cadre de travail efficace pour vos collègues.\n\nResponsabilités\n\n* Organisez la préparation des aliments, la cuisine et le service, en appliquant les règles de manipulation et de sécurité alimentaire.\n* Supervisez l'équipe, répartissez les tâches et accompagnez les membres dans leurs activités quotidiennes.\n* Gérez les opérations de caisse et contribuez à l'accueil et au service des client(e)s.\n* Participez aux entretiens de recrutement et soutenez la gestion de l'établissement.\n* Votre contribution: une coordination attentive aide l'équipe à servir les client(e)s avec efficacité et à maintenir des pratiques sûres.\n\nProfil recherché\n\nCompétences requises: vous mobilisez votre leadership, vos capacités de gestion d'équipe et votre sens de l'hospitalité pour encadrer les activités et offrir un service à la clientèle de qualité. Atouts appréciés: une expérience en supervision, en gestion ou en service de restauration, ainsi que des compétences en cuisine, préparation des aliments, service, bar ou café, gestion de caisse et recrutement.\n\nRémunération : 24 500,00€ à 29 000,00€ par an\n\nLieu du poste : En présentiel",
-   "date_publication": "2026-11-20",
-   "date_actualisation": "2026-11-20",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9032835",
-   "requetes": [
-    "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
    "id": "8999830",
    "intitule": "Animateur / Animatrice de communauté virtuelle (H/F)",
    "entreprise": "ETKFACT",
@@ -1804,37 +1741,6 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8993103",
    "requetes": [
     "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
-   "id": "8992297",
-   "intitule": "Social Media Manager, CDI / Freelance (H/F)",
-   "entreprise": "iara.",
-   "lieu": "75 - Paris",
-   "departement": "75",
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Expérience exigée",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1124",
-   "rome_libelle": "Social media manager - Responsable des médias sociaux",
-   "appellation": "Social media manager",
-   "competences": [],
-   "qualites": [],
-   "description": "Chez iara, on cherche un Social Media Manager quelqu'un qui pilote, structure, renforce, mais surtout fait grandir une stratégie social media déjà en place, dans un contexte de forte croissance et d'internationalisation (et ça, ça arrive très vite).\n\niara, c'est quoi ? Une app beauté unique qui mixe prise de rendez-vous et réseau social. Tu réserves des soins, tu postes tes photos, tu recommandes des pros. et tu gagnes de l'argent.\n\nTu travailleras en lien direct avec les fondateurs et tu auras déjà :\n\n* +1M d'utilisateurs\n* une ligne éditoriale qui existe\n* une vraie communauté (30 000 professionnels inscrits sur l'appli)\n* une équipe social media de 5 personnes (4 créatrices de contenu et 1 graphiste)\n\nCe qu'on cherche maintenant, c'est la personne qui va prendre tout ça et l'emmener plus loin. Nous entrons dans une nouvelle phase : structuration à grande échelle, internationalisation, influence & paid, renforcement de notre image de marque à l'international.\n\nNotre Instagram : https://www.instagram.com/iaraonthegram/\n\nVos missions\n\nTa mission\n\n1\\. Stratégie & vision\n\n* Piloter la stratégie social media globale (TikTok, Instagram).\n* Renforcer et faire grandir la ligne éditoriale existante, sans la dénaturer.\n* Garantir la cohérence de la marque dans un contexte de croissance rapide.\n* Traduire l'usage réel de l'app et les enjeux produit en contenus compréhensibles et désirables.\n\n2\\. Créativité & formats\n\n* Imaginer et faire évoluer des formats récurrents, séries, concepts.\n* Challenger l'existant, tester de nouveaux angles, sans casser l'ADN.\n* Identifier les contenus à fort potentiel (organique, influence, paid).\n* Faire le lien entre création, performance et produit.\n\n3\\. Management & coordination\n\n* Manager une équipe social media de 3 personnes (contenu & DA).\n* Donner une direction claire, des briefs solides et du feedback structurant.\n* Organiser la production, les priorités et les temps forts.\n* Mettre en place des process simples et efficaces.\n\n4\\. Croissance & internationalisation\n\n* Accompagner l'expansion internationale de iara sur les réseaux.\n* Adapter les contenus et messages selon les marchés, sans perdre l'identité.\n* Suivre les bons KPIs (engagement, watch time, mémorisation, usage).\n* Collaborer avec l'influence, les créateurs et les équipes produit / marketing.\n\nVos compétences\n\nLe profil qu'on cherche\n\n* 4+ ans d'expérience en social media / content / brand (startup, app, média ou marque).\n* Très bonne compréhension de TikTok et Instagram.\n* Capacité à penser stratégie, marque et performance ensemble.\n* Sensibilité forte à l'image sans être uniquement DA.\n* À l'aise dans des environnements rapides, mouvants et ambitieux.\n* Intérêt pour des projets à dimension internationale.\n\nDate de début : Dès que possible\n\nLocalisation : Paris/Télétravail possible\n\nType d'emploi : CDI, CDD, Freelance",
-   "date_publication": "2026-11-20",
-   "date_actualisation": "2026-11-20",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/8992297",
-   "requetes": [
     "mots-clés « community manager »"
    ]
   },
@@ -3018,7 +2924,7 @@
    "qualites": [],
    "description": "Description du poste :\n\nEn tant que Social Media & Advocacy Manager H/F, vos responsabilités consisteront à Renforcement de la présence sur les réseaux sociaux Pilotage du Owned (contenus organiques, community management, etc Développement de l'Earned (influence, advocacy, UGC, etc Optimisation de la cohérence éditoriale Gestion des différents projets avec les différentes parties prenantes (apprentie, freelance, autre équipe, etc Pilotage des agences (briefs, calendriers, etc Mise à jour de la base de données Analyse des outils de social listening (anticipation des tendances, formats, communautés, etc Mise en place d'actions correctrices Veille concurrentielle et sectorielle.\n\nLa rémunération et les avantages sur ce poste sont Un salaire fixe compris entre 55 000 € et 60 000 € brut annuel Une participation attractive Grand groupe Télétravail 2 jours par semaine Un contrat à durée indéterminée (CDI).\n\nCe poste basé à Paris offre une opportunité de contribuer à des projets stratégiques dans le secteur des FMCG. Si ce rôle correspond à vos compétences et aspirations, vous pouvez transmettre votre candidature.\n\nDescription du profil :\n\nLe profil recherché Vous êtes diplômé(e) d'une formation en marketing, communication ou équivalent Vous avez une solide expérience (5 ans minimum hors alternance) en gestion des réseaux sociaux et en advocacy Vous maîtrisez les outils d'analyse et de gestion de campagnes digitales Vous avez une excellente connaissance du secteur des FMCG Vous avez un niveau d'anglais courant Vous êtes capable de gérer plusieurs projets simultanément avec rigueur et créativité Vous êtes reconnu pour votre autonomie, prise d'initiative et drive Vous êtes à l'aise pour collaborer avec des équipes transversales et des partenaires externes.",
    "date_publication": "2026-11-06",
-   "date_actualisation": "2026-11-20",
+   "date_actualisation": "2026-11-29",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8586178",
    "requetes": [
     "mots-clés « community manager »"
@@ -3490,37 +3396,6 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/8297403",
    "requetes": [
     "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
-   "id": "8231242",
-   "intitule": "Community Manager - Social Media & Digital Expert (H/F)",
-   "entreprise": "Entreprise non précisée",
-   "lieu": "Luxembourg",
-   "departement": null,
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Expérience exigée",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1124",
-   "rome_libelle": "Social media manager - Responsable des médias sociaux",
-   "appellation": "Social media manager",
-   "competences": [],
-   "qualites": [],
-   "description": "Vous vivez les réseaux sociaux et connaissez les algorithmes mieux que votre propre fil d'actu ? Rejoignez-nous. BIONEXT recherche un(e) passionné(e) du digital, capable de transformer une actualité de laboratoire en contenu qui engage. Rattaché(e) à la Direction e et au CODIR, vous travaillerez en binôme avec notre chargée de communication et serez le/la garant(e) de notre image sur l'ensemble de nos canaux en ligne. Vos missionsStratégie digitale : définir et déployer notre ligne éditoriale sur LinkedIn, Instagram, Facebook, le site web et tout nouveau canal pertinent.Contenus & communautés : créer des posts, visuels, vidéos courtes, reels et stories ; programmer, animer et modérer les échanges. Valoriser nos ouvertures de centres, innovations es, recrutements, vie interne et partenariats.IA : intégrer les outils d'IA générative dans la création (texte, visuels, vidéo, déclinaisons multilingues) et l'automatisation, dans le respect des exigences du secteur de la .SEO : optimiser le référencement du site et des contenus, et développer notre visibilité locale via les fiches Google de nos centres.E-réputation & performance : assurer la veille, gérer les avis avec les équipes concernées, suivre les KPI et proposer des optimisations. Votre profilUn(e) vrai(e) geek des réseaux : formats, tendances, algorithmes, nouveautés. vous êtes toujours en avance.Formation en communication, marketing digital ou équivalent, avec une expérience confirmée en community management.Pratique avancée des outils d'IA et bonnes notions de SEO (Search Console, Analytics).Maîtrise des outils de création (Canva, Adobe, CapCut.), de planification et de reporting.Excellente plume en français ; anglais, allemand et/ou luxembourgeois appréciés.Créatif(ve), rigoureux(se), autonome, avec un intérêt pour la . Ce que nous proposonsUn CDI à temps plein.Un poste à forte visibilité, en lien direct avec le CODIR.La liberté d'innover au sein d'un acteur majeur de la biologie e au Luxembourg. Envoyez-nous votre candidature avec vos meilleures réalisations ou un lien vers vos comptes !",
-   "date_publication": "2026-10-24",
-   "date_actualisation": "2026-11-28",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/8231242",
-   "requetes": [
     "mots-clés « community manager »"
    ]
   },
