@@ -1,7 +1,7 @@
 {
  "meta": {
-  "date_donnees": "2026-12-07T16:35:55+00:00",
-  "date_analyse": "2026-12-07T16:36:14+00:00",
+  "date_donnees": "2026-12-08T16:09:52+00:00",
+  "date_analyse": "2026-12-08T16:10:18+00:00",
   "canal": "API France Travail — Offres d'emploi v2",
   "requetes": [
    {
@@ -10,8 +10,8 @@
      "codeROME": "E1101"
     },
     "ok": true,
-    "recuperees": 67,
-    "total_api": 67
+    "recuperees": 70,
+    "total_api": 70
    },
    {
     "label": "mots-clés « community manager »",
@@ -19,54 +19,54 @@
      "motsCles": "community manager"
     },
     "ok": true,
-    "recuperees": 117,
-    "total_api": 117
+    "recuperees": 119,
+    "total_api": 119
    }
   ],
   "code_rome": "E1101",
   "rome_libelle": "Community manager",
-  "nombre_offres": 117,
-  "offres_avec_texte": 117,
+  "nombre_offres": 119,
+  "offres_avec_texte": 119,
   "date_plus_ancienne": "2026-08-28",
-  "date_plus_recente": "2026-12-07"
+  "date_plus_recente": "2026-12-08"
  },
  "volume": {
-  "total": 117,
+  "total": 119,
   "par_requete": {
-   "code ROME E1101": 67,
-   "mots-clés « community manager »": 117
+   "code ROME E1101": 70,
+   "mots-clés « community manager »": 119
   },
   "par_mois": {
    "2026-08": 1,
    "2026-09": 1,
    "2026-10": 9,
-   "2026-11": 60,
-   "2026-12": 46
+   "2026-11": 58,
+   "2026-12": 50
   },
-  "publiees_7_jours": 49,
+  "publiees_7_jours": 50,
   "publiees_30_jours": 102
  },
  "geographie": {
   "zones": [
    {
     "zone": "Puy-de-Dôme (63)",
-    "n": 1,
-    "pct": 0.9
+    "n": 0,
+    "pct": 0.0
    },
    {
     "zone": "Auvergne-Rhône-Alpes hors Puy-de-Dôme (ou département non précisé)",
-    "n": 12,
-    "pct": 10.3
+    "n": 11,
+    "pct": 9.2
    },
    {
     "zone": "Autres régions de métropole",
-    "n": 97,
-    "pct": 82.9
+    "n": 101,
+    "pct": 84.9
    },
    {
     "zone": "Outre-mer",
     "n": 7,
-    "pct": 6.0
+    "pct": 5.9
    },
    {
     "zone": "Localisation non précisée (France entière / non renseignée)",
@@ -75,52 +75,52 @@
    }
   ],
   "clermont_ferrand": 0,
-  "puy_de_dome": 1,
+  "puy_de_dome": 0,
   "regions": [
    {
     "region": "Île-de-France",
-    "n": 51,
-    "pct": 43.6
-   },
-   {
-    "region": "Auvergne-Rhône-Alpes",
-    "n": 13,
-    "pct": 11.1
+    "n": 52,
+    "pct": 43.7
    },
    {
     "region": "Provence-Alpes-Côte d'Azur",
-    "n": 13,
-    "pct": 11.1
+    "n": 12,
+    "pct": 10.1
+   },
+   {
+    "region": "Auvergne-Rhône-Alpes",
+    "n": 11,
+    "pct": 9.2
    },
    {
     "region": "Occitanie",
     "n": 11,
-    "pct": 9.4
+    "pct": 9.2
+   },
+   {
+    "region": "Nouvelle-Aquitaine",
+    "n": 8,
+    "pct": 6.7
    },
    {
     "region": "Outre-mer",
     "n": 7,
-    "pct": 6.0
-   },
-   {
-    "region": "Nouvelle-Aquitaine",
-    "n": 6,
-    "pct": 5.1
-   },
-   {
-    "region": "Pays de la Loire",
-    "n": 5,
-    "pct": 4.3
+    "pct": 5.9
    },
    {
     "region": "Hauts-de-France",
+    "n": 5,
+    "pct": 4.2
+   },
+   {
+    "region": "Pays de la Loire",
     "n": 4,
     "pct": 3.4
    },
    {
     "region": "Bretagne",
-    "n": 2,
-    "pct": 1.7
+    "n": 3,
+    "pct": 2.5
    },
    {
     "region": "Bourgogne-Franche-Comté",
@@ -133,27 +133,36 @@
     "pct": 1.7
    },
    {
+    "region": "Grand Est",
+    "n": 1,
+    "pct": 0.8
+   },
+   {
     "region": "Corse",
     "n": 1,
-    "pct": 0.9
+    "pct": 0.8
    }
   ],
   "departements": [
    {
     "departement": "75",
-    "n": 27
-   },
-   {
-    "departement": "69",
-    "n": 9
+    "n": 28
    },
    {
     "departement": "92",
     "n": 8
    },
    {
+    "departement": "69",
+    "n": 8
+   },
+   {
     "departement": "13",
     "n": 6
+   },
+   {
+    "departement": "59",
+    "n": 5
    },
    {
     "departement": "974",
@@ -166,54 +175,50 @@
    {
     "departement": "33",
     "n": 4
-   },
-   {
-    "departement": "44",
-    "n": 4
    }
   ]
  },
  "teletravail": {
-  "mentionne": 16,
+  "mentionne": 18,
   "complet": 0,
-  "pct_mentionne": 13.7,
+  "pct_mentionne": 15.1,
   "pct_complet": 0.0
  },
  "contrats": [
   {
    "contrat": "CDI",
-   "n": 49,
-   "pct": 41.9
+   "n": 50,
+   "pct": 42.0
   },
   {
    "contrat": "Alternance",
-   "n": 42,
-   "pct": 35.9
+   "n": 41,
+   "pct": 34.5
   },
   {
    "contrat": "CDD",
-   "n": 13,
-   "pct": 11.1
+   "n": 14,
+   "pct": 11.8
   },
   {
    "contrat": "Indépendant / freelance",
-   "n": 7,
-   "pct": 6.0
+   "n": 8,
+   "pct": 6.7
   },
   {
    "contrat": "Intérim",
    "n": 3,
-   "pct": 2.6
+   "pct": 2.5
   },
   {
    "contrat": "Stage",
    "n": 3,
-   "pct": 2.6
+   "pct": 2.5
   }
  ],
  "salaires": {
-  "renseigne": 25,
-  "part_renseignee": 21.4,
+  "renseigne": 26,
+  "part_renseignee": 21.8,
   "par_contrat": {
    "CDI": {
     "n": 13,
@@ -224,12 +229,12 @@
     "q3": 2952
    },
    "CDD": {
-    "n": 8,
-    "mediane": 2342,
+    "n": 9,
+    "mediane": 2333,
     "min": 1125,
     "max": 3750,
-    "q1": 1406,
-    "q3": 2925
+    "q1": 1643,
+    "q3": 2767
    },
    "Alternance": {
     "n": 2,
@@ -251,12 +256,12 @@
    }
   },
   "hors_alternance": {
-   "n": 23,
-   "mediane": 2333,
+   "n": 24,
+   "mediane": 2292,
    "min": 1000,
    "max": 5833,
-   "q1": 1897,
-   "q3": 2905
+   "q1": 1898,
+   "q3": 2808
   },
   "repere_externe": {
    "source": "France Travail, MétierScope (fiche Community manager), 1er trimestre 2026",
@@ -269,23 +274,23 @@
  "intitules": [
   {
    "intitule": "Community manager (H/F)",
-   "n": 18,
-   "pct": 15.4
+   "n": 19,
+   "pct": 16.0
   },
   {
    "intitule": "Assistant / Assistante community manager (H/F)",
    "n": 5,
-   "pct": 4.3
+   "pct": 4.2
   },
   {
    "intitule": "Social media manager (H/F)",
    "n": 5,
-   "pct": 4.3
+   "pct": 4.2
   },
   {
    "intitule": "Manager H/F",
    "n": 3,
-   "pct": 2.6
+   "pct": 2.5
   },
   {
    "intitule": "Chef de Projet AMOA / SI Digital  - Freelance (H/F)",
@@ -323,7 +328,7 @@
    {
     "terme": "Vidéo / montage / Reels",
     "categorie": "Compétences métier",
-    "n": 54,
+    "n": 55,
     "pct": 46.2,
     "vu_en_formation": true
    },
@@ -331,217 +336,217 @@
     "terme": "Reporting / KPI / analyse",
     "categorie": "Compétences métier",
     "n": 52,
-    "pct": 44.4,
+    "pct": 43.7,
     "vu_en_formation": true
    },
    {
     "terme": "Rédaction / copywriting",
     "categorie": "Compétences métier",
     "n": 49,
-    "pct": 41.9,
+    "pct": 41.2,
     "vu_en_formation": true
    },
    {
     "terme": "Création de contenu",
     "categorie": "Compétences métier",
-    "n": 47,
-    "pct": 40.2,
+    "n": 48,
+    "pct": 40.3,
     "vu_en_formation": true
    },
    {
     "terme": "Instagram",
     "categorie": "Réseaux et plateformes",
     "n": 46,
-    "pct": 39.3,
+    "pct": 38.7,
     "vu_en_formation": true
    },
    {
     "terme": "Événementiel",
     "categorie": "Compétences métier",
-    "n": 44,
-    "pct": 37.6,
+    "n": 45,
+    "pct": 37.8,
     "vu_en_formation": true
    },
    {
     "terme": "Veille",
     "categorie": "Compétences métier",
-    "n": 42,
-    "pct": 35.9,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Créativité",
-    "categorie": "Compétences métier",
-    "n": 41,
-    "pct": 35.0,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Pack Office (Excel, PowerPoint)",
-    "categorie": "CRM, CMS et gestion",
-    "n": 40,
-    "pct": 34.2,
+    "n": 43,
+    "pct": 36.1,
     "vu_en_formation": true
    },
    {
     "terme": "Influence / partenariats",
     "categorie": "Compétences métier",
-    "n": 39,
-    "pct": 33.3,
+    "n": 41,
+    "pct": 34.5,
     "vu_en_formation": false
+   },
+   {
+    "terme": "Pack Office (Excel, PowerPoint)",
+    "categorie": "CRM, CMS et gestion",
+    "n": 40,
+    "pct": 33.6,
+    "vu_en_formation": true
    },
    {
     "terme": "TikTok",
     "categorie": "Réseaux et plateformes",
-    "n": 38,
-    "pct": 32.5,
+    "n": 39,
+    "pct": 32.8,
     "vu_en_formation": true
    },
    {
-    "terme": "Stratégie social media",
+    "terme": "Créativité",
+    "categorie": "Compétences métier",
+    "n": 38,
+    "pct": 31.9,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Calendrier / ligne éditoriale",
+    "categorie": "Compétences métier",
+    "n": 34,
+    "pct": 28.6,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Gestion de projet / coordination",
     "categorie": "Compétences métier",
     "n": 33,
-    "pct": 28.2,
+    "pct": 27.7,
     "vu_en_formation": true
    },
    {
     "terme": "Facebook",
     "categorie": "Réseaux et plateformes",
     "n": 33,
-    "pct": 28.2,
+    "pct": 27.7,
     "vu_en_formation": true
    },
    {
-    "terme": "Gestion de projet / coordination",
+    "terme": "Stratégie social media",
     "categorie": "Compétences métier",
-    "n": 32,
-    "pct": 27.4,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Calendrier / ligne éditoriale",
-    "categorie": "Compétences métier",
-    "n": 32,
-    "pct": 27.4,
+    "n": 31,
+    "pct": 26.1,
     "vu_en_formation": true
    },
    {
     "terme": "LinkedIn",
     "categorie": "Réseaux et plateformes",
-    "n": 28,
-    "pct": 23.9,
+    "n": 29,
+    "pct": 24.4,
     "vu_en_formation": true
    },
    {
     "terme": "Modération / e-réputation",
     "categorie": "Compétences métier",
-    "n": 24,
-    "pct": 20.5,
+    "n": 26,
+    "pct": 21.8,
     "vu_en_formation": true
    },
    {
     "terme": "Relation client / SAV",
     "categorie": "Compétences métier",
-    "n": 23,
-    "pct": 19.7,
+    "n": 22,
+    "pct": 18.5,
     "vu_en_formation": true
    },
    {
     "terme": "Premiere Pro / After Effects / Final Cut",
     "categorie": "Création visuelle et vidéo",
-    "n": 16,
-    "pct": 13.7,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Suite Adobe (Photoshop, Illustrator…)",
-    "categorie": "Création visuelle et vidéo",
-    "n": 14,
-    "pct": 12.0,
+    "n": 17,
+    "pct": 14.3,
     "vu_en_formation": true
    },
    {
     "terme": "Canva",
     "categorie": "Création visuelle et vidéo",
     "n": 14,
-    "pct": 12.0,
+    "pct": 11.8,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Suite Adobe (Photoshop, Illustrator…)",
+    "categorie": "Création visuelle et vidéo",
+    "n": 14,
+    "pct": 11.8,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Anglais",
+    "categorie": "Compétences métier",
+    "n": 13,
+    "pct": 10.9,
     "vu_en_formation": true
    },
    {
     "terme": "YouTube",
     "categorie": "Réseaux et plateformes",
     "n": 13,
-    "pct": 11.1,
+    "pct": 10.9,
     "vu_en_formation": true
    },
    {
     "terme": "Emailing / newsletters",
     "categorie": "Publicité et analytics",
     "n": 13,
-    "pct": 11.1,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Anglais",
-    "categorie": "Compétences métier",
-    "n": 11,
-    "pct": 9.4,
+    "pct": 10.9,
     "vu_en_formation": true
    },
    {
     "terme": "CapCut",
     "categorie": "Création visuelle et vidéo",
     "n": 10,
-    "pct": 8.5,
+    "pct": 8.4,
     "vu_en_formation": true
    },
    {
-    "terme": "Meta Business Suite",
-    "categorie": "Réseaux et plateformes",
-    "n": 9,
-    "pct": 7.7,
-    "vu_en_formation": false
-   },
-   {
-    "terme": "IA / IA générative",
-    "categorie": "IA et automatisation",
+    "terme": "Meta Ads / publicité sociale",
+    "categorie": "Publicité et analytics",
     "n": 8,
-    "pct": 6.8,
+    "pct": 6.7,
     "vu_en_formation": true
    },
    {
     "terme": "SEO",
     "categorie": "Publicité et analytics",
     "n": 7,
-    "pct": 6.0,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Meta Ads / publicité sociale",
-    "categorie": "Publicité et analytics",
-    "n": 7,
-    "pct": 6.0,
+    "pct": 5.9,
     "vu_en_formation": true
    },
    {
     "terme": "HubSpot / CRM",
     "categorie": "CRM, CMS et gestion",
-    "n": 6,
-    "pct": 5.1,
+    "n": 7,
+    "pct": 5.9,
+    "vu_en_formation": false
+   },
+   {
+    "terme": "IA / IA générative",
+    "categorie": "IA et automatisation",
+    "n": 7,
+    "pct": 5.9,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Meta Business Suite",
+    "categorie": "Réseaux et plateformes",
+    "n": 7,
+    "pct": 5.9,
     "vu_en_formation": false
    },
    {
     "terme": "Snapchat",
     "categorie": "Réseaux et plateformes",
     "n": 5,
-    "pct": 4.3,
+    "pct": 4.2,
     "vu_en_formation": true
    },
    {
     "terme": "Pinterest",
     "categorie": "Réseaux et plateformes",
     "n": 5,
-    "pct": 4.3,
+    "pct": 4.2,
     "vu_en_formation": true
    },
    {
@@ -555,56 +560,49 @@
     "terme": "Google Analytics / GA4",
     "categorie": "Publicité et analytics",
     "n": 3,
-    "pct": 2.6,
+    "pct": 2.5,
     "vu_en_formation": true
    },
    {
-    "terme": "Notion / Trello / Asana",
-    "categorie": "CRM, CMS et gestion",
-    "n": 2,
-    "pct": 1.7,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "WordPress / Shopify / CMS",
-    "categorie": "CRM, CMS et gestion",
-    "n": 2,
-    "pct": 1.7,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Automatisation / no-code",
-    "categorie": "IA et automatisation",
-    "n": 2,
-    "pct": 1.7,
+    "terme": "Figma",
+    "categorie": "Création visuelle et vidéo",
+    "n": 1,
+    "pct": 0.8,
     "vu_en_formation": true
    },
    {
     "terme": "Google Ads / SEA",
     "categorie": "Publicité et analytics",
     "n": 1,
-    "pct": 0.9,
+    "pct": 0.8,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Notion / Trello / Asana",
+    "categorie": "CRM, CMS et gestion",
+    "n": 1,
+    "pct": 0.8,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Automatisation / no-code",
+    "categorie": "IA et automatisation",
+    "n": 1,
+    "pct": 0.8,
     "vu_en_formation": true
    },
    {
     "terme": "Outils de veille / social listening",
     "categorie": "Planification et veille",
     "n": 1,
-    "pct": 0.9,
+    "pct": 0.8,
     "vu_en_formation": true
    },
    {
-    "terme": "ChatGPT et outils d'IA",
-    "categorie": "IA et automatisation",
+    "terme": "WordPress / Shopify / CMS",
+    "categorie": "CRM, CMS et gestion",
     "n": 1,
-    "pct": 0.9,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "GEO (optimisation pour moteurs d'IA)",
-    "categorie": "IA et automatisation",
-    "n": 1,
-    "pct": 0.9,
+    "pct": 0.8,
     "vu_en_formation": true
    }
   ],
@@ -613,83 +611,83 @@
    {
     "terme": "Influence / partenariats",
     "categorie": "Compétences métier",
-    "n": 39,
-    "pct": 33.3,
-    "vu_en_formation": false
-   },
-   {
-    "terme": "Meta Business Suite",
-    "categorie": "Réseaux et plateformes",
-    "n": 9,
-    "pct": 7.7,
+    "n": 41,
+    "pct": 34.5,
     "vu_en_formation": false
    },
    {
     "terme": "HubSpot / CRM",
     "categorie": "CRM, CMS et gestion",
-    "n": 6,
-    "pct": 5.1,
+    "n": 7,
+    "pct": 5.9,
+    "vu_en_formation": false
+   },
+   {
+    "terme": "Meta Business Suite",
+    "categorie": "Réseaux et plateformes",
+    "n": 7,
+    "pct": 5.9,
     "vu_en_formation": false
    }
   ],
   "api_competences": [
    {
     "libelle": "Animer un réseau, une communauté",
-    "n": 13,
-    "pct": 11.1
+    "n": 15,
+    "pct": 12.6
    },
    {
     "libelle": "Analyser des échanges communautaires en ligne",
-    "n": 13,
-    "pct": 11.1
+    "n": 15,
+    "pct": 12.6
    },
    {
     "libelle": "Veiller à la cohérence de l'image de l'entreprise sur l'ensemble des déclinaisons de la communication et des supports (éditorial, Web, Intranet, événements, médias, réseaux sociaux)",
-    "n": 10,
-    "pct": 8.5
+    "n": 9,
+    "pct": 7.6
    },
    {
     "libelle": "Définir une stratégie de communication",
-    "n": 9,
-    "pct": 7.7
+    "n": 8,
+    "pct": 6.7
    },
    {
     "libelle": "Analyser les tendances des réseaux sociaux",
-    "n": 7,
-    "pct": 6.0
+    "n": 6,
+    "pct": 5.0
    },
    {
-    "libelle": "Optimiser la visibilité des publications sur les réseaux sociaux",
+    "libelle": "Modérer les commentaires sur les plateformes digitales",
     "n": 3,
-    "pct": 2.6
+    "pct": 2.5
    },
    {
-    "libelle": "Créer du contenu attractif pour les réseaux sociaux",
+    "libelle": "Mettre en oeuvre des actions de communication",
     "n": 3,
-    "pct": 2.6
-   },
-   {
-    "libelle": "Maîtriser les stratégies et enjeux de la présence en ligne",
-    "n": 3,
-    "pct": 2.6
-   },
-   {
-    "libelle": "Répondre aux attentes d'un client",
-    "n": 3,
-    "pct": 2.6
+    "pct": 2.5
    },
    {
     "libelle": "Recueillir et analyser les besoins client",
     "n": 3,
-    "pct": 2.6
+    "pct": 2.5
    },
    {
-    "libelle": "Concevoir des supports de communication audiovisuels",
+    "libelle": "Répondre aux attentes d'un client",
+    "n": 3,
+    "pct": 2.5
+   },
+   {
+    "libelle": "Maîtriser les stratégies et enjeux de la présence en ligne",
+    "n": 3,
+    "pct": 2.5
+   },
+   {
+    "libelle": "Animation de réseaux sociaux",
     "n": 2,
     "pct": 1.7
    },
    {
-    "libelle": "Mettre en oeuvre des actions de communication",
+    "libelle": "Rédiger du contenu web",
     "n": 2,
     "pct": 1.7
    }
@@ -697,41 +695,36 @@
   "api_qualites": [
    {
     "libelle": "Etre force de proposition",
-    "n": 11,
-    "pct": 9.4
-   },
-   {
-    "libelle": "Faire preuve de rigueur et de précision",
-    "n": 8,
-    "pct": 6.8
+    "n": 10,
+    "pct": 8.4
    },
    {
     "libelle": "Faire preuve d'autonomie",
     "n": 7,
-    "pct": 6.0
+    "pct": 5.9
+   },
+   {
+    "libelle": "Faire preuve de rigueur et de précision",
+    "n": 7,
+    "pct": 5.9
    },
    {
     "libelle": "Faire preuve de réactivité",
     "n": 6,
-    "pct": 5.1
+    "pct": 5.0
    },
    {
     "libelle": "Avoir l'esprit d'équipe",
     "n": 5,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "libelle": "Faire preuve de créativité, d'inventivité",
     "n": 5,
-    "pct": 4.3
+    "pct": 4.2
    },
    {
     "libelle": "Organiser son travail selon les priorités et les objectifs",
-    "n": 3,
-    "pct": 2.6
-   },
-   {
-    "libelle": "Faire preuve de persévérance",
     "n": 2,
     "pct": 1.7
    },
@@ -741,9 +734,14 @@
     "pct": 1.7
    },
    {
+    "libelle": "Etre à l'écoute, faire preuve d'empathie",
+    "n": 1,
+    "pct": 0.8
+   },
+   {
     "libelle": "Etre ouvert aux changements",
     "n": 1,
-    "pct": 0.9
+    "pct": 0.8
    }
   ],
   "methode": "Un terme est compté une fois par offre où il apparaît (intitulé, description, compétences et qualités renseignées). Le rapprochement avec la formation se fait par mots-clés (data/formation.json)."
@@ -751,74 +749,67 @@
  "mouvement": {
   "recent_vs_ancien": {
    "n_recent": 102,
-   "n_ancien": 15,
-   "seuil": "2026-11-07",
+   "n_ancien": 17,
+   "seuil": "2026-11-08",
    "lignes": [
     {
      "terme": "Pack Office (Excel, PowerPoint)",
      "pct_recent": 37.3,
-     "pct_ancien": 13.3,
-     "ecart": 24.0,
+     "pct_ancien": 11.8,
+     "ecart": 25.5,
      "n": 40
-    },
-    {
-     "terme": "Vidéo / montage / Reels",
-     "pct_recent": 49.0,
-     "pct_ancien": 26.7,
-     "ecart": 22.3,
-     "n": 54
-    },
-    {
-     "terme": "Instagram",
-     "pct_recent": 42.2,
-     "pct_ancien": 20.0,
-     "ecart": 22.2,
-     "n": 46
-    },
-    {
-     "terme": "TikTok",
-     "pct_recent": 35.3,
-     "pct_ancien": 13.3,
-     "ecart": 22.0,
-     "n": 38
     },
     {
      "terme": "Rédaction / copywriting",
      "pct_recent": 44.1,
-     "pct_ancien": 26.7,
-     "ecart": 17.4,
+     "pct_ancien": 23.5,
+     "ecart": 20.6,
      "n": 49
+    },
+    {
+     "terme": "TikTok",
+     "pct_recent": 35.3,
+     "pct_ancien": 17.6,
+     "ecart": 17.7,
+     "n": 39
+    },
+    {
+     "terme": "Instagram",
+     "pct_recent": 41.2,
+     "pct_ancien": 23.5,
+     "ecart": 17.7,
+     "n": 46
     },
     {
      "terme": "Reporting / KPI / analyse",
      "pct_recent": 46.1,
-     "pct_ancien": 33.3,
-     "ecart": 12.8,
+     "pct_ancien": 29.4,
+     "ecart": 16.7,
      "n": 52
+    },
+    {
+     "terme": "Vidéo / montage / Reels",
+     "pct_recent": 48.0,
+     "pct_ancien": 35.3,
+     "ecart": 12.7,
+     "n": 55
     },
     {
      "terme": "Événementiel",
      "pct_recent": 39.2,
-     "pct_ancien": 26.7,
-     "ecart": 12.5,
-     "n": 44
+     "pct_ancien": 29.4,
+     "ecart": 9.8,
+     "n": 45
     },
     {
-     "terme": "IA / IA générative",
+     "terme": "Meta Ads / publicité sociale",
      "pct_recent": 7.8,
      "pct_ancien": 0.0,
      "ecart": 7.8,
      "n": 8
     },
     {
-     "terme": "Influence / partenariats",
-     "pct_recent": 34.3,
-     "pct_ancien": 26.7,
-     "ecart": 7.6,
-     "n": 39
-    },
-    {
-     "terme": "Meta Ads / publicité sociale",
+     "terme": "IA / IA générative",
      "pct_recent": 6.9,
      "pct_ancien": 0.0,
      "ecart": 6.9,
@@ -827,278 +818,280 @@
     {
      "terme": "Canva",
      "pct_recent": 12.7,
-     "pct_ancien": 6.7,
-     "ecart": 6.0,
+     "pct_ancien": 5.9,
+     "ecart": 6.8,
      "n": 14
     },
     {
+     "terme": "Calendrier / ligne éditoriale",
+     "pct_recent": 29.4,
+     "pct_ancien": 23.5,
+     "ecart": 5.9,
+     "n": 34
+    },
+    {
      "terme": "Créativité",
-     "pct_recent": 35.3,
-     "pct_ancien": 33.3,
-     "ecart": 2.0,
-     "n": 41
+     "pct_recent": 32.4,
+     "pct_ancien": 29.4,
+     "ecart": 3.0,
+     "n": 38
     },
     {
      "terme": "Création de contenu",
      "pct_recent": 40.2,
-     "pct_ancien": 40.0,
-     "ecart": 0.2,
-     "n": 47
+     "pct_ancien": 41.2,
+     "ecart": -1.0,
+     "n": 48
+    },
+    {
+     "terme": "Influence / partenariats",
+     "pct_recent": 34.3,
+     "pct_ancien": 35.3,
+     "ecart": -1.0,
+     "n": 41
     },
     {
      "terme": "Veille",
      "pct_recent": 34.3,
-     "pct_ancien": 46.7,
-     "ecart": -12.4,
-     "n": 42
-    },
-    {
-     "terme": "Stratégie social media",
-     "pct_recent": 26.5,
-     "pct_ancien": 40.0,
-     "ecart": -13.5,
-     "n": 33
+     "pct_ancien": 47.1,
+     "ecart": -12.8,
+     "n": 43
     }
    ],
    "avertissement": "Comparaison indicative : échantillons modestes, et une offre ancienne encore ouverte n'est pas représentative de toutes les offres passées."
   },
   "vs_releve_precedent": {
-   "date_precedent": "2026-11-23",
-   "n_precedent": 104,
+   "date_precedent": "2026-11-24",
+   "n_precedent": 102,
    "lignes": [
     {
      "terme": "Événementiel",
-     "pct_actuel": 37.6,
-     "pct_precedent": 28.8,
-     "ecart": 8.8
-    },
-    {
-     "terme": "Influence / partenariats",
-     "pct_actuel": 33.3,
-     "pct_precedent": 25.0,
-     "ecart": 8.3
-    },
-    {
-     "terme": "Rédaction / copywriting",
-     "pct_actuel": 41.9,
-     "pct_precedent": 33.7,
-     "ecart": 8.2
-    },
-    {
-     "terme": "Créativité",
-     "pct_actuel": 35.0,
-     "pct_precedent": 27.9,
-     "ecart": 7.1
-    },
-    {
-     "terme": "Reporting / KPI / analyse",
-     "pct_actuel": 44.4,
-     "pct_precedent": 37.5,
-     "ecart": 6.9
+     "pct_actuel": 37.8,
+     "pct_precedent": 29.4,
+     "ecart": 8.4
     },
     {
      "terme": "Modération / e-réputation",
-     "pct_actuel": 20.5,
-     "pct_precedent": 15.4,
-     "ecart": 5.1
+     "pct_actuel": 21.8,
+     "pct_precedent": 13.7,
+     "ecart": 8.1
     },
     {
-     "terme": "Meta Business Suite",
-     "pct_actuel": 7.7,
-     "pct_precedent": 2.9,
-     "ecart": 4.8
+     "terme": "Reporting / KPI / analyse",
+     "pct_actuel": 43.7,
+     "pct_precedent": 36.3,
+     "ecart": 7.4
     },
     {
-     "terme": "YouTube",
-     "pct_actuel": 11.1,
-     "pct_precedent": 6.7,
-     "ecart": 4.4
+     "terme": "Rédaction / copywriting",
+     "pct_actuel": 41.2,
+     "pct_precedent": 34.3,
+     "ecart": 6.9
+    },
+    {
+     "terme": "Influence / partenariats",
+     "pct_actuel": 34.5,
+     "pct_precedent": 28.4,
+     "ecart": 6.1
     },
     {
      "terme": "Suite Adobe (Photoshop, Illustrator…)",
-     "pct_actuel": 12.0,
-     "pct_precedent": 7.7,
-     "ecart": 4.3
+     "pct_actuel": 11.8,
+     "pct_precedent": 6.9,
+     "ecart": 4.9
     },
     {
-     "terme": "Pack Office (Excel, PowerPoint)",
-     "pct_actuel": 34.2,
-     "pct_precedent": 30.8,
-     "ecart": 3.4
+     "terme": "Créativité",
+     "pct_actuel": 31.9,
+     "pct_precedent": 27.5,
+     "ecart": 4.4
     },
     {
      "terme": "Gestion de projet / coordination",
-     "pct_actuel": 27.4,
-     "pct_precedent": 24.0,
-     "ecart": 3.4
+     "pct_actuel": 27.7,
+     "pct_precedent": 23.5,
+     "ecart": 4.2
     },
     {
-     "terme": "Stratégie social media",
-     "pct_actuel": 28.2,
-     "pct_precedent": 26.0,
-     "ecart": 2.2
+     "terme": "Pack Office (Excel, PowerPoint)",
+     "pct_actuel": 33.6,
+     "pct_precedent": 29.4,
+     "ecart": 4.2
     },
     {
-     "terme": "LinkedIn",
-     "pct_actuel": 23.9,
-     "pct_precedent": 22.1,
-     "ecart": 1.8
+     "terme": "Calendrier / ligne éditoriale",
+     "pct_actuel": 28.6,
+     "pct_precedent": 24.5,
+     "ecart": 4.1
+    },
+    {
+     "terme": "Meta Business Suite",
+     "pct_actuel": 5.9,
+     "pct_precedent": 2.9,
+     "ecart": 3.0
+    },
+    {
+     "terme": "YouTube",
+     "pct_actuel": 10.9,
+     "pct_precedent": 8.8,
+     "ecart": 2.1
+    },
+    {
+     "terme": "Premiere Pro / After Effects / Final Cut",
+     "pct_actuel": 14.3,
+     "pct_precedent": 12.7,
+     "ecart": 1.6
     },
     {
      "terme": "Twitter / X",
      "pct_actuel": 3.4,
-     "pct_precedent": 1.9,
-     "ecart": 1.5
+     "pct_precedent": 2.0,
+     "ecart": 1.4
     },
     {
      "terme": "Snapchat",
-     "pct_actuel": 4.3,
+     "pct_actuel": 4.2,
      "pct_precedent": 2.9,
-     "ecart": 1.4
-    },
-    {
-     "terme": "Calendrier / ligne éditoriale",
-     "pct_actuel": 27.4,
-     "pct_precedent": 26.0,
-     "ecart": 1.4
-    },
-    {
-     "terme": "HubSpot / CRM",
-     "pct_actuel": 5.1,
-     "pct_precedent": 3.8,
      "ecart": 1.3
     },
     {
-     "terme": "Premiere Pro / After Effects / Final Cut",
-     "pct_actuel": 13.7,
-     "pct_precedent": 12.5,
-     "ecart": 1.2
+     "terme": "Création de contenu",
+     "pct_actuel": 40.3,
+     "pct_precedent": 39.2,
+     "ecart": 1.1
+    },
+    {
+     "terme": "SEO",
+     "pct_actuel": 5.9,
+     "pct_precedent": 4.9,
+     "ecart": 1.0
+    },
+    {
+     "terme": "HubSpot / CRM",
+     "pct_actuel": 5.9,
+     "pct_precedent": 4.9,
+     "ecart": 1.0
+    },
+    {
+     "terme": "Google Analytics / GA4",
+     "pct_actuel": 2.5,
+     "pct_precedent": 2.0,
+     "ecart": 0.5
     },
     {
      "terme": "Vidéo / montage / Reels",
      "pct_actuel": 46.2,
-     "pct_precedent": 45.2,
-     "ecart": 1.0
-    },
-    {
-     "terme": "IA / IA générative",
-     "pct_actuel": 6.8,
-     "pct_precedent": 6.7,
+     "pct_precedent": 46.1,
      "ecart": 0.1
     },
     {
-     "terme": "Instagram",
-     "pct_actuel": 39.3,
-     "pct_precedent": 39.4,
-     "ecart": -0.1
-    },
-    {
-     "terme": "WordPress / Shopify / CMS",
-     "pct_actuel": 1.7,
-     "pct_precedent": 1.9,
-     "ecart": -0.2
-    },
-    {
-     "terme": "Google Analytics / GA4",
-     "pct_actuel": 2.6,
-     "pct_precedent": 2.9,
-     "ecart": -0.3
-    },
-    {
      "terme": "Canva",
-     "pct_actuel": 12.0,
-     "pct_precedent": 12.5,
-     "ecart": -0.5
-    },
-    {
-     "terme": "Pinterest",
-     "pct_actuel": 4.3,
-     "pct_precedent": 4.8,
-     "ecart": -0.5
-    },
-    {
-     "terme": "Veille",
-     "pct_actuel": 35.9,
-     "pct_precedent": 36.5,
-     "ecart": -0.6
+     "pct_actuel": 11.8,
+     "pct_precedent": 11.8,
+     "ecart": 0.0
     },
     {
      "terme": "Meta Ads / publicité sociale",
-     "pct_actuel": 6.0,
-     "pct_precedent": 6.7,
-     "ecart": -0.7
+     "pct_actuel": 6.7,
+     "pct_precedent": 6.9,
+     "ecart": -0.2
     },
     {
-     "terme": "SEO",
-     "pct_actuel": 6.0,
-     "pct_precedent": 6.7,
-     "ecart": -0.7
-    },
-    {
-     "terme": "Google Ads / SEA",
-     "pct_actuel": 0.9,
-     "pct_precedent": 1.9,
-     "ecart": -1.0
+     "terme": "Veille",
+     "pct_actuel": 36.1,
+     "pct_precedent": 36.3,
+     "ecart": -0.2
     },
     {
      "terme": "CapCut",
-     "pct_actuel": 8.5,
-     "pct_precedent": 9.6,
-     "ecart": -1.1
+     "pct_actuel": 8.4,
+     "pct_precedent": 8.8,
+     "ecart": -0.4
     },
     {
-     "terme": "Automatisation / no-code",
-     "pct_actuel": 1.7,
-     "pct_precedent": 2.9,
-     "ecart": -1.2
+     "terme": "Pinterest",
+     "pct_actuel": 4.2,
+     "pct_precedent": 4.9,
+     "ecart": -0.7
     },
     {
      "terme": "Emailing / newsletters",
-     "pct_actuel": 11.1,
-     "pct_precedent": 12.5,
+     "pct_actuel": 10.9,
+     "pct_precedent": 11.8,
+     "ecart": -0.9
+    },
+    {
+     "terme": "IA / IA générative",
+     "pct_actuel": 5.9,
+     "pct_precedent": 6.9,
+     "ecart": -1.0
+    },
+    {
+     "terme": "LinkedIn",
+     "pct_actuel": 24.4,
+     "pct_precedent": 25.5,
+     "ecart": -1.1
+    },
+    {
+     "terme": "WordPress / Shopify / CMS",
+     "pct_actuel": 0.8,
+     "pct_precedent": 2.0,
+     "ecart": -1.2
+    },
+    {
+     "terme": "Stratégie social media",
+     "pct_actuel": 26.1,
+     "pct_precedent": 27.5,
      "ecart": -1.4
     },
     {
-     "terme": "Relation client / SAV",
-     "pct_actuel": 19.7,
-     "pct_precedent": 21.2,
-     "ecart": -1.5
-    },
-    {
      "terme": "Facebook",
-     "pct_actuel": 28.2,
-     "pct_precedent": 29.8,
-     "ecart": -1.6
+     "pct_actuel": 27.7,
+     "pct_precedent": 29.4,
+     "ecart": -1.7
     },
     {
-     "terme": "Création de contenu",
-     "pct_actuel": 40.2,
-     "pct_precedent": 42.3,
+     "terme": "Automatisation / no-code",
+     "pct_actuel": 0.8,
+     "pct_precedent": 2.9,
      "ecart": -2.1
+    },
+    {
+     "terme": "Instagram",
+     "pct_actuel": 38.7,
+     "pct_precedent": 41.2,
+     "ecart": -2.5
     },
     {
      "terme": "TikTok",
-     "pct_actuel": 32.5,
-     "pct_precedent": 34.6,
-     "ecart": -2.1
+     "pct_actuel": 32.8,
+     "pct_precedent": 36.3,
+     "ecart": -3.5
+    },
+    {
+     "terme": "Relation client / SAV",
+     "pct_actuel": 18.5,
+     "pct_precedent": 22.5,
+     "ecart": -4.0
     },
     {
      "terme": "Anglais",
-     "pct_actuel": 9.4,
-     "pct_precedent": 16.3,
-     "ecart": -6.9
+     "pct_actuel": 10.9,
+     "pct_precedent": 17.6,
+     "ecart": -6.7
     }
    ]
   },
-  "nb_releves": 26
+  "nb_releves": 27
  },
  "acteurs": {
   "recruteurs": [
    {
     "entreprise": "Collective.work",
-    "n": 7,
+    "n": 8,
     "type": "Employeur direct (présumé)",
     "lieux": [
+     "59 - Lille",
      "75 - Paris",
      "94 - Orly"
     ]
@@ -1144,15 +1137,6 @@
     ]
    },
    {
-    "entreprise": "ALTER EGO SAINT PAUL 1225",
-    "n": 2,
-    "type": "Employeur direct (présumé)",
-    "lieux": [
-     "53 - LAVAL",
-     "974 - STE MARIE"
-    ]
-   },
-   {
     "entreprise": "MD2 INDUSTRIES",
     "n": 2,
     "type": "Employeur direct (présumé)",
@@ -1174,6 +1158,14 @@
     "type": "Employeur direct (présumé)",
     "lieux": [
      "75 - Paris 1er Arrondissement"
+    ]
+   },
+   {
+    "entreprise": "ALTER EGO SAINT PAUL 1225",
+    "n": 1,
+    "type": "Employeur direct (présumé)",
+    "lieux": [
+     "974 - STE MARIE"
     ]
    },
    {
@@ -1281,6 +1273,14 @@
     ]
    },
    {
+    "entreprise": "FLOTTE",
+    "n": 1,
+    "type": "Employeur direct (présumé)",
+    "lieux": [
+     "75 - Paris"
+    ]
+   },
+   {
     "entreprise": "Forums Talents Handicap",
     "n": 1,
     "type": "Intermédiaire (recrutement, école, formation)",
@@ -1295,30 +1295,22 @@
     "lieux": [
      "75 - Paris"
     ]
-   },
-   {
-    "entreprise": "HAPPY NAILS",
-    "n": 1,
-    "type": "Employeur direct (présumé)",
-    "lieux": [
-     "77 - FONTAINEBLEAU"
-    ]
    }
   ],
-  "n_recruteurs": 57,
+  "n_recruteurs": 59,
   "sans_employeur": 37,
   "marche_cache": {
    "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
-   "date": "2026-12-07T16:36:14+00:00",
+   "date": "2026-12-08T16:10:18+00:00",
    "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z · siège dans le 63",
-   "total": 330,
+   "total": 332,
    "par_naf": {
-    "Conseil en relations publiques et communication": 194,
-    "Agences de publicité": 120,
+    "Conseil en relations publiques et communication": 195,
+    "Agences de publicité": 121,
     "Régie publicitaire de médias": 16
    },
    "par_effectif": {
-    "0 salarié ou non renseigné": 276,
+    "0 salarié ou non renseigné": 278,
     "1 à 9": 53,
     "10 à 49": 1,
     "50 à 249": 0,
@@ -1327,7 +1319,7 @@
    "par_commune": [
     [
      "CLERMONT-FERRAND",
-     114
+     115
     ],
     [
      "RIOM",
@@ -1548,11 +1540,11 @@
   }
  },
  "limites": [
-  "Photographie du 07/12/2026 : seules les offres déposées à France Travail (et ses partenaires) et encore ouvertes sont visibles. Ce n'est ni le total annuel (MétierScope annonce ~4100 offres sur 12 mois) ni l'ensemble du marché : beaucoup de recrutements ne passent jamais par une annonce.",
-  "Le salaire n'est affiché que dans 21.4 % des offres ; les moyennes ne reflètent que les employeurs qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
+  "Photographie du 08/12/2026 : seules les offres déposées à France Travail (et ses partenaires) et encore ouvertes sont visibles. Ce n'est ni le total annuel (MétierScope annonce ~4100 offres sur 12 mois) ni l'ensemble du marché : beaucoup de recrutements ne passent jamais par une annonce.",
+  "Le salaire n'est affiché que dans 21.8 % des offres ; les moyennes ne reflètent que les employeurs qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
   "Une même offre peut être republiée plusieurs fois, ou par plusieurs agences : les volumes peuvent être gonflés.",
   "Compétences, outils et télétravail sont détectés par mots-clés dans le texte des annonces : une mention n'est pas une exigence, et un outil non cité peut quand même être utilisé.",
-  "37 offres (31.6 %) n'indiquent pas l'employeur (annonces anonymisées).",
+  "37 offres (31.1 %) n'indiquent pas l'employeur (annonces anonymisées).",
   "Le classement « intermédiaire / employeur direct » est automatique (mots du nom) et à vérifier."
  ]
 }

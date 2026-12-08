@@ -1274,6 +1274,53 @@
     "GEO (optimisation pour moteurs d'IA)": 1
    },
    "avec_texte": 117
+  },
+  {
+   "date": "2026-12-08",
+   "nombre_offres": 119,
+   "termes": {
+    "Modération / e-réputation": 26,
+    "Création de contenu": 48,
+    "Canva": 14,
+    "Suite Adobe (Photoshop, Illustrator…)": 14,
+    "Anglais": 13,
+    "Événementiel": 45,
+    "Reporting / KPI / analyse": 52,
+    "Veille": 43,
+    "Rédaction / copywriting": 49,
+    "Calendrier / ligne éditoriale": 34,
+    "CapCut": 10,
+    "Meta Ads / publicité sociale": 8,
+    "Gestion de projet / coordination": 33,
+    "Instagram": 46,
+    "Figma": 1,
+    "SEO": 7,
+    "Influence / partenariats": 41,
+    "TikTok": 39,
+    "LinkedIn": 29,
+    "Facebook": 33,
+    "Vidéo / montage / Reels": 55,
+    "Premiere Pro / After Effects / Final Cut": 17,
+    "Créativité": 38,
+    "Pack Office (Excel, PowerPoint)": 40,
+    "Stratégie social media": 31,
+    "Relation client / SAV": 22,
+    "HubSpot / CRM": 7,
+    "Google Ads / SEA": 1,
+    "YouTube": 13,
+    "IA / IA générative": 7,
+    "Google Analytics / GA4": 3,
+    "Meta Business Suite": 7,
+    "Notion / Trello / Asana": 1,
+    "Emailing / newsletters": 13,
+    "Twitter / X": 4,
+    "Snapchat": 5,
+    "Pinterest": 5,
+    "Automatisation / no-code": 1,
+    "Outils de veille / social listening": 1,
+    "WordPress / Shopify / CMS": 1
+   },
+   "avec_texte": 119
   }
  ]
 }

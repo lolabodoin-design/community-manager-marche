@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07T16:36:14+00:00",
+ "date": "2026-12-08T16:10:18+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z",
  "exclus_opposition": 206,
@@ -1760,6 +1760,19 @@
    "date_creation": "2022-12-07"
   },
   {
+   "siren": "133795781",
+   "nom": "COLAS COURTONNE (OCTANE GRAPH)",
+   "naf": "70.21Z",
+   "naf_libelle": "Conseil en relations publiques et communication",
+   "commune": "CLERMONT-FERRAND",
+   "code_postal": "63100",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": null,
+   "date_creation": "2026-12-15"
+  },
+  {
    "siren": "993781939",
    "nom": "COLLEEN TOMLINSON",
    "naf": "70.21Z",
@@ -2252,6 +2265,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2001-12-01"
+  },
+  {
+   "siren": "905001376",
+   "nom": "FLEUR GUILLEMIN",
+   "naf": "73.11Z",
+   "naf_libelle": "Agences de publicité",
+   "commune": "MARINGUES",
+   "code_postal": "63350",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2021-11-09"
   },
   {
    "siren": "519478572",
