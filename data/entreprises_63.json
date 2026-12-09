@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08T16:10:18+00:00",
+ "date": "2026-12-09T18:38:52+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z",
  "exclus_opposition": 206,
@@ -3201,19 +3201,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2022-09-23"
-  },
-  {
-   "siren": "947583712",
-   "nom": "LEA GVOZDEN (LG DIGITAL)",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "VOLLORE-VILLE",
-   "code_postal": "63120",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2022-11-09"
   },
   {
    "siren": "878944479",

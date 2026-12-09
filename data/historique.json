@@ -1321,6 +1321,53 @@
     "WordPress / Shopify / CMS": 1
    },
    "avec_texte": 119
+  },
+  {
+   "date": "2026-12-09",
+   "nombre_offres": 125,
+   "termes": {
+    "TikTok": 41,
+    "Veille": 46,
+    "Instagram": 46,
+    "Création de contenu": 50,
+    "Anglais": 16,
+    "LinkedIn": 29,
+    "Vidéo / montage / Reels": 59,
+    "Calendrier / ligne éditoriale": 39,
+    "Événementiel": 47,
+    "Créativité": 41,
+    "Influence / partenariats": 44,
+    "Pack Office (Excel, PowerPoint)": 41,
+    "Outils de veille / social listening": 3,
+    "Stratégie social media": 35,
+    "Gestion de projet / coordination": 35,
+    "Reporting / KPI / analyse": 54,
+    "Rédaction / copywriting": 48,
+    "Modération / e-réputation": 26,
+    "Facebook": 32,
+    "Suite Adobe (Photoshop, Illustrator…)": 14,
+    "Canva": 15,
+    "Relation client / SAV": 22,
+    "Premiere Pro / After Effects / Final Cut": 18,
+    "SEO": 7,
+    "Figma": 1,
+    "CapCut": 11,
+    "Meta Ads / publicité sociale": 8,
+    "HubSpot / CRM": 6,
+    "Google Ads / SEA": 1,
+    "IA / IA générative": 7,
+    "YouTube": 13,
+    "Meta Business Suite": 7,
+    "Google Analytics / GA4": 3,
+    "Notion / Trello / Asana": 1,
+    "Emailing / newsletters": 11,
+    "Twitter / X": 4,
+    "Snapchat": 5,
+    "Pinterest": 4,
+    "Automatisation / no-code": 1,
+    "WordPress / Shopify / CMS": 1
+   },
+   "avec_texte": 125
   }
  ]
 }
