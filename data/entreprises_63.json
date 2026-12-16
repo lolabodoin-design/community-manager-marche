@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14T21:55:40+00:00",
+ "date": "2026-12-16T00:53:22+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z",
  "exclus_opposition": 207,
@@ -3643,19 +3643,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2026-09-01"
-  },
-  {
-   "siren": "795199959",
-   "nom": "MARTIN BENOIT HUGUES PIERRE",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63000",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2013-09-25"
   },
   {
    "siren": "790610422",
