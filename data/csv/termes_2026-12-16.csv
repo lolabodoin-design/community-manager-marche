@@ -1,40 +1,41 @@
 date_releve,terme,categorie,nombre_offres,part_des_offres_pct,vu_en_formation
-2026-12-16,Vidéo / montage / Reels,Compétences métier,59,47.6,oui
-2026-12-16,Reporting / KPI / analyse,Compétences métier,57,46.0,oui
-2026-12-16,Rédaction / copywriting,Compétences métier,48,38.7,oui
-2026-12-16,Événementiel,Compétences métier,47,37.9,oui
-2026-12-16,Instagram,Réseaux et plateformes,47,37.9,oui
-2026-12-16,Création de contenu,Compétences métier,46,37.1,oui
-2026-12-16,Veille,Compétences métier,45,36.3,oui
-2026-12-16,Influence / partenariats,Compétences métier,42,33.9,non
-2026-12-16,TikTok,Réseaux et plateformes,41,33.1,oui
-2026-12-16,Créativité,Compétences métier,39,31.5,oui
-2026-12-16,Calendrier / ligne éditoriale,Compétences métier,38,30.6,oui
-2026-12-16,"Pack Office (Excel, PowerPoint)","CRM, CMS et gestion",38,30.6,oui
-2026-12-16,Stratégie social media,Compétences métier,34,27.4,oui
-2026-12-16,Facebook,Réseaux et plateformes,31,25.0,oui
-2026-12-16,Gestion de projet / coordination,Compétences métier,31,25.0,oui
-2026-12-16,Modération / e-réputation,Compétences métier,29,23.4,oui
-2026-12-16,LinkedIn,Réseaux et plateformes,29,23.4,oui
-2026-12-16,Relation client / SAV,Compétences métier,20,16.1,oui
-2026-12-16,Premiere Pro / After Effects / Final Cut,Création visuelle et vidéo,17,13.7,oui
-2026-12-16,Anglais,Compétences métier,17,13.7,oui
-2026-12-16,Canva,Création visuelle et vidéo,15,12.1,oui
-2026-12-16,YouTube,Réseaux et plateformes,15,12.1,oui
-2026-12-16,"Suite Adobe (Photoshop, Illustrator…)",Création visuelle et vidéo,15,12.1,oui
-2026-12-16,CapCut,Création visuelle et vidéo,11,8.9,oui
-2026-12-16,Emailing / newsletters,Publicité et analytics,9,7.3,oui
-2026-12-16,Meta Ads / publicité sociale,Publicité et analytics,8,6.5,oui
-2026-12-16,SEO,Publicité et analytics,8,6.5,oui
-2026-12-16,IA / IA générative,IA et automatisation,8,6.5,oui
-2026-12-16,Meta Business Suite,Réseaux et plateformes,7,5.6,non
-2026-12-16,HubSpot / CRM,"CRM, CMS et gestion",6,4.8,non
-2026-12-16,Snapchat,Réseaux et plateformes,5,4.0,oui
-2026-12-16,Google Analytics / GA4,Publicité et analytics,4,3.2,oui
-2026-12-16,Twitter / X,Réseaux et plateformes,4,3.2,oui
-2026-12-16,Pinterest,Réseaux et plateformes,4,3.2,oui
-2026-12-16,Outils de veille / social listening,Planification et veille,3,2.4,oui
-2026-12-16,WordPress / Shopify / CMS,"CRM, CMS et gestion",2,1.6,oui
+2026-12-16,Vidéo / montage / Reels,Compétences métier,60,50.0,oui
+2026-12-16,Reporting / KPI / analyse,Compétences métier,55,45.8,oui
+2026-12-16,Création de contenu,Compétences métier,48,40.0,oui
+2026-12-16,Rédaction / copywriting,Compétences métier,48,40.0,oui
+2026-12-16,Veille,Compétences métier,46,38.3,oui
+2026-12-16,Influence / partenariats,Compétences métier,43,35.8,non
+2026-12-16,Instagram,Réseaux et plateformes,43,35.8,oui
+2026-12-16,Événementiel,Compétences métier,43,35.8,oui
+2026-12-16,TikTok,Réseaux et plateformes,41,34.2,oui
+2026-12-16,Créativité,Compétences métier,40,33.3,oui
+2026-12-16,Calendrier / ligne éditoriale,Compétences métier,39,32.5,oui
+2026-12-16,Stratégie social media,Compétences métier,36,30.0,oui
+2026-12-16,Facebook,Réseaux et plateformes,31,25.8,oui
+2026-12-16,"Pack Office (Excel, PowerPoint)","CRM, CMS et gestion",31,25.8,oui
+2026-12-16,Modération / e-réputation,Compétences métier,30,25.0,oui
+2026-12-16,LinkedIn,Réseaux et plateformes,30,25.0,oui
+2026-12-16,Gestion de projet / coordination,Compétences métier,29,24.2,oui
+2026-12-16,Premiere Pro / After Effects / Final Cut,Création visuelle et vidéo,18,15.0,oui
+2026-12-16,Anglais,Compétences métier,16,13.3,oui
+2026-12-16,YouTube,Réseaux et plateformes,15,12.5,oui
+2026-12-16,Relation client / SAV,Compétences métier,15,12.5,oui
+2026-12-16,"Suite Adobe (Photoshop, Illustrator…)",Création visuelle et vidéo,14,11.7,oui
+2026-12-16,Canva,Création visuelle et vidéo,14,11.7,oui
+2026-12-16,CapCut,Création visuelle et vidéo,12,10.0,oui
+2026-12-16,Meta Ads / publicité sociale,Publicité et analytics,9,7.5,oui
+2026-12-16,IA / IA générative,IA et automatisation,9,7.5,oui
+2026-12-16,Emailing / newsletters,Publicité et analytics,9,7.5,oui
+2026-12-16,Meta Business Suite,Réseaux et plateformes,8,6.7,non
+2026-12-16,SEO,Publicité et analytics,8,6.7,oui
+2026-12-16,HubSpot / CRM,"CRM, CMS et gestion",6,5.0,non
+2026-12-16,Google Analytics / GA4,Publicité et analytics,5,4.2,oui
+2026-12-16,Snapchat,Réseaux et plateformes,5,4.2,oui
+2026-12-16,Twitter / X,Réseaux et plateformes,4,3.3,oui
+2026-12-16,Pinterest,Réseaux et plateformes,4,3.3,oui
+2026-12-16,Outils de veille / social listening,Planification et veille,3,2.5,oui
+2026-12-16,WordPress / Shopify / CMS,"CRM, CMS et gestion",2,1.7,oui
+2026-12-16,Agorapulse / Metricool / Sprout,Planification et veille,1,0.8,oui
 2026-12-16,Notion / Trello / Asana,"CRM, CMS et gestion",1,0.8,oui
 2026-12-16,Twitch / Discord,Réseaux et plateformes,1,0.8,oui
 2026-12-16,ChatGPT et outils d'IA,IA et automatisation,1,0.8,oui
