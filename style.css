@@ -1,4 +1,4 @@
-/* Community manager, compté — feuille de style */
+/* Marketing digital, compté — feuille de style */
 :root {
   --bg: #fbf9ff;
   --card: #ffffff;
@@ -192,3 +192,5 @@ footer { border-top: 1px solid var(--line); margin-top: 3rem; }
   .hero-inner { padding-top: 3rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .bar-fill { transition: none; } }
+
+td.num, th.num { white-space: nowrap; }
