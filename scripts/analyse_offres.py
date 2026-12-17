@@ -114,20 +114,36 @@ METIERS = [
      r"web|digital|numerique|social|marketing|seo|media|en ligne|communication|content|e-commerce|ecommerce"),
     (M_ECOM, r"e-?commerce|marketplace|e-?merchandis|webmaster", None),
     (M_PROJET, r"chef(?:fe)? de projets? (?:digital|web|webmarketing|marketing|numerique|internet)|(?:digital|web) project manager|product owner|chef(?:fe)? de produit digital|responsable digital|digital manager|gestionnaire de projet digital", None),
-    (M_GENE, r"marketing digital|digital marketing|webmarketing|web marketing|marketing numerique|marketing en ligne|communication digitale|communication numerique|(?:marketing|communication).{0,30}(?:digital|web|numerique)|(?:digital|web|numerique).{0,30}(?:marketing|communication)", None),
+    (M_GENE, r"marketing digital|digital marketing|web ?marketer|digital marketer|webmarketing|web marketing|marketing numerique|marketing en ligne|communication digitale|communication numerique|(?:marketing|communication).{0,30}(?:digital|web|numerique)|(?:digital|web|numerique).{0,30}(?:marketing|communication)", None),
 ]
 METIERS = [(n, re.compile(a), re.compile(b) if b else None) for n, a, b in METIERS]
-METIER_PAR_ROME = {"E1101": M_CM, "E1124": M_CM, "E1407": M_TRAFIC, "M1718": M_GENE, "M1716": M_GENE,
-                   "M1886": M_PROJET, "E1113": M_ECOM}
+# Intitulés manifestement hors famille (techniques, commerce terrain, production...) :
+# l'API remonte aussi ces offres quand un recruteur choisit un mauvais code métier.
+HORS_FAMILLE = re.compile(
+    r"developpeu|devops|full.?stack|ingenieur|technicien|technico|preparateur|agent de production|"
+    r"chef(?:fe)? de chantier|commercial|vendeu|negociateur|tech lead|risk|restauration|infrastructure|"
+    r"\bsap\b|cloud|data engineer|agricole|photovolta|product designer|logisti"
+)
+SEUIL_ANNONCES_REPETEES = 5  # au-delà, les annonces identiques d'un même recruteur ne sont plus comptées
+
+
+def _classer(texte: str) -> str | None:
+    for nom, rx, ctx in METIERS:
+        if rx.search(texte) and (ctx is None or ctx.search(texte)):
+            return nom
+    return None
 
 
 def metier_de(o: dict) -> str | None:
-    """Métier de la famille pour une offre, ou None si l'offre est hors périmètre."""
-    titre = fold(" ".join(filter(None, [o.get("intitule"), o.get("appellation"), o.get("rome_libelle")])))
-    for nom, rx, ctx in METIERS:
-        if rx.search(titre) and (ctx is None or ctx.search(titre)):
-            return nom
-    return METIER_PAR_ROME.get(o.get("rome_code") or "")
+    """Métier de la famille pour une offre, ou None si l'offre est hors périmètre.
+
+    On regarde d'abord l'intitulé, puis l'appellation choisie par le recruteur. Le libellé ROME
+    et le code ROME ne servent pas : ce sont ceux de la requête, pas de l'offre.
+    """
+    titre = fold(o.get("intitule") or "")
+    if HORS_FAMILLE.search(titre):
+        return None
+    return _classer(titre) or _classer(fold(o.get("appellation") or ""))
 
 
 GENERIQUES = {"Anglais", "Créativité", "Gestion de projet / coordination", "Relation client / SAV", "Événementiel"}
@@ -342,9 +358,17 @@ def main() -> None:
     tous = src["offres"]
     for o in tous:
         o["metier"] = metier_de(o)
+    # Un même recruteur qui publie la même annonce dans des dizaines de villes : on n'en compte qu'une.
+    vus, repetees = Counter(), 0
+    for o in tous:
+        if o["metier"]:
+            cle = (o.get("entreprise"), o.get("intitule"))
+            vus[cle] += 1
+            if vus[cle] > SEUIL_ANNONCES_REPETEES:
+                o["metier"], o["_repetee"], repetees = None, True, repetees + 1
     offres = [o for o in tous if o["metier"]]
     hors_perimetre = len(tous) - len(offres)
-    exemples_hors = [t for t, _ in Counter(o.get("intitule") for o in tous if not o["metier"]).most_common(8)]
+    exemples_hors = [t for t, _ in Counter(o.get("intitule") for o in tous if not o["metier"] and not o.get("_repetee")).most_common(8)]
     if not offres:
         raise SystemExit("Aucune offre de la famille « marketing digital » dans data/offres.json.")
     n = len(offres)
@@ -539,8 +563,8 @@ def main() -> None:
         f"Photographie du {date_maj.strftime('%d/%m/%Y')} : seules les offres déposées à France Travail (et ses partenaires) "
         "et encore ouvertes sont visibles. Ce n'est ni le total annuel ni l'ensemble du marché : beaucoup de "
         "recrutements ne passent jamais par une annonce.",
-        f"Le tri par métier est automatique (mots de l'intitulé, de l'appellation et du libellé ROME). {hors_perimetre} offres "
-        f"collectées sur {len(tous)} ont été écartées comme hors sujet : une offre mal classée reste possible dans les deux sens.",
+        f"Le tri par métier est automatique (mots de l'intitulé, puis de l'appellation). {hors_perimetre} offres "
+        f"collectées sur {len(tous)} ont été écartées (hors sujet, dont {repetees} annonces identiques répétées par un même recruteur) : une offre mal classée reste possible dans les deux sens.",
         f"Le salaire n'est affiché que dans {pct(n_sal, n)} % des offres ; les moyennes ne reflètent que les employeurs "
         "qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
         "Une même offre peut être republiée plusieurs fois, ou par plusieurs agences : les volumes peuvent être gonflés.",
