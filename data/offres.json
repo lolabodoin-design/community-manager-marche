@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "derniere_maj": "2026-12-16T15:44:56+00:00",
+ "derniere_maj": "2026-12-17T11:25:01+00:00",
  "canal": "API France Travail — Offres d'emploi v2",
  "requete": "community manager",
  "code_rome": "E1101",
@@ -20,12 +20,150 @@
     "motsCles": "community manager"
    },
    "ok": true,
-   "recuperees": 120,
-   "total_api": 120
+   "recuperees": 123,
+   "total_api": 123
   }
  ],
- "nombre_offres": 120,
+ "nombre_offres": 123,
  "offres": [
+  {
+   "id": "217SXPR",
+   "intitule": "Community manager",
+   "entreprise": "STATION PIZZA",
+   "lieu": "06 - GRASSE",
+   "departement": "06",
+   "code_postal": "06130",
+   "contrat": "CDD - 6 Mois",
+   "type_contrat": "CDD",
+   "nature_contrat": "Contrat travail",
+   "alternance": false,
+   "duree_travail": "35H/semaine\nTravail en journée",
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "Débutant accepté",
+   "qualification": "Employé qualifié",
+   "secteur": "Restauration de type rapide",
+   "naf": "56.10C",
+   "rome_code": "E1101",
+   "rome_libelle": "Community manager",
+   "appellation": "Community manager",
+   "competences": [
+    "Animer un réseau, une communauté",
+    "Analyser des échanges communautaires en ligne"
+   ],
+   "qualites": [],
+   "description": "Station Pizza à Grasse est une enseigne dynamique et gourmande ! Pour accompagner notre développement et faire rayonner notre image, nous recherchons un(e) Community Manager passionné(e) pour devenir la voix de notre pizzeria sur les réseaux sociaux.\n\nVos missions\nVéritable ambassadeur/ambassadrice de notre enseigne, vous aurez pour missions :\n\nAnimation des réseaux sociaux : Gérer et dynamiser nos comptes (Instagram, Facebook, TikTok, etc.).\nCréation de contenu : Réaliser des photos et vidéos attractives de nos produits, de l'équipe et de l'ambiance pour faire saliver notre communauté.\nEngagement client : Répondre aux commentaires et messages privés avec réactivité et convivialité.\nVeille créative : Identifier les tendances \"food\" et les nouveaux formats pour proposer des contenus originaux.\nPromotion : Valoriser nos offres spéciales, nos nouveautés et nos événements.\n\nProfil recherché : deux parcours possibles !\n1. Vous avez déjà une expérience en digital ?\nVous maîtrisez les codes des réseaux sociaux, vous avez un œil créatif (photo/vidéo) et vous savez rédiger des légendes percutantes. Vous êtes autonome et force de proposition.\n\n2. Vous êtes débutant(e) et passionné(e) ?\nVous maîtrisez parfaitement les réseaux sociaux à titre personnel et vous souhaitez en faire votre métier ? Nous vous accompagnons !\nNous offrons la possibilité de réaliser une POEI (Préparation Opérationnelle à l'Emploi Individuelle). Ce dispositif vous permettra de suivre une formation adaptée pour acquérir les compétences professionnelles nécessaires avant de confirmer votre intégration en CDD.\n\nConditions de travail\nContrat : CDD de 6 mois.\nRythme de travail : Du lundi au vendredi, de 09h00 à 17h00.\nAvantage majeur : Travail en journée avec vos week-ends libres !",
+   "date_publication": "2026-12-17",
+   "date_actualisation": "2026-12-17",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SXPR",
+   "requetes": [
+    "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9866401",
+   "intitule": "Alternance Assistant Community Manager - Boulogne-Billancourt (H/F)",
+   "entreprise": "ISCOD",
+   "lieu": "92 - Boulogne-Billancourt",
+   "departement": "92",
+   "code_postal": "92100",
+   "contrat": "CDD - 12 Mois",
+   "type_contrat": "CDD",
+   "nature_contrat": "Contrat apprentissage",
+   "alternance": true,
+   "duree_travail": null,
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "1 An(s)",
+   "qualification": null,
+   "secteur": null,
+   "naf": null,
+   "rome_code": "E1101",
+   "rome_libelle": "Community manager",
+   "appellation": "Community manager",
+   "competences": [],
+   "qualites": [],
+   "description": "L'ISCOD, spécialiste de la formation en Digital Learning, recherche pour son entreprise partenaire, spécialisée dans les assurances, un.e Assistant Community Manager, pour préparer l'une de nos formations diplômantes reconnues par l'Etat, de niveau 4 à niveau 7 (Bac, Bac+2, Bachelor/Bac+3 ou Mastère/Bac+5).Choisissez l'alternance nouvelle génération avec l'ISCOD !\nLES MISSIONS\nSuivi et animation des différents comptes de réseaux sociauxRédiger et relayer des contenus permettant le développement de la visibilité et notoriété de nos marquesModérer et gérer la communauté en ligne Mettre en place des partenariats et échanges de liens\n\nPROFIL RECHERCHE\nVous êtes le ou la candidat(e) idéal(e) si :Excellent niveau d'anglais parlé et écris (C1) Expérience en commercial / business Appétence pour les réseaux sociaux Vous préparez un Master Vous êtes éligible à une formation Bac+2 à Bac+5 (diplôme validé ou en cours de validation)Poste basé à Boulogne-Billancourt (92100)Rémunération selon niveau d'études + âge. Formation prise en charge à 100% par l'entreprise.Vous êtes intéressé(e) par cette offre d'emploi en alternance ? Postulez dès maintenant !",
+   "date_publication": "2026-12-17",
+   "date_actualisation": "2026-12-17",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9866401",
+   "requetes": [
+    "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9844196",
+   "intitule": "Community manager (H/F)",
+   "entreprise": "ATH Formation",
+   "lieu": "92 - Hauts-de-Seine",
+   "departement": "92",
+   "code_postal": null,
+   "contrat": "CDD - 12 Mois",
+   "type_contrat": "CDD",
+   "nature_contrat": "Contrat apprentissage",
+   "alternance": true,
+   "duree_travail": null,
+   "salaire": "Mensuel de 800.0 Euros à 1400.0 Euros",
+   "salaire_complement": null,
+   "experience": "Débutant accepté",
+   "qualification": null,
+   "secteur": "Conseil pour les affaires et autres conseils de gestion",
+   "naf": "70.22Z",
+   "rome_code": "E1101",
+   "rome_libelle": "Community manager",
+   "appellation": "Community manager",
+   "competences": [],
+   "qualites": [],
+   "description": "Description du poste Animer les différents réseaux sociaux de l'entreprise.***Créer et publier des contenus adaptés aux différentes plateformes.***Participer à la définition et au suivi du calendrier éditorial.***Rédiger des publications, articles et contenus digitaux.***Réaliser des visuels et contenus engageants.***Répondre aux commentaires et messages de la communauté.***Développer et fidéliser la communauté.***Effectuer une veille sur les tendances et actualités des réseaux sociaux.***Suivre les statistiques et analyser les performances des publications.***Proposer de nouvelles idées afin d'améliorer la visibilité et l'engagement.***Participer aux différentes actions de communication et de marketing digital.\n\nDescription du profil Vous êtes intéressé(e) par la communication, le marketing digital et les réseaux sociaux.***Une formation ou des connaissances dans ces domaines sont un plus.***Vous êtes à l'aise avec les réseaux sociaux et les outils digitaux.***Vous disposez de bonnes qualités rédactionnelles.***Vous êtes créatif(ve), curieux(se) et force de proposition.***Vous êtes dynamique, organisé(e) et autonome.***Vous appréciez le travail en équipe.***Une première expérience en communication ou community management est appréciée, mais les profils débutants et motivés sont les bienvenus.",
+   "date_publication": "2026-12-17",
+   "date_actualisation": "2026-12-17",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9844196",
+   "requetes": [
+    "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "217SSZT",
+   "intitule": "Social Media Manager (H/F)",
+   "entreprise": "NOVO NORDISK PRODUCTION SAS",
+   "lieu": "28 - CHARTRES",
+   "departement": "28",
+   "code_postal": "28000",
+   "contrat": "CDI",
+   "type_contrat": "CDI",
+   "nature_contrat": "Contrat travail",
+   "alternance": false,
+   "duree_travail": "35H/semaine\nTravail en journée",
+   "salaire": "Annuel de 50000.0 Euros à 68000.0 Euros",
+   "salaire_complement": "Primes Intéressement / participation",
+   "experience": "8 An(s)",
+   "qualification": "Cadre",
+   "secteur": "Fabrication de préparations pharmaceutiques",
+   "naf": "21.20Z",
+   "rome_code": "E1124",
+   "rome_libelle": "Social media manager - Responsable des médias sociaux",
+   "appellation": "Social media manager",
+   "competences": [
+    "Analyser les tendances des réseaux sociaux",
+    "Définir une stratégie de communication",
+    "Veiller à la cohérence de l'image de l'entreprise sur l'ensemble des déclinaisons de la communication et des supports (éditorial, Web, Intranet, événements, médias, réseaux sociaux)"
+   ],
+   "qualites": [
+    "Faire preuve de sens des responsabilités",
+    "Organiser son travail selon les priorités et les objectifs",
+    "Etre force de proposition"
+   ],
+   "description": "Votre impact commence ici:\n\nÀ Chartres, les projets, les équipes et les histoires qui font avancer notre mission méritent d'être vus et entendus. En tant que Social Media Manager, vous définissez et déployez une stratégie social media pour renforcer la visibilité du site, notamment sur LinkedIn. Vous créez des contenus engageants, accompagnez nos leaders et coordonnez des campagnes digitales pour valoriser nos initiatives et notre engagement auprès des personnes vivant avec une maladie chronique grave.\n\nCe que vous apportez:\n\nCe poste autonome s'adresse à un profil confirmé, capable de construire une stratégie et de la traduire en contenus et actions concrètes.\n\n- Bac+5 en communication, marketing digital, webjournalisme, brand content ou social media management.\n- Environ 7 à 10 ans d'expérience en communication digitale ou social media, avec une solide pratique de la gestion de comptes sociaux.\n- Expérience en pharma, luxe, automobile ou agence bienvenue.\n- Expérience du pilotage d'agences et de prestataires externes.\n- Maîtrise des calendriers éditoriaux, de la création de contenus, de la rédaction et du reporting des KPI.\n- Expérience des projets digitaux transverses et campagnes multicanales, en lien avec les RH, le juridique et la compliance.\n- Excellentes capacités rédactionnelles, créativité, rigueur, agilité, réactivité, esprit d'équipe et orientation résultats.\n- Anglais courant, de niveau opérationnel.\n\nUne expérience en groupe, sur un site de production ou en agence est un plus, sans être indispensable.\n\nCe que vous ferez:\nDéfinir la stratégie social media du site, avec LinkedIn et YouTube en priorité, et construire le calendrier éditorial autour des temps forts : partenariats, événements et Journées mondiales.\nCréer des posts, vidéos, infographies et articles ; adapter et valider les contenus avec les équipes concernées et la filiale France, dans le respect des exigences réglementaires.\nValoriser les collaborateurs, les actualités du site et son évolution à travers des contenus utiles et engageants.\nAccompagner les directeurs et leaders dans leur présence sur LinkedIn : profils, publications et bonnes pratiques.\nConcevoir et coordonner des plans de communication à 360° et des campagnes multicanales avec les agences et prestataires.\nAnimer les communautés, gérer la modération et les messages privés, suivre l'e-réputation, les KPI, la veille et le budget ; alerter sur les sujets sensibles.\n\nAvec qui vous travaillerez:\n\nVous rejoignez l'équipe Communications and Public Affairs de Chartres. Vous collaborez avec la production, les fonctions administratives, la filiale France, les RH, le juridique, la compliance, les équipes réglementaires et de communication du Pôle Pharma, ainsi qu'avec les agences, associations de patients et acteurs locaux de Chartres et de l'Eure-et-Loir. Votre rôle : relier ces interlocuteurs et faire avancer les contenus et campagnes.\n\nCe que vous pouvez attendre ici:\n\nUn poste autonome et visible, avec la possibilité de proposer, créer et décider, au contact d'équipes et de partenaires variés.",
+   "date_publication": "2026-12-17",
+   "date_actualisation": "2026-12-17",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SSZT",
+   "requetes": [
+    "mots-clés « community manager »"
+   ]
+  },
   {
    "id": "217SBRS",
    "intitule": "Community manager (H/F)",
@@ -110,8 +248,40 @@
    ],
    "description": "Notre cabinet d'ophtalmologie recherche un(e) community manager pour prendre en charge l'ensemble de notre communication sur les reseaux sociaux. Vous travaillez en binome direct avec le medecin, qui vous apporte le contenu medical et valide chaque publication, et vous en assurez la mise en forme, la realisation et la diffusion.\nVos missions\n- Piloter la strategie de communication du cabinet sur les reseaux sociaux (Instagram, Facebook, LinkedIn, TikTok) et en assurer la ligne editoriale.\n- Produire les contenus : visuels, videos courtes, montages, stories, publications et reels.\n- Realiser des films informatifs avec le medecin : preparation des sujets, tournage, montage, sous-titrage et mise en ligne.\n- Assurer le suivi editorial avec le medecin : proposition de sujets, preparation des tournages, validation des contenus avant diffusion.\n- Animer les communautes : repondre aux commentaires et messages, modérer, orienter les demandes de rendez-vous vers le secretariat.\n- Suivre les performances (portee, engagement, croissance) et proposer des ajustements, avec un reporting regulier au medecin referent.\n- Veiller a la conformite des publications : information de sante grand public, respect du secret medical et des regles deontologiques, absence de promesse therapeutique.\nVous serez donc amener à vous déplacer sur nos différents sites d'exercices.",
    "date_publication": "2026-12-16",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217RVGS",
+   "requetes": [
+    "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9840768",
+   "intitule": "Community Manager H/F",
+   "entreprise": "Entreprise non précisée",
+   "lieu": "77 - Coulommes",
+   "departement": "77",
+   "code_postal": "77580",
+   "contrat": "CDI",
+   "type_contrat": "CDI",
+   "nature_contrat": "Contrat travail",
+   "alternance": false,
+   "duree_travail": null,
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "Débutant accepté",
+   "qualification": null,
+   "secteur": null,
+   "naf": null,
+   "rome_code": "E1101",
+   "rome_libelle": "Community manager",
+   "appellation": "Community manager",
+   "competences": [],
+   "qualites": [],
+   "description": "Description du poste :\n\nOFFRE D'EMPLOI - COMMUNITY MANAGER (H/F)\n\nDans le cadre du développement de notre marque, nous recherchons un(e) Community Manager passionné(e) par les réseaux sociaux, la création de contenu et les formats courts, capable de faire vivre notre univers au quotidien et de renforcer le lien avec notre communauté.\n\nVos missions :\n\n* Création et montage de vidéos courtes (Reels / TikTok) à partir de nos coulisses, de la production, de la vie d'équipe et des temps forts de la marque en format facecam et voix off\n* Conception de carrousels informatifs, créatifs et engageants (branding, storytelling, produits, coulisses)\n* Utilisation quotidienne et fluide de CapCut et Canva pour le montage vidéo et le design graphique\n* Animation des stories : publication régulière, interactions avec la communauté, sondages, questions, reposts, teasing, mise en avant des produits et de l'équipe\n* Programmation et publication des contenus selon un planning éditorial\n* Veille permanente sur les tendances TikTok / Instagram et adaptation à notre univers\n* Proposition de concepts créatifs, formats innovants, idées de contenus et axes d'amélioration pour développer l'engagement et la visibilité\n* Participation à la construction et au respect de l'image de marque et de la ligne éditoriale\n\nProfil recherché :\n\n* Vous êtes créatif(ve), curieux(se) et force de proposition\n* Vous maîtrisez les codes des réseaux sociaux et comprenez ce qui capte l'attention\n* Vous êtes à l'aise avec les formats face caméra, les vidéos immersives et le storytelling\n* Vous êtes autonome, organisé(e) et capable de gérer plusieurs contenus en parallèle\n* Une sensibilité à l'univers food, lifestyle est un vrai plus\n\nCe que nous offrons :\n\n* Un poste au cœur d'une marque en forte croissance\n* Un environnement dynamique, humain et créatif\n* Une vraie liberté créative avec de l'impact réel sur la visibilité de la marque\n* La possibilité de faire évoluer le poste selon vos compétences et vos idées\n\nType d'emploi : Temps plein, CDI\n\nLieu du poste : En présentiel à VARENNES-SUR-SEINE (77)\n\nType d'emploi : Temps plein, CDI\n\nRémunération : 2 334,00€ par mois\n\nCapacité à faire le trajet ou à déménager:\n* 77130 Varennes-sur-Seine: Faire le trajet sans problème ou prévoir un déménagement avant de prendre son poste (Requis)\n\nQuestion(s) de présélection:\n* Poste urgent : pouvez-vous commencer dans un délai de 10 jours ?\n\nLieu du poste : En présentiel",
+   "date_publication": "2026-12-16",
+   "date_actualisation": "2026-12-16",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9840768",
    "requetes": [
     "code ROME E1101",
     "mots-clés « community manager »"
@@ -146,6 +316,37 @@
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9818606",
    "requetes": [
     "code ROME E1101",
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9840131",
+   "intitule": "Alternance en marketing digital - Community manager - création de contenu social media F/H - Camping Village de la Guyonnière",
+   "entreprise": "Camping Village de la Guyonnière",
+   "lieu": "85 - Saint-Julien-des-Landes",
+   "departement": "85",
+   "code_postal": "85150",
+   "contrat": "CDD - 12 Mois",
+   "type_contrat": "CDD",
+   "nature_contrat": "Cont. professionnalisation",
+   "alternance": true,
+   "duree_travail": "35H/semaine",
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "Débutant accepté",
+   "qualification": null,
+   "secteur": "Terrains de camping et parcs pour caravanes ou véhicules de loisirs",
+   "naf": "55.30Z",
+   "rome_code": "M1620",
+   "rome_libelle": "Assistant / Assistante marketing",
+   "appellation": "Assistant / Assistante marketing",
+   "competences": [],
+   "qualites": [],
+   "description": "Pour renforcer la communication et la présence digitale du camping, nous sommes à la recherche d'un.e. stagiaire ou d'un.e. alternant.e. en marketing digital pour mars 2027, avec un focus sur la création de contenus à destination des réseaux sociaux.\n \n \n \nEn lien direct avec la responsable marketing et communication, tu seras en charge de l'animation des réseaux sociaux du camping (Facebook, Instagram, TikTok), en français et en anglais.\n \nTu assureras la création de contenus, la modération et la réponse aux messages privés. \n \n \n \nTes missions : \n \n \n \nSocial Media \n \n- \nMise en place d'un médiaplanning\n \n- \nCréation de contenus : \n \n-  \n- \nCaptation photo et vidéo \n \n- \nPost-production (Reels, posts publicitaires, vidéos promotionnelles, témoignages clients.)\n \n \n \n- \nRédaction \n \n- \nSuivi de partenariats d'influence \n \n \n \n \nMissions annexes\n \n- \nParticipation à la communication globale du camping (site web, newsletter)\n \n- \nCréation de supports de communication\n \n- \nLancement de produits et développement de nouvelles offres \n \n \n \n \nDate de début de contrat souhaité : mars 2027 \n \nNous étudierons toutes les possibilités.Ce poste est fait pour toi si : \n \n- Tu es de nature dynamique et créative, \n- Tu es autonome et source de proposition, \n- Tu maîtrise la rédaction, tant d'un point de vue story telling qu'orthographique, \n- Tu as une très bonne maîtrise de l'anglais écrit et parlé, tu es à l'aise pour parler en public, \n- Tu es passionné par le digital et la communication, tu sais rebondir sur les tendances, \n- Tu maîtrises les outils de création graphique / montage vidéo. \n \n \n \nC'est un plus si : \n \n- Tu maîtrises les bases du SEO, \n- Tu connais l'univers de l'HPA.",
+   "date_publication": "2026-12-16",
+   "date_actualisation": "2026-12-16",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9840131",
+   "requetes": [
     "mots-clés « community manager »"
    ]
   },
@@ -221,6 +422,37 @@
    "date_publication": "2026-12-16",
    "date_actualisation": "2026-12-16",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/217SBSW",
+   "requetes": [
+    "mots-clés « community manager »"
+   ]
+  },
+  {
+   "id": "9841069",
+   "intitule": "Social Media Manager (H/F)",
+   "entreprise": "Entreprise non précisée",
+   "lieu": "44 - Loire-Atlantique",
+   "departement": "44",
+   "code_postal": null,
+   "contrat": "CDI",
+   "type_contrat": "CDI",
+   "nature_contrat": "Contrat travail",
+   "alternance": false,
+   "duree_travail": null,
+   "salaire": null,
+   "salaire_complement": null,
+   "experience": "Débutant accepté",
+   "qualification": null,
+   "secteur": null,
+   "naf": null,
+   "rome_code": "E1124",
+   "rome_libelle": "Social media manager - Responsable des médias sociaux",
+   "appellation": "Social media manager - Responsable des médias sociaux",
+   "competences": [],
+   "qualites": [],
+   "description": "Responsable création de contenu & croissance digitale (H/F)\n\nCDI à temps partiel - Nantes / 18 000 à 25 000 € brut annuel\n\nTu ne veux pas simplement créer du contenu. Tu veux obtenir des résultats.\n\nChez Atelier 1053, nous concevons, fabriquons et installons du mobilier d'intérieur sur mesure depuis plus de 10 ans.\n\n* Plus de 1 500 projets réalisés.\n* Une communauté de 13 000 abonnés sur Instagram.\n* Un showroom à Nantes.\n* Un atelier de fabrication à Mésanger.\n* Une entreprise ambitieuse, qui souhaite bousculer les codes de son secteur.\n\nAujourd'hui, nous voulons franchir un nouveau cap dans notre développement digital et nous recherchons la personne qui nous permettra d'y parvenir.\n\nTa mission\n\nDévelopper la notoriété de deux marques : Atelier 1053 et Designer Emmanuel, principalement sur Instagram et Facebook.\n\n* Imaginer des concepts de contenus atypiques et différenciants.\n* Construire et piloter notre stratégie éditoriale.\n* Filmer nos réalisations, nos équipes et les coulisses de l'entreprise.\n* Préparer et diriger les tournages avec Emmanuel, le fondateur.\n* Coordonner nos ressources de montage et de publication.\n* Tester de nouvelles approches, analyser les résultats et accélérer sur ce qui fonctionne.\n* Transformer notre visibilité en opportunités commerciales.\n\nLe tempérament que nous recherchons\n\nNous recherchons une personnalité avant de rechercher un diplôme.\n\n* Proactif : tu n'attends pas que l'on te dise quoi faire.\n* Dans l'action : tu préfères expérimenter une idée plutôt que passer des semaines à en discuter.\n* Audacieux : tu oses sortir des codes et remettre en question les habitudes.\n* Engagé : tu t'investis pleinement dans les missions qui te sont confiées.\n* Orienté performance : tu sais analyser tes résultats et te remettre en question.\n* Exigeant : tu accordes autant d'importance à la qualité qu'à l'efficacité.\n* Autonome : tu sais prendre des décisions et mobiliser les ressources à ta disposition.\n\nNous ne voulons pas simplement quelqu'un de créatif. Nous voulons quelqu'un qui sait transformer sa créativité en résultats concrets.\n\nNotre ambition pour fin 2027 Atelier 1053 à 50 000\n\nAbonnés Instagram\n\nActuellement : Designer Emmanuel à 10 000\n\nAbonnés Instagram\n\nActuellement : 70\n\nUne croissance organique, sans achat d'abonnés, avec une véritable contribution au développement de l'entreprise.\n\nCe que nous te proposons\n\n* CDI sur une base de 25 heures par semaine, modulable selon ton profil.\n* Rémunération de 18 000 à 25 000 € brut annuel, selon ton expérience et tes compétences.\n* Liberté créative importante.\n* Ressources humaines dédiées au montage et à la publication.\n* Quatre heures hebdomadaires de disponibilité du fondateur pour les tournages préparés.\n* Présence physique à Nantes, Mésanger et ponctuellement sur nos chantiers.\n\nComment nous convaincre ?\n\nAu-delà de ton CV, présente-nous :\n\n* Des contenus dont tu es particulièrement fier.\n* Des résultats concrets que tu as obtenus.\n* Une idée originale que tu aimerais expérimenter chez Atelier 1053.\n\nNous ne recherchons pas quelqu'un qui entretient notre visibilité. Nous recherchons quelqu'un qui la fait grandir.\n\nRémunération : 21 700,00€ à 25 000,00€ par an\n\nLieu du poste : En présentiel",
+   "date_publication": "2026-12-16",
+   "date_actualisation": "2026-12-16",
+   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9841069",
    "requetes": [
     "mots-clés « community manager »"
    ]
@@ -545,38 +777,6 @@
    "date_actualisation": "2026-12-14",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9755043",
    "requetes": [
-    "mots-clés « community manager »"
-   ]
-  },
-  {
-   "id": "9753591",
-   "intitule": "Manager H/F",
-   "entreprise": "Entreprise non précisée",
-   "lieu": "06 - Alpes-Maritimes",
-   "departement": "06",
-   "code_postal": null,
-   "contrat": "CDI",
-   "type_contrat": "CDI",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "1 An(s)",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Community manager",
-   "competences": [],
-   "qualites": [],
-   "description": "Vous avez :\n\n* Le sens des responsabilités et de l'organisation\n* Un véritable esprit d'équipe et de leadership\n* Le goût du challenge et de la performance\n* L'envie de faire progresser vos collaborateurs et de les accompagner dans leur développement\n* Une forte orientation client et le sens du service\n* L'envie de donner un nouvel élan à votre carrière dans une entreprise en pleine croissance\n\nNous avons :\n\n* Des équipes dynamiques pouvant aller jusqu'à 40 collaborateurs à encadrer et développer\n* Un environnement stimulant où chaque journée est différente\n* De réelles perspectives d'évolution au sein d'un groupe en fort développement\n* Un parcours d'intégration et de formation personnalisé pour vous accompagner vers la réussite\n* Des outils et un accompagnement pour développer vos compétences managériales et opérationnelles\n\nVos missions\n\n* Animer, encadrer et motiver les équipes au quotidien\n* Garantir la satisfaction de nos clients et la qualité de service\n* Veiller au respect des procédures, des normes d'hygiène et de sécurité alimentaire\n* Participer à la gestion des plannings, des stocks et des indicateurs de performance\n* Développer les compétences de vos collaborateurs et accompagner leur montée en compétences\n* Contribuer à l'atteinte des objectifs du restaurant en matière de qualité, de chiffre d'affaires et de rentabilité\n\nCe que nous vous proposons\n\n* Prime sur objectifs\n* Repas pris en charge selon les conditions en vigueur\n* Congés supplémentaires\n* Mutuelle et prévoyance avantageuses\n* Dispositif Action Logement (1 % Logement)\n* Réductions tarifaires auprès de plus de 4 000 enseignes partenaires\n* Aides financières et accompagnement social via nos partenaires\n* Possibilités d'évolution rapide vers des postes de Directeur Adjoint ou Directeur de Restaurant\n\nRejoignez une enseigne reconnue, dynamique et ambitieuse, où votre engagement et votre leadership feront la différence au quotidien !\n\nType d'emploi : Temps plein, CDI\n\nRémunération : à partir de 29 000,00€ par an\n\nLieu du poste : En présentiel",
-   "date_publication": "2026-12-13",
-   "date_actualisation": "2026-12-13",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9753591",
-   "requetes": [
-    "code ROME E1101",
     "mots-clés « community manager »"
    ]
   },
@@ -1104,38 +1304,6 @@
    ]
   },
   {
-   "id": "9628380",
-   "intitule": "Alternance Community manager - Montreuil (H/F)",
-   "entreprise": "ISCOD",
-   "lieu": "93 - Montreuil",
-   "departement": "93",
-   "code_postal": "93100",
-   "contrat": "CDD - 12 Mois",
-   "type_contrat": "CDD",
-   "nature_contrat": "Contrat apprentissage",
-   "alternance": true,
-   "duree_travail": null,
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "1 An(s)",
-   "qualification": null,
-   "secteur": null,
-   "naf": null,
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Community manager",
-   "competences": [],
-   "qualites": [],
-   "description": "L'ISCOD, spécialiste de la formation en Digital Learning, recherche pour son entreprise partenaire, spécialisée dans la production créative de contenus, un.e Community manager, pour préparer l'une de nos formations diplômantes reconnues par l'Etat, de niveau 4 à niveau 7 (Bac, Bac+2, Bachelor/Bac+3 ou Mastère/Bac+5).Choisissez l'alternance nouvelle génération avec l'ISCOD !\nLES MISSIONS\nParticipation à la réflexion éditoriale et au développement de nouveaux concepts de contenu pour bwater.Création de contenus photo et vidéo pour nos différentes plateformes (Instagram, TikTok, LinkedIn).Captation des coulisses de nos productions, shootings et événements.Montage vidéo et création de supports graphiques.Veille créative, culturelle et social media.Participation à la gestion du calendrier éditorial, à la publication et au suivi des performances des contenus.Participation au développement de projets créatifs internes.\n\nPROFIL RECHERCHE\nVous êtes le ou la candidat(e) idéal(e) si :Vous suivez une formation en création de contenu et/ou social media.Vous avez déjà une expérience en création de contenu.Vous êtes créatif(ve), curieux(se), autonome et force de proposition.Vous maîtrisez les outils de montage vidéo et de création graphique.Vous comprenez les codes des différentes plateformes sociales.Vous êtes à l'aise en anglais.Vous aimez autant imaginer des concepts que les concrétiser.Vous êtes éligible à une formation Bac+2 à Bac+5 (diplôme validé ou en cours de validation)Poste basé à Montreuil (93100)Rémunération selon niveau d'études + âge. Formation prise en charge à 100% par l'entreprise.Vous êtes intéressé(e) par cette offre d'emploi en alternance ? Postulez dès maintenant !",
-   "date_publication": "2026-12-09",
-   "date_actualisation": "2026-12-09",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/9628380",
-   "requetes": [
-    "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
    "id": "9607853",
    "intitule": "Social media manager / Responsable des médias sociaux (H/F)",
    "entreprise": "Michael Page",
@@ -1269,7 +1437,7 @@
    "qualites": [],
    "description": "Fiche de poste : Content & Social Media Manager (CDI)\n\nMissions principales\n\nStratégie et ligne éditoriale\n\nDéfinir le planning de publication, le ton de la marque et les objectifs (notoriété,\n\nacquisition, marque employeur).\n\nConstruire et tenir la grille Instagram et le planning des stories, à partir des projets et\n\nthématiques fixés par la Responsable Communication & Marketing, en lien avec le\n\nResponsable Image pour la DA.\n\nCréation et coordination de contenus\n\nProduire ou superviser des articles, vidéos courtes (Reels, TikTok), visuels et posts\n\nadaptés à chaque plateforme (Instagram, LinkedIn, Facebook, TikTok).\n\nPiloter la rédaction des captions et des articles édito du site : l'alternante rédige les\n\npremières versions, tu relis et valides.\n\nContrat CDI, temps plein\n\nRattachement Anaïs, Responsable Communication & Marketing\n\nEncadre Une alternante social media / UGC\n\nLieu : Paris\n\nPrise de poste Dès que possible\n\nBriefer la graphiste sur les templates stories, les visuels social media et la déclinaison\n\ndes assets de chaque opération commerciale, en lien avec le Responsable E-\n\ncommerce.\n\nAnimation et veille\n\nModérer les échanges, surveiller l'e-réputation, suivre les tendances et gérer les\n\néventuelles crises.\n\nSuperviser le community management assuré par l'alternante.\n\nAnalyse et paid\n\nSuivre les indicateurs de performance (engagement, portée, conversions) et\n\noptimiser le SEO social.\n\nPiloter les campagnes sponsorisées (social paid) avec l'agence d'acquisition digitale :\n\nangles, briefs et déclinaisons d'environ 50 créas par mois.\n\nPiloter l'affiliation et produire un reporting mensuel organique et paid, avec des\n\nrecommandations.\n\nAssurer une veille ads Meta pour partager des concepts tendance et novateurs, et\n\nmettre en place des A/B tests.\n\nManagement\n\nEncadrer l'alternante social media au quotidien : briefs, priorités, feedback, suivi de\n\nses objectifs d'alternance.\n\nTon profil\n\n3 à 5 ans d'expérience en social media et paid social, idéalement dans une marque\n\nDTC, mode ou lifestyle.\n\nUne expérience concrète de production de créas ads en volume sur Meta et TikTok,\n\navec des résultats chiffrés.\n\nLa culture du test et de la donnée : tu sais lire un tableau de bord et en tirer une\n\ndécision.\n\nAutonome en montage (CapCut, Premiere) et en visuels simples (Canva, Figma).\n\nUne première expérience d'encadrement de stagiaire ou d'alternant est un plus.\n\nUne vraie plume (ton de marque, captions, articles) et une sensibilité à la mode\n\nresponsable et à l'univers de Flotte.",
    "date_publication": "2026-12-08",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9562903",
    "requetes": [
     "mots-clés « community manager »"
@@ -1530,7 +1698,7 @@
    "qualites": [],
    "description": "Nous recherchons pour le compte de notre client, un acteur majeur du secteur des services financiers, un Digital Marketing Manager (F/H). Ce poste, basé à Puteaux (92), est à pourvoir très rapidement dans le cadre d'une tâche d'intérim du 07/12/2026 au 24/03/2027.Rattaché(e) à l'équipe marketing opérationnel et en étroite collaboration avec le Senior Social Media Marketing Manager, vous pilotez les campagnes digitales axées sur la génération de la demande et de leads B2B. \n\nVos principales tâches consistent à :\n\nPilotage d'agence et campagnes Paid Media : briefer et challenger l'agence média pour la planification, l'exécution, le trafficking et le reporting des campagnes payantes (PPC/SEM, programmatique, Google Marketing Platform, LinkedIn Campaign Manager, Meta Business Manager, YouTube, Spotify) sur des objectifs de notoriété, d'engagement, de génération de leads ou d'ABM.\n\nPréparation et assets : définir les audiences, les tests de segmentation et les stratégies de retargeting ; contribuer à la création et à l'optimisation des textes et concepts créatifs (y compris via des outils d'IA) dans le respect de l'identité de marque et des exigences réglementaires.\n\nAnalyse, reporting et suivi budgétaire : analyser les données web analytics (Google Analytics / Adobe Analytics), réaliser des benchmarks et reportings exploitables, et participer au suivi budgétaire (bons de commande, rapprochement des factures).\nConditions et rémunération :\n\nDurée / Période : prise de poste dès que possible jusqu'au 24/03/2027.\n\nStatut : Cadre (forfait jour).\n\nRémunération : forfait journalier de 141,65 € brut/jour.\n\nOrganisation : télétravail possible à raison de 2 à 3 jours par semaine (sous réserve d'autonomie et validation managériale).",
    "date_publication": "2026-12-06",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9542049",
    "requetes": [
     "mots-clés « community manager »"
@@ -1995,7 +2163,7 @@
    "qualites": [],
    "description": "Votre rôle au sein de l'équipe Rattaché(e) au pôle Réseaux Sociaux, vous prendrez en charge les tâches suivantes :    L'animation éditoriale et la promotion des programmes du Groupe TF1 sur les principaux réseaux sociaux des comptes Chaîne et Programmes. (Facebook, Instagram, Twitter, Tik Tok, SnapChat, Youtube) La production de contenus sociaux (Tournage, montage, créas.) La modération des commentaires L'élaboration et rédaction de brief créa La veille, reporting, mesure d'audience et listening",
    "date_publication": "2026-12-04",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9470149",
    "requetes": [
     "code ROME E1101",
@@ -2120,44 +2288,9 @@
    "qualites": [],
    "description": "Notre client est une agence média reconnue, portée par l'expertise technique, la proximité client et une culture d'équipe collaborative. Dans le cadre du développement de son pôle digital, l'agence recrute un(e) Responsable Paid Social Media confirmé(e) pour piloter l'un de ses comptes majeurs.Rattaché(e) à la direction du Pôle Digital, vous prenez le leadership stratégique, opérationnel et managérial sur le périmètre Paid Social Media pour l'un des clients majeurs de l'agence.\n\nEn binôme avec un autre Responsable, vous incarnez l'expertise média social de l'équipe et participez activement à sa montée en compétences.\n\nVos responsabilités clés :\n\n- Conseil stratégique & relation client :\nTraduire les enjeux business du client en stratégies d'activation Social Ads à fort impact (notoriété, considération, conversion).\nConstruire et animer les présentations stratégiques, bilans de campagnes et recommandations prospectives.\n\n-Pilotage média & performance :\nSuperviser et optimiser les dispositifs publicitaires de A à Z (Meta, TikTok, LinkedIn, Pinterest, Snapchat).\nPiloter les arbitrages budgétaires, les ciblages et l'atteinte des KPI (Brand et E-commerce).\n\nManagement & développement d'équipe :\n-Encadrer et faire monter en compétences vos collaborateurs au quotidien (suivi d'activité, formation, plans de progression).\n-Développer l'expertise collective de l'agence : ateliers d'acculturation, animation de formations internes et partage des best practices.\n\n-Avant-vente & rayonnement :\nParticiper activement aux réponses à appels d'offres et aux soutenances clients en apportant la valeur ajoutée Social Ads.\nAssurer une veille sectorielle de pointe sur les algorithmes, les nouveaux formats et les régies.\n\n=> Les atouts du poste :\nUn équilibre réel entre vision stratégique, pilotage de budgets d'envergure et transtâche d'expertise.\nUne équipe soudée et tournée vers l'excellence opérationnelle.",
    "date_publication": "2026-12-04",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9470231",
    "requetes": [
-    "mots-clés « community manager »"
-   ]
-  },
-  {
-   "id": "217FCGF",
-   "intitule": "Community manager H/F",
-   "entreprise": "CRIT",
-   "lieu": "65 - Saint-Pé-de-Bigorre",
-   "departement": "65",
-   "code_postal": "65270",
-   "contrat": "CDD - 11 Mois",
-   "type_contrat": "CDD",
-   "nature_contrat": "Contrat travail",
-   "alternance": false,
-   "duree_travail": "35H/semaine\nTravail les week-ends et jours fériés",
-   "salaire": "Mensuel de 2000.0 Euros à 2500.0 Euros",
-   "salaire_complement": null,
-   "experience": "1 An(s)",
-   "qualification": "Employé qualifié",
-   "secteur": "Activités des agences de travail temporaire",
-   "naf": "78.20Z",
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Community manager",
-   "competences": [
-    "Animer un réseau, une communauté",
-    "Analyser des échanges communautaires en ligne"
-   ],
-   "qualites": [],
-   "description": "Notre agence recrute, pour le compte d'un client spécialisé dans le secteur du tourisme, un-e Community Manager & Chargé-e de développement commercial.\n\nVéritable ambassadeur-rice de l'entreprise, le-la candidat-e retenu-e assurera la promotion du site touristique et contribuera activement à l'accroissement de sa fréquentation. Travaillant en étroite collaboration avec la direction, il-elle élaborera et mettra en oeuvre la stratégie de communication et les actions commerciales.\n\nMissions principales :\n\n- Animer les réseaux sociaux : création de contenus attractifs, planification des publications, interaction avec la communauté, gestion des avis en ligne et suivi des performances (Facebook, Instagram, etc.)\n- Concevoir et réaliser des supports visuels pour la communication sur site\n- Rédiger et diffuser mailings, communiqués de presse, newsletters, brochures promotionnelles et contenus web\n- Identifier et conquérir de nouveaux segments de clientèle professionnelle via des actions de prospection\n- Fidéliser les groupes et clients historiques\n- Développer et animer un réseau de partenaires (offices de tourisme, agences de voyage, prestataires locaux)\n- Participer à l'organisation et à la promotion d'événements spéciaux (journées thématiques, animations saisonnières)\n- Suivre les indicateurs commerciaux et de communication, et présenter les résultats à la direction\n- Intervenir ponctuellement sur des tâches administratives ou dans d'autres services (accueil, snack, billetterie) en période de forte affluence\n\nConditions contractuelles :\n\n- Type de contrat : CDD de 11 mois avec possibilité de CDI. \n- Rémunération : 2200EUR brut pour profil junior. \n- Rythme de travail soumis à saisonnalité, horaires variables\n- Possibilité de télétravail. \n- Disponibilité requise durant les vacances scolaires, week-ends et jours fériés\n Compétences techniques :\n\n- Maîtrise des outils numériques et des réseaux sociaux\n- Compétences en création graphique et conception de supports visuels\n- Aisance rédactionnelle pour la production de contenus web, newsletters et communiqués de presse\n- Capacité à analyser les indicateurs de performance et à proposer des axes d'amélioration\n- Bon niveau d'anglais et d'espagnol pour échanger avec une clientèle internationale\n- Permis demandé pour déplacement professionnels. \n\nSavoir-être attendus :\n\n- Créativité et sens artistique pour concevoir des contenus originaux et attractifs\n- Excellente communication orale et écrite, capacité d'adaptation selon les interlocuteurs\n- Sens commercial développé : capacité à identifier des opportunités, négocier et convaincre\n- Autonomie et proactivité dans le respect de la stratégie globale définie\n- Organisation et polyvalence pour gérer plusieurs projets simultanément\n- Adaptabilité face aux contraintes saisonnières et aux évolutions du marché touristique\n- Bon relationnel, goût du terrain et aisance pour développer un réseau professionnel\n\nFormation et expérience :\n\n- Formation en communication, marketing ou commerce souhaitée\n- Une première expérience dans le domaine de la communication est appréciée\n- Profil candidat-e dynamique, motivé-e et intéressé-e par le secteur du tourisme",
-   "date_publication": "2026-12-03",
-   "date_actualisation": "2026-12-03",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/217FCGF",
-   "requetes": [
-    "code ROME E1101",
     "mots-clés « community manager »"
    ]
   },
@@ -2320,7 +2453,7 @@
    "qualites": [],
    "description": "Un acteur majeur du tourisme local, situé à proximité de Lourdes, recherche son premier Community Manager & Chargé de développement commercial (F/H) pour accompagner son développement stratégique. Rejoignez une entreprise à taille humaine au cadre atypique, où convivialité et entraide sont au cœur du quotidien !- Communication digitale / Community management : \n*Gérer et animer nos réseaux sociaux : Facebook, Instagram, TikTok.\n*Créer du contenu (photos, vidéos, stories, réels...) attractif et régulier\n*Répondre aux messages privés, aux commentaires et aux avis Google\n*Mettre en place des campagnes thématiques (Pâques, Halloween, événements spéciaux.)\n*Être force de proposition pour développer l'identité et la notoriété de la marque\n*Collaborer directement avec la Direction pour construire une communication à fort impact\n\n- Développement commercial / Partenariats\n* Créer des partenariats avec les écoles, hôtels, agences de voyage, offices de tourisme\n* Développer des actions de prospection locales (mailing, visites, phoning.)\n* Participer à la distribution de flyers et supports promotionnels\n* Aider à la fidélisation des groupes et clients historiques\n* Représenter le site lors d'événements locaux\n\nEn période de forte affluence, vous pouvez être sollicité pour renforcer les équipes notamment en appui à la caisse pour l'accueil des visiteurs ou sur certaines tâches administratives.\nAu rythme de la saisonnalité, vos horaires s'adaptent, vous permettant de profiter d'un équilibre entre flexibilité et stabilité. D'avril à octobre (haute saison), vous pourrez être amené à travailler le week-end, mais bénéficierez toujours de deux jours de repos consécutifs.\nLes congés ne peuvent être posés en juillet et août, période d'activité intense pour l'entreprise. Cependant, vous bénéficierez d'une plus grande flexibilité pour organiser vos congés durant le reste de l'année.",
    "date_publication": "2026-12-02",
-   "date_actualisation": "2026-12-16",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9414711",
    "requetes": [
     "code ROME E1101",
@@ -2663,41 +2796,6 @@
    ]
   },
   {
-   "id": "216XCWV",
-   "intitule": "BACHELOR COMMUNITY MANAGER - ALTERNANCE (H/F)",
-   "entreprise": "ILEC CANNES",
-   "lieu": "06 - CANNES",
-   "departement": "06",
-   "code_postal": "06150",
-   "contrat": "CDD - 12 Mois",
-   "type_contrat": "CDD",
-   "nature_contrat": "Contrat apprentissage",
-   "alternance": true,
-   "duree_travail": "Temps partiel - 21H/semaine\nTravail en journée",
-   "salaire": null,
-   "salaire_complement": null,
-   "experience": "Débutant accepté",
-   "qualification": "Employé qualifié",
-   "secteur": "Enseignement secondaire technique ou professionnel",
-   "naf": "85.32Z",
-   "rome_code": "E1101",
-   "rome_libelle": "Community manager",
-   "appellation": "Community manager",
-   "competences": [
-    "Animer un réseau, une communauté",
-    "Analyser des échanges communautaires en ligne"
-   ],
-   "qualites": [],
-   "description": "Issu(e) d'une formation en communication ou équivalente vous souhaitez obtenir le Bachelor Community Manager (éventuellement Master).\nUne alternance vous est proposée au sein de l'Ecole ILEC pour laquelle vous serez amené(e) à développer toute la communication axée réseaux sociaux.",
-   "date_publication": "2026-11-26",
-   "date_actualisation": "2026-12-16",
-   "url": "https://candidat.francetravail.fr/offres/recherche/detail/216XCWV",
-   "requetes": [
-    "code ROME E1101",
-    "mots-clés « community manager »"
-   ]
-  },
-  {
    "id": "9218387",
    "intitule": "Alternance Community manager de niveau Master en 1 an - Paris (F/H)",
    "entreprise": "Entreprise non précisée",
@@ -2844,12 +2942,12 @@
    "naf": "55.10Z",
    "rome_code": "I1305",
    "rome_libelle": "Technicien / Technicienne installation et maintenance électronique",
-   "appellation": "Agent / Agente d'intervention sur équipements électroniques",
+   "appellation": "Community manager",
    "competences": [],
    "qualites": [],
    "description": "L'ÉTABLISSEMENT :\nLe Centre Hospitalier Esquirol de Limoges est un établissement public de santé, centre de référence en santé mentale pour les départements de la Corrèze, de la Creuse et de Haute-Vienne.\n\nVous rejoindrez un établissement dynamique, participatif, investi dans le développement durable.\n\nDans nos équipes, plus de 1500 agents sont engagés au service des patients.\n\nUSAJE-P est un dispositif porté par le Centre Hospitalier Esquirol de Limoges, consacré au bon usage des médicaments psychotropes chez les enfants et les adolescents.\n\nIl développe des actions d'information, de formation et de prévention.\n\nIl s'appuie notamment sur un réseau territorial de professionnels et sur une communication numérique destinée aux adolescents et aux jeunes.\n\nLe développement des actions du dispositif nécessite un renforcement spécifique de ses capacités de communication.\n\nLe poste intervient en appui opérationnel pour la conception, la production, la diffusion et le suivi des contenus de communication.\n\nLE POSTE :\nMission générale :\nassurer la mise en uvre opérationnelle des actions de communication d'USAJE-P.\n\nTransformer les orientations éditoriales et les contenus scientifiques validés par l'équipe en supports accessibles, attractifs et adaptés aux différents publics du dispositif.\n\n1.\n\nCréation et production des contenus numériques Concevoir et mettre en forme les publications destinées aux réseaux sociaux d'USAJE-P (Instagram et TikTok).\n\nDécliner les contenus validés sous différents formats:\npublications statiques, carrousels, stories, reels, vidéos courtes, animations et infographies.\n\nParticiper à l'écriture, à la reformulation et à l'adaptation des contenus selon le public et le support.\n\nVulgariser les informations transmises par les professionnels dans le respect du contenu scientifique validé.\n\nRéaliser les prises de vue nécessaires et assurer le montage vidéo et sonore.\n\nCréer des animations et des éléments de motion design.\n\nAdapter les contenus aux codes et usages des différentes plateformes.\n\nFavoriser la réutilisation des contenus sur plusieurs supports.\n\n2.\n\nIdentité visuelle et création graphique Garantir la cohérence graphique des différentes publications.\n\nConcevoir les éléments graphiques nécessaires aux campagnes et séries éditoriales.\n\nCréer ou adapter des illustrations, pictogrammes, animations, gabarits et autres ressources graphiques.\n\nConstituer et maintenir une bibliothèque de modèles et de ressources graphiques et audiovisuelles réutilisables afin d'optimiser la production.\n\nConcevoir les supports nécessaires aux interventions du dispositif, adaptés aux publics rencontrés :\naffiches, flyers, kakémonos, fiches, jeux, outils pédagogiques et supports interactifs et assurer leur conformité avant transmission.\n\n3.\n\nAppui à la gestion éditoriale des réseaux sociaux Participer à la déclinaison opérationnelle du calendrier éditorial.\n\nPréparer et programmer les publications après validation.\n\nAssurer une veille sur les tendances, les usages, les autres comptes équivalents ou à visée pédagogique et les formats des plateformes et proposer de nouveaux formats adaptés aux publics ciblés.\n\n4.\n\nCommunication liée aux actions de terrain Préparer les éléments de communication nécessaires aux événements.\n\nParticiper ponctuellement aux événements afin de produire des contenus photo ou vidéo.\n\nValoriser les actions réalisées sur les supports numériques du dispositif.\n\nSolliciter et gérer les demandes presses.\n\n5.\n\nSuivi et évaluation des actions de communication Recueillir les données statistiques des plateformes et alimenter les tableaux de suivi des publications.\n\nParticiper à l'analyse des performances et identifier les formats et contenus suscitant le plus ou le moins d'engagement.\n\nContribuer aux bilans périodiques des actions de communication et formuler des propositions d'amélioration.\n\n6.\n\nOrganisation et gestion des ressources de communication Structurer et maintenir l'arborescence des fichiers de communication.\n\nAssurer le classement, l'archivage et le suivi des versions des productions.\n\nParticiper au suivi des demandes d'impression et de production et assurer le lien opérationnel avec les prestataires si nécessaire.\n\nCONDITIONS D'EXERCICE Poste basé au Centre Hospitalier Esquirol de Limoges.\n\nTravail principalement du lundi au vendredi.\n\nDéplacements ponctuels dans le cadre des actions USAJE-P.\n\nParticipation ponctuelle à des événements hors du site hospitalier.\n\nRespect des procédures institutionnelles, du droit à l'image, du RGPD, du secret professionnel et du devoir de réserve.\n\nPROFIL RECHERCHÉ :\nConnaissances Communication digitale, codes et formats propres à Instagram et TikTok, tendances et évolutions des réseaux sociaux.\n\nPrincipes de communication visuelle, mise en page, typographie et relation image-message.\n\nPrincipes de vulgarisation de contenus complexes.\n\nDroit à l'image et règles applicables à la communication numérique.\n\nEnjeux liés à la communication auprès des mineurs.\n...",
    "date_publication": "2026-11-26",
-   "date_actualisation": "2026-11-26",
+   "date_actualisation": "2026-12-17",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9197150",
    "requetes": [
     "mots-clés « community manager »"
@@ -3213,7 +3311,7 @@
    "qualites": [],
    "description": "Acteur reconnu du prêt-à-porter depuis , Teddy Smith développe ses collections en France et à l'international à travers plusieurs marques fortes : Teddy Smith, School Rag et Blue Box. Ancrées dans un univers urbain et moderne, ces marques habillent plusieurs générations et s'adressent à des clients exigeants, attachés à la qualité et au style.\n\nObjectif du poste : \nLe Community Manager Copyrighter jouera un rôle essentiel dans la promotion de nos marques et l'engagement de notre communauté en ligne. En tant que garant de l'image de nos marques sur les réseaux sociaux et autres plateformes en ligne, vous serez responsable de la création de contenus attrayants, de la gestion des relations avec les influenceurs et de la rédaction de contenus optimisés pour le SEO. \n \n \nTeddy Smith distribue à travers plusieurs canaux de distribution digitaux B2C, ses collections.\nAvec une passion pour le digital, une expertise en acquisition de trafic et une vision stratégique, vous serez au cœur de notre transformation digitale !\nVotre principal défi sera d'augmenter le trafic sur l'ensemble de nos plateformes et de transformer ces visiteurs en clients fidèles.\n\nResponsabilités principales :\n * Animation des réseaux sociaux : Gérer et animer nos comptes sur Facebook, Instagram, Twitter, Pinterest, LinkedIn, Snapchat, TikTok et tout autre réseau pertinent pour notre secteur. \n * Gérer les relations avec les influenceurs : Identifier, contacter et gérer les collaborations avec les influenceurs pertinents pour notre marque. \n * Assurer la gestion des commentaires : Répondre de manière proactive et positive aux commentaires et messages des clients sur les réseaux sociaux. \n * Engagement de la communauté : Mettre en œuvre des stratégies pour augmenter l'engagement et la fidélité de notre communauté en ligne. \n * Rédaction de contenu : Rédiger des articles de blog, des descriptions de produits et de catégories en tenant compte des contraintes SEO. \n\n * Optimisation SEO : Assurer que tout le contenu créé est optimisé pour les moteurs de recherche. \n * Utilisation d'IA générative : Exploiter les outils d'IA générative pour créer du contenu innovant et engageant. \n\n \n \n * Expérience prouvée en tant que Community Manager ou rôle similaire. \n * Excellentes compétences rédactionnelles en français (et idéalement en anglais). \n * Connaissance des outils et des meilleures pratiques de SEO. \n * Familiarité avec les outils d'IA générative pour la création de contenu. \n * Capacité à interagir avec la communauté en ligne de manière positive et professionnelle. \n * Passion pour la mode et connaissance des tendances actuelles.  ",
    "date_publication": "2026-11-21",
-   "date_actualisation": "2026-12-15",
+   "date_actualisation": "2026-12-16",
    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9072189",
    "requetes": [
     "mots-clés « community manager »"
