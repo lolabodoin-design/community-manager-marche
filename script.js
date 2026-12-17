@@ -1,4 +1,4 @@
-// Affiche data/analyse.json (calculé par scripts/analyse_offres.py), data/contenu.json (texte de l'étudiante)
+// Affiche data/analyse.json (calculé par scripts/analyse_offres.py), data/contenu.json (textes rédigés à la main)
 // et data/offres_site.json (liste des offres). Aucun chiffre n'est écrit à la main dans les pages.
 
 const $ = (id) => document.getElementById(id);
@@ -77,7 +77,7 @@ function renderTable(container, heads, rows) {
 }
 
 const srcLine = (meta, extra = "") =>
-  `${meta.canal} · requêtes : ${meta.requetes.map((r) => r.label).join(" + ")} · collecte du ${fmtDate(meta.date_donnees)}${extra}`;
+  `${meta.canal} · ${meta.requetes.length} requêtes (codes ROME et mots-clés, détail dans « Comment le site est fait ») · collecte du ${fmtDate(meta.date_donnees)}${extra}`;
 
 // ---------- page d'accueil ----------
 async function pageAccueil() {
@@ -93,7 +93,7 @@ async function pageAccueil() {
   chips.append(
     el("span", { class: "chip", text: `Mise à jour : ${fmtDate(m.date_donnees)}` }),
     el("span", { class: "chip", text: `${fmt(n)} offres analysées` }),
-    el("span", { class: "chip", text: `Code ROME ${m.code_rome}` }));
+    el("span", { class: "chip", text: `${a.metiers.length} métiers de la famille` }));
 
   // indicateurs clés
   $("kpis").insertAdjacentElement("afterend", el("p", { class: "src kpi-src", text: `Chiffres clés calculés sur la dernière collecte. ${srcLine(m)}.` }));
@@ -112,13 +112,26 @@ async function pageAccueil() {
   // le métier
   const rome = $("rome");
   const dd = (k, v) => rome.append(el("dt", { text: k }), el("dd", { text: v }));
-  dd("Code ROME", m.code_rome || "—");
-  dd("Libellé ROME", m.rome_libelle || "Animation de site multimédia");
-  dd("Offres analysées", `${fmt(n)} (dont ${fmt(m.offres_avec_texte)} avec texte complet)`);
+  const pm = m.perimetre || { offres_collectees: n, retenues: n, hors_perimetre: 0, exemples_hors_perimetre: [] };
+  dd("Codes ROME interrogés", m.code_rome || "—");
+  dd("Offres collectées", fmt(pm.offres_collectees));
+  dd("Offres retenues", `${fmt(pm.retenues)} (dont ${fmt(m.offres_avec_texte)} avec texte complet)`);
+  dd("Écartées (hors sujet)", `${fmt(pm.hors_perimetre)}${pm.exemples_hors_perimetre.length ? ` — par exemple : ${pm.exemples_hors_perimetre.slice(0, 4).join(" ; ")}` : ""}`);
   dd("Période des offres", `${fmtDate(m.date_plus_ancienne)} → ${fmtDate(m.date_plus_recente)}`);
   $("src-intitules").textContent = `${srcLine(m)}. Intitulés tels que publiés dans les offres.`;
   const tags = $("intitules");
   a.intitules.slice(0, 8).forEach((t) => tags.append(el("span", { class: "tag", text: `${t.intitule} · ${t.n}` })));
+
+  // les métiers de la famille
+  $("src-metiers").textContent = `${srcLine(m)}. Métier déduit de l'intitulé, de l'appellation et du libellé ROME de chaque offre.`;
+  renderBars($("metiers"), a.metiers.map((x) => ({ label: x.metier, value: x.n, display: fmtPct(x.pct), small: `· ${x.n}` })));
+  renderTable($("metiers-table"), [{ label: "Métier" }, { label: "Offres", num: true }, { label: "Alternance", num: true },
+    { label: "CDI", num: true }, { label: "Salaire médian*", num: true }, { label: "Outils les plus cités" }],
+    a.metiers.map((x) => [x.metier, String(x.n), fmtPct(x.alternance_pct), fmtPct(x.cdi_pct),
+      x.salaire.n >= 3 ? `${eur(x.salaire.mediane)} (${x.salaire.n})` : "peu de données",
+      x.top_outils.slice(0, 3).map((t) => `${t.terme} ${fmtPct(t.pct)}`).join(" · ")]));
+  $("metiers-table").append(el("p", { class: "src", style: "margin-top:.6rem",
+    text: "* Salaire brut mensuel affiché, hors alternance ; entre parenthèses, le nombre d'offres chiffrées. À lire avec prudence quand ce nombre est petit." }));
 
   // marché : géographie
   $("src-geo").textContent = srcLine(m);
@@ -143,11 +156,6 @@ async function pageAccueil() {
   Object.entries(a.salaires.par_contrat).forEach(([k, s]) => ligne(k, s));
   renderTable($("salaires"), [{ label: "Contrat" }, { label: "Offres", num: true }, { label: "Médiane", num: true },
     { label: "Moitié centrale", num: true }, { label: "Extrêmes", num: true }], lignes);
-  const rep = a.salaires.repere_externe;
-  $("repere").append(el("p", { class: "callout", style: "margin-top:1rem" },
-    el("strong", { text: "Repère externe : " }),
-    `${rep.source}, annonce que 80 % des offres proposent entre ${eur(rep.salaire_min)} et ${eur(rep.salaire_max)} brut par mois. `,
-    sal.n ? `Notre médiane (${eur(sal.mediane)}, ${sal.n} offres) s'en approche ou s'en écarte selon l'échantillon : à lire avec prudence quand n est petit.` : ""));
   // mois
   $("src-mois").textContent = `${srcLine(m)}. Date de publication des offres actuellement ouvertes (pas un flux annuel).`;
   const mois = Object.entries(a.volume.par_mois).slice(-8);
@@ -183,12 +191,12 @@ async function pageAccueil() {
   dessinerOutils();
   const fn = $("formation-note");
   if (!cp.formation_renseignee) {
-    fn.append(todo("À compléter", "indiquez dans data/formation.json les outils et compétences vus en formation : le site marquera alors ce qui est « déjà vu » ou « à acquérir »."));
+    fn.append(todo("À compléter", "indiquez dans data/formation.json les outils et compétences que vous maîtrisez déjà : le site marquera alors ce qui est « déjà vu » ou « à acquérir »."));
   } else {
-    fn.append(el("h3", { text: "Ce que la formation ne donne pas encore" }));
+    fn.append(el("h3", { text: "Ce qu'il me reste à acquérir" }));
     const t = el("div", { class: "tags" });
     cp.a_acquerir.forEach((o) => t.append(el("span", { class: "badge warn", text: `${o.terme} · ${fmtPct(o.pct)}` })));
-    fn.append(cp.a_acquerir.length ? t : el("p", { text: "Les termes les plus demandés sont tous couverts par la formation." }));
+    fn.append(cp.a_acquerir.length ? t : el("p", { text: "Les termes les plus demandés sont tous déjà pratiqués." }));
   }
   $("src-apicomp").textContent = `${srcLine(m)}. Champ « compétences » renseigné par l'employeur dans l'API.`;
   $("src-apiqual").textContent = `${srcLine(m)}. Champ « qualités professionnelles » renseigné par l'employeur dans l'API.`;
@@ -238,7 +246,7 @@ async function pageAccueil() {
   if (mc) {
     $("src-cache").textContent = `${mc.source} · ${mc.filtre} · relevé du ${fmtDate(mc.date)}`;
     box.append(el("p", {}, el("strong", { text: `${fmt(mc.total)} entreprises` }), ` correspondent dans le Puy-de-Dôme ; `,
-      el("strong", { text: `${fmt(mc.publient_une_offre)} (${fmtPct(mc.part_visible)})` }), " publient actuellement une offre de ce métier. Les autres recrutent, s'ils recrutent, sans annonce visible."));
+      el("strong", { text: `${fmt(mc.publient_une_offre)} (${fmtPct(mc.part_visible)})` }), " publient actuellement une offre de cette famille de métiers. Les autres recrutent, s'ils recrutent, sans annonce visible."));
     const b1 = el("div", { class: "bars", style: "margin-top:1rem" });
     box.append(b1);
     renderBars(b1, Object.entries(mc.par_effectif).map(([k, v]) => ({ label: `${k} salariés`.replace("0 salarié ou non renseigné salariés", "0 salarié ou non renseigné"), value: v, display: String(v) })), { cls: "ok" });
@@ -250,26 +258,10 @@ async function pageAccueil() {
     box.append(todo("Pas encore de données", "la collecte des entreprises du 63 se lance avec le workflow GitHub."));
     $("cibles-card").hidden = true;
   }
-  const lk = $("linkedin"), li = c && c.linkedin;
-  lk.append(el("strong", { text: "À la main, sur LinkedIn : " }),
-    li && li.profils_reperes ? `${li.profils_reperes} profils de community managers repérés. ` : "repérage des personnes qui portent ce titre dans les entreprises ci-dessus. ",
-    li ? li.note : "");
-
-  // plan et position
-  const plan = (c && c.plan || []).filter((p) => p.action && p.action.trim());
-  const pl = $("plan-liste");
-  if (plan.length) plan.forEach((p) => pl.append(el("li", {}, el("div", { class: "when", text: p.date }), el("strong", { text: p.action }),
-    p.preuve ? el("div", { class: "proof", text: `Preuve attendue : ${p.preuve}` }) : null)));
-  else pl.append(el("li", {}, todo("À compléter", "trois actions datées, dont une qui produit une preuve (data/contenu.json).")));
-  const pos = c && c.position, ps = $("position");
-  if (pos && pos.conclusion && pos.conclusion.trim()) {
-    ps.append(el("div", { class: "position" }, el("h3", { text: "Ce que je conclus sur le métier" }), el("p", { text: pos.conclusion }),
-      pos.ce_que_je_cherche ? [el("h3", { text: "Ce que je vais chercher" }), el("p", { text: pos.ce_que_je_cherche })] : null));
-  } else ps.append(todo("À compléter", "votre position : ce que vous concluez sur le métier et ce que vous allez chercher cette année (data/contenu.json)."));
-
   // méthode
-  $("requetes").append(el("ul", { class: "quote-list", style: "margin-top:.6rem" }, m.requetes.map((r) =>
-    el("li", { text: `${r.label} : ${r.ok === false ? "échec (non bloquant)" : `${fmt(r.recuperees ?? n)} offres`}${r.total_api ? ` sur ${fmt(r.total_api)} annoncées par l'API` : ""}` }))));
+  $("requetes").append(el("details", { class: "limits", style: "margin-top:.6rem" }, el("summary", { text: `Les ${m.requetes.length} requêtes de la dernière collecte` }),
+    el("ul", { class: "quote-list", style: "margin-top:.6rem" }, m.requetes.map((r) =>
+      el("li", { text: `${r.label} : ${r.ok === false ? "échec (non bloquant)" : `${fmt(r.recuperees ?? n)} offres`}${r.total_api ? ` sur ${fmt(r.total_api)} annoncées par l'API` : ""}` })))));
 
   // menu actif
   const liens = [...document.querySelectorAll("#nav-links a[href^='#']")];
@@ -289,16 +281,18 @@ async function pageOffres() {
     el("span", { class: "chip", text: `Mise à jour : ${fmtDate(site.date_donnees)}` }),
     el("span", { class: "chip", text: `${fmt(offres.length)} offres` }));
 
+  const metiersListe = [...new Set(offres.map((o) => o.metier).filter(Boolean))].sort();
+  metiersListe.forEach((x) => $("f-metier").append(el("option", { value: x, text: x })));
   const contrats = [...new Set(offres.map((o) => o.contrat))].sort();
   const zones = [...new Set(offres.map((o) => o.zone))];
   contrats.forEach((c) => $("f-contrat").append(el("option", { value: c, text: c })));
   zones.forEach((z) => $("f-zone").append(el("option", { value: z, text: z.replace(" (ou département non précisé)", "") })));
 
   let limite = 40;
-  const fold = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  const fold = (s) => (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const rendre = () => {
-    const q = fold($("q").value), c = $("f-contrat").value, z = $("f-zone").value, tt = $("f-tt").checked;
-    const ok = offres.filter((o) => (!c || o.contrat === c) && (!z || o.zone === z) && (!tt || o.teletravail !== "non")
+    const q = fold($("q").value), c = $("f-contrat").value, z = $("f-zone").value, tt = $("f-tt").checked, mt = $("f-metier").value;
+    const ok = offres.filter((o) => (!c || o.contrat === c) && (!mt || o.metier === mt) && (!z || o.zone === z) && (!tt || o.teletravail !== "non")
       && (!q || fold(`${o.intitule} ${o.entreprise} ${o.lieu}`).includes(q)));
     $("count").textContent = `${fmt(ok.length)} offre(s) sur ${fmt(offres.length)}`;
     $("vide").hidden = ok.length > 0;
@@ -307,6 +301,7 @@ async function pageOffres() {
       el("div", { class: "offre-head" }, el("div", {}, el("h3", { text: o.intitule }), el("div", { class: "offre-co", text: `${o.entreprise} · ${o.lieu || "lieu non précisé"}` })),
         o.url ? el("a", { class: "offre-link", href: o.url, target: "_blank", rel: "noopener", text: "Voir l'offre →" }) : null),
       el("div", { class: "offre-meta" },
+        o.metier ? el("span", { class: "badge", text: o.metier }) : null,
         el("span", { class: "badge", text: o.contrat }),
         o.salaire && o.salaire_mensuel ? el("span", { class: "badge ok", text: `salaire affiché : ${eur(o.salaire_mensuel[0])}${o.salaire_mensuel[1] !== o.salaire_mensuel[0] ? ` – ${eur(o.salaire_mensuel[1])}` : ""} / mois` }) : null,
         o.teletravail === "complet" ? el("span", { class: "badge ok", text: "100 % télétravail" }) : o.teletravail === "mentionné" ? el("span", { class: "badge", text: "télétravail mentionné" }) : null,
@@ -318,7 +313,7 @@ async function pageOffres() {
       liste.append(el("div", { style: "text-align:center" }, more));
     }
   };
-  ["q", "f-contrat", "f-zone", "f-tt"].forEach((id) => $(id).addEventListener("input", () => { limite = 40; rendre(); }));
+  ["q", "f-metier", "f-contrat", "f-zone", "f-tt"].forEach((id) => $(id).addEventListener("input", () => { limite = 40; rendre(); }));
   rendre();
 }
 
