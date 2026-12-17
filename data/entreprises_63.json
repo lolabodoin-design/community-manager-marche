@@ -1,8 +1,8 @@
 {
- "date": "2026-12-17T11:25:23+00:00",
+ "date": "2026-12-17T15:04:53+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z",
- "exclus_opposition": 207,
+ "exclus_opposition": 208,
  "entreprises": [
   {
    "siren": "622044501",
@@ -2655,19 +2655,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2005-10-10"
-  },
-  {
-   "siren": "907926398",
-   "nom": "INES BOUSQUET (INES BOUSQUET)",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63000",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2021-11-22"
   },
   {
    "siren": "428737225",
