@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """
-Récupère les offres d'emploi d'un métier via l'API France Travail
-("Offres d'emploi v2") et écrit le résultat dans data/offres.json.
+Récupère les offres d'emploi de la famille « marketing digital » via l'API
+France Travail ("Offres d'emploi v2") et écrit le résultat dans data/offres.json.
 
-Deux requêtes sont lancées puis fusionnées (sans doublons) :
-  1. par code ROME (E1101)            -> requête obligatoire
-  2. par mots-clés « community manager » -> requête complémentaire : si elle
-     échoue, la collecte continue avec la première (et l'échec est noté dans
-     le fichier de sortie).
+Plusieurs requêtes sont lancées puis fusionnées (sans doublons, par id d'offre) :
+  - par code ROME : community manager (E1101, requête obligatoire), social media
+    manager, traffic manager, chargé de marketing digital, etc.
+  - par mots-clés : « marketing digital », « SEO », « traffic manager »...
+Une requête complémentaire qui échoue n'arrête pas la collecte : l'échec est
+noté dans le fichier de sortie et affiché sur le site. Le tri par métier et
+l'écart des offres hors sujet se font ensuite dans scripts/analyse_offres.py.
 
 On conserve le texte des offres pour pouvoir y compter les compétences et les
 outils (scripts/analyse_offres.py). On NE conserve PAS le champ « contact » de
@@ -35,15 +37,31 @@ try:
 except ImportError:
     pass
 
-# --- Configuration du métier -------------------------------------------------
-CODE_ROME = os.environ.get("CODE_ROME", "E1101")
-MOTS_CLES = os.environ.get("MOTS_CLES", "community manager")
-REQUETE_LABEL = os.environ.get("REQUETE_LABEL", "community manager")
+# --- Configuration de la famille de métiers ----------------------------------
+# Une requête par code ROME (codes à vérifier sur francetravail.io si une
+# requête est signalée en échec) puis une requête par mot-clé.
+CODES_ROME = [
+    ("E1101", "Community manager"),            # requête obligatoire (code éprouvé)
+    ("E1124", "Social media manager"),
+    ("E1407", "Traffic manager"),
+    ("M1718", "Chargé de marketing digital"),
+    ("M1716", "Directeur marketing digital"),
+    ("M1886", "Chef de projet web"),
+    ("E1113", "Responsable e-commerce"),
+]
+MOTS_CLES = [
+    "marketing digital", "webmarketing", "community manager", "social media",
+    "traffic manager", "acquisition digitale", "SEO", "SEA", "growth marketing",
+    "CRM emailing", "marketing automation", "content manager", "chef de projet digital",
+    "e-commerce marketing", "communication digitale",
+]
+REQUETE_LABEL = "marketing digital"
+CODE_ROME = ", ".join(c for c, _ in CODES_ROME)
 
 # L'API limite à 150 offres par appel et à 1 150 offres par requête.
 MAX_OFFRES = int(os.environ.get("MAX_OFFRES", "1150"))
 TAILLE_PAGE = 150
-DESCRIPTION_MAX = 8000  # caractères conservés par offre
+DESCRIPTION_MAX = 5000  # caractères conservés par offre
 
 TOKEN_URL = "https://entreprise.pole-emploi.fr/connexion/oauth2/access_token?realm=%2Fpartenaire"
 SEARCH_URL = "https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search"
@@ -51,10 +69,11 @@ SEARCH_URL = "https://api.francetravail.io/partenaire/offresdemploi/v2/offres/se
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_FILE = ROOT / "data" / "offres.json"
 
-REQUETES = [
-    {"label": f"code ROME {CODE_ROME}", "params": {"codeROME": CODE_ROME}, "obligatoire": True},
-    {"label": f"mots-clés « {MOTS_CLES} »", "params": {"motsCles": MOTS_CLES}, "obligatoire": False},
-]
+REQUETES = (
+    [{"label": f"ROME {c} ({nom})", "params": {"codeROME": c}, "obligatoire": i == 0}
+     for i, (c, nom) in enumerate(CODES_ROME)]
+    + [{"label": f"« {mot} »", "params": {"motsCles": mot}, "obligatoire": False} for mot in MOTS_CLES]
+)
 
 
 RE_EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
