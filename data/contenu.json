@@ -10,56 +10,7 @@
         "Côté marketing, les compétences techniques citées sont le no-code / low-code, l'IA générative et les agents intégrés aux outils, les campagnes personnalisées et le marketing automation.",
         "Les besoins de formation portent surtout sur des compétences transversales liées à l'IA générative, comme savoir rédiger des consignes (prompts)."
       ],
-      "limite": "Cette étude concerne les cadres et ne traite pas explicitement du community management : à lire comme un signal sur le marketing en général, pas comme un chiffre sur ce métier."
-    },
-    "professionnels": [
-      {
-        "profil": "Directeur de la performance, agence digitale (Clermont-Ferrand)",
-        "date": "24/09/2026",
-        "statut": "a_completer",
-        "points": [],
-        "metier": "Il pilote les transformations de l'agence et les projets digitaux de grands comptes. Ses leviers : le growth marketing, l'optimisation du taux de conversion, l'expérience utilisateur et client pilotée par la donnée, l'automatisation marketing, la personnalisation à grande échelle et l'IA générative, dont il a initié le déploiement en interne (process, formations).",
-        "note": "Pas de compte rendu de cette journée sur ce site : la tâche confiée par l'intervenant est évaluée séparément, par lui. Le descriptif ci-dessus donne l'angle de son métier : performance, données et IA."
-      },
-      {
-        "profil": "Global Digital Marketing & Performance Manager, laboratoire pharmaceutique",
-        "date": "14/10/2026 et 17/12/2026",
-        "statut": "a_completer",
-        "points": [],
-        "metier": "Il définit et déploie la stratégie marketing digitale d'un groupe pharmaceutique et pilote sa performance avec les filiales : sites web, e-commerce, stratégie de contenus et de visibilité, analyse des données pour décider. Il s'intéresse à l'IA appliquée au marketing de la santé, dans un cadre réglementé.",
-        "note": "Compte rendu à enrichir après la journée du 17/12. La tâche confiée par l'intervenant est évaluée séparément, par lui. Le descriptif ci-dessus donne l'angle de son métier : stratégie digitale, données et IA."
-      },
-      {
-        "profil": "Responsable communication, groupe de distribution automobile (Clermont-Ferrand)",
-        "date": "17/02/2027",
-        "statut": "a_venir",
-        "points": []
-      }
-    ]
-  },
-  "linkedin": {
-    "profils_reperes": 10,
-    "note": "Repérage fait à la main le 11/11/2026 (recherche « community manager » à Clermont-Ferrand, première page de résultats), sans outil automatique. 9 profils sur 10 sont localisés à Clermont-Ferrand et ses environs. Par type de structure : 5 en agence ou à leur compte, 3 en entreprise, 1 en école, 1 bénévole. Une des entreprises de la liste « à explorer » ci-dessus emploie l'un d'eux sans publier d'annonce : le marché caché existe bien. Aucun nom ni coordonnée n'est publié (règle RGPD du README)."
-  },
-  "plan": [
-    {
-      "date": "D'ici le 30/11/2026",
-      "action": "Repérer à la main sur LinkedIn 15 community managers ou social media managers de Clermont-Ferrand et du Puy-de-Dôme, et 10 entreprises de la liste « marché caché » du site, pour voir qui recrute et avec quels intitulés.",
-      "preuve": "Le nombre de profils et d'entreprises repérés, mis à jour sur cette page : 10 profils sur 15 visés repérés dès le 11/11/2026. Aucun nom n'est publié."
-    },
-    {
-      "date": "Du 01/12/2026 au 20/12/2026",
-      "action": "Produire et publier 3 vidéos courtes (Reels et TikTok) sur le compte Instagram de Booster Media, avec l'accord de l'entreprise. Les annonces demandent la vidéo et le montage dans plus d'une offre sur deux (52 % des 124 offres de la collecte du 11/11/2026).",
-      "preuve": "Les 3 contenus et leurs statistiques (vues, enregistrements, partages) relevées le 10/01/2027, en captures datées ajoutées au site."
-    },
-    {
-      "date": "D'ici le 31/01/2027",
-      "action": "Envoyer 10 candidatures spontanées à des entreprises du Puy-de-Dôme qui ne publient pas d'annonce, en citant ma preuve.",
-      "preuve": "Le nombre de messages envoyés et de réponses reçues, sans nommer personne."
+      "limite": "Cette étude concerne les cadres du commercial et du marketing, pas l'ensemble de la famille : elle ne parle ni des postes en alternance ni des postes juniors. À lire comme un signal sur l'évolution des compétences, pas comme un chiffre sur chaque métier."
     }
-  ],
-  "position": {
-    "conclusion": "Le community management existe bien comme métier, mais il se lit mal dans les annonces locales. Sur 124 offres France Travail relevées le 11/11/2026, aucune n'est dans le Puy-de-Dôme, 38 % sont des alternances et 8 % du freelance ; seules 18 % affichent un salaire, avec une médiane d'environ 2 500 € brut mensuel hors alternance. Ce que les annonces demandent le plus (vidéo courte, création de contenu, veille, reporting) recoupe en partie ce que j'ai déjà pratiqué, avec un manque net sur le montage vidéo. À Clermont, le marché passe donc moins par les annonces que par le réseau : sur 331 entreprises de publicité et de communication du 63, aucune ne publiait d'offre de ce métier ce jour-là.",
-    "ce_que_je_cherche": "Un poste de community manager ou de social media manager où je crée du contenu vidéo et où je suis jugée sur des résultats mesurés, idéalement en Auvergne-Rhône-Alpes. Cette année, je vais d'abord combler l'écart sur la vidéo courte et le montage, prouver mon niveau avec des statistiques réelles, puis aller vers les entreprises du 63 sans attendre une annonce. Les signaux de hausse (Canva, publicité sociale, IA générative) restent à confirmer sur de petits échantillons."
   }
 }
