@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Community manager — le métier, compté</title>
-<meta name="description" content="Le marché du métier de community manager lu dans les offres d'emploi France Travail : volumes, salaires, compétences, acteurs. Veille automatique.">
+<title>Marketing digital — les métiers, comptés</title>
+<meta name="description" content="Les métiers du marketing digital lus dans les offres d'emploi France Travail : community manager, traffic manager, SEO, CRM, contenu, e-commerce. Volumes, salaires, compétences, employeurs. Veille automatique.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,14 +13,13 @@
 <body>
 <div class="nav-wrap">
   <nav class="nav">
-    <a href="index.html" class="brand"><span class="brand-dot"></span>Community manager, compté</a>
+    <a href="index.html" class="brand"><span class="brand-dot"></span>Marketing digital, compté</a>
     <div class="nav-links" id="nav-links">
-      <a href="#metier">Métier</a>
+      <a href="#metier">Métiers</a>
       <a href="#marche">Marché</a>
       <a href="#competences">Compétences</a>
       <a href="#evolution">Évolution</a>
       <a href="#acteurs">Acteurs</a>
-      <a href="#plan">Plan</a>
       <a href="#methode">Méthode</a>
       <a href="offres.html">Offres →</a>
     </div>
@@ -29,8 +28,8 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <p class="eyebrow">M2 Marketing Opérationnel &amp; Digital · IAE Clermont Auvergne · Séminaires métiers</p>
-    <h1>Community <span>manager</span></h1>
+    <p class="eyebrow">Veille emploi · France entière, focus Clermont-Ferrand</p>
+    <h1>Marketing <span>digital</span></h1>
     <div class="chips" id="hero-chips"></div>
   </div>
   <div class="hero-wave"></div>
@@ -42,13 +41,13 @@
   <section class="block" id="metier">
     <div class="sec-head">
       <span class="sec-num">1</span>
-      <h2>Le métier tel que le marché le nomme</h2>
-      <p class="sec-lead">Le diplôme dit « marketing opérationnel et digital » ; les annonces, elles, disent autre chose.
-        On part donc des intitulés réellement publiés.</p>
+      <h2>Les métiers tels que le marché les nomme</h2>
+      <p class="sec-lead">Les annonces ne parlent pas d'un seul métier mais d'une famille : community manager, traffic manager,
+        SEO, CRM, contenu, e-commerce… On part des intitulés réellement publiés et on range chaque offre dans un métier.</p>
     </div>
     <div class="grid grid-2">
       <div class="card">
-        <h3>Identité du métier</h3>
+        <h3>Le périmètre</h3>
         <dl class="rome" id="rome"></dl>
         <h3 style="margin-top:1.4rem">Intitulés les plus fréquents dans les offres</h3>
         <p class="src" id="src-intitules"></p>
@@ -57,13 +56,20 @@
       <div class="card">
         <h3>Les questions posées à la donnée</h3>
         <ol class="questions">
+          <li>Quels métiers du marketing digital recrutent le plus, et lesquels paient le mieux ?</li>
           <li>Combien d'offres, et où : à Clermont, dans la région, en France, en télétravail ?</li>
           <li>Quels contrats et quels salaires les employeurs affichent-ils ?</li>
           <li>Quels outils et quelles compétences reviennent le plus dans les annonces ?</li>
-          <li>Qu'est-ce que ma formation ne me donne pas encore ?</li>
+          <li>Qu'est-ce qu'il me reste à acquérir ?</li>
           <li>Qui recrute, y compris sans publier d'annonce ?</li>
         </ol>
       </div>
+    </div>
+    <div class="card" style="margin-top:1rem">
+      <h3>Quels métiers de la famille recrutent ?</h3>
+      <p class="src" id="src-metiers"></p>
+      <div class="bars" id="metiers"></div>
+      <div class="table-wrap" id="metiers-table" style="margin-top:1.2rem"></div>
     </div>
   </section>
 
@@ -88,7 +94,7 @@
       <span class="sec-num">3</span>
       <h2>Compétences et outils demandés</h2>
       <p class="sec-lead">Un terme est compté une fois par offre où il apparaît. Le repère « à acquérir » signale ce que les
-        annonces demandent et que la formation n'a pas encore couvert.</p>
+        annonces demandent et que je n'ai pas encore pratiqué.</p>
     </div>
     <div class="card">
       <div class="filters" id="filtres-outils"></div>
@@ -105,7 +111,7 @@
   <section class="block" id="evolution">
     <div class="sec-head">
       <span class="sec-num">4</span>
-      <h2>Comment le métier bouge</h2>
+      <h2>Comment les métiers bougent</h2>
       <p class="sec-lead">Deux regards à croiser : ce qui monte dans les annonces, et une source sur l'emploi.</p>
     </div>
     <div class="grid grid-2">
@@ -126,43 +132,31 @@
       <div class="card"><h3>Le marché caché dans le 63</h3><p class="src" id="src-cache"></p><div id="cache"></div></div>
     </div>
     <div class="card" style="margin-top:1rem" id="cibles-card"><h3>Entreprises du 63 à explorer</h3><div class="table-wrap" id="cibles"></div></div>
-    <div class="callout" style="margin-top:1rem" id="linkedin"></div>
-  </section>
-
-  <section class="block" id="plan">
-    <div class="sec-head">
-      <span class="sec-num">6</span>
-      <h2>Ce que je vais chercher cette année</h2>
-      <p class="sec-lead">Trois actions datées, dont une qui produit une preuve, puis ma position sur le métier.</p>
-    </div>
-    <ol class="timeline" id="plan-liste"></ol>
-    <div id="position" style="margin-top:1.4rem"></div>
   </section>
 
   <section class="block" id="methode">
     <div class="sec-head">
-      <span class="sec-num">7</span>
+      <span class="sec-num">6</span>
       <h2>Comment le site est fait</h2>
       <p class="sec-lead">Une chaîne simple, que l'on peut expliquer de bout en bout.</p>
     </div>
     <div class="grid grid-3">
       <div class="card"><h3>1. Collecter</h3><p>L'API officielle <strong>France Travail « Offres d'emploi v2 »</strong> est interrogée par un script Python
-        (<code>scripts/fetch_offres.py</code>) : une requête par code ROME, une par mots-clés.</p><div id="requetes"></div></div>
-      <div class="card"><h3>2. Analyser</h3><p><code>scripts/analyse_offres.py</code> calcule volumes, salaires, outils et compétences. Aucun chiffre
+        (<code>scripts/fetch_offres.py</code>) : une requête par code ROME (community manager, social media manager, traffic manager, chargé de marketing digital…), une par mot-clé.</p><div id="requetes"></div></div>
+      <div class="card"><h3>2. Analyser</h3><p><code>scripts/analyse_offres.py</code> range chaque offre dans un métier, puis calcule volumes, salaires, outils et compétences. Aucun chiffre
         n'est écrit à la main. <code>scripts/fetch_entreprises.py</code> interroge l'API publique Recherche d'entreprises.</p></div>
       <div class="card"><h3>3. Automatiser</h3><p>Une <strong>GitHub Action</strong> relance tout chaque matin et enregistre les données datées dans le
         dépôt : l'historique est conservé, et la page se met à jour seule.</p></div>
     </div>
     <div class="callout" style="margin-top:1rem"><strong>Règle RGPD.</strong> Seules des données d'entreprises et d'annonces publiques sont
       conservées. Les contacts de recruteurs fournis par l'API ne sont pas enregistrés, aucun dirigeant ni salarié n'est nommé, et les
-      entreprises opposées à la diffusion commerciale sont exclues. Un contact repéré à la main n'est utilisé que pour une candidature, en
-      lien avec sa fonction.</div>
+      entreprises opposées à la diffusion commerciale sont exclues.</div>
   </section>
 </main>
 
 <footer>
   <div class="foot">
-    <span>Séminaires métiers — M2 Marketing Opérationnel &amp; Digital — IAE Clermont Auvergne · UCA · 2026-2027</span>
+    <span>Veille emploi personnelle — marketing digital · 2026-2027</span>
     <span>Site statique · données : France Travail, Sirene (data.gouv.fr)</span>
   </div>
 </footer>
