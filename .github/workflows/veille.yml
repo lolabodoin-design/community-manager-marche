@@ -1,4 +1,4 @@
-name: Veille France Travail
+name: Veille marketing digital
 
 on:
   schedule:
@@ -33,14 +33,14 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_entreprises.py
 
-      - name: 3. Analyser (chiffres, outils, acteurs)
+      - name: 3. Analyser (métiers, chiffres, outils, acteurs)
         run: python scripts/analyse_offres.py
 
       - name: 4. Enregistrer les données datées
         run: |
           git config user.name "veille-bot"
           git config user.email "veille-bot@users.noreply.github.com"
-          git add data/*.json data/csv/*.csv
+          git add --all -- data ':(exclude)data/offres.json'
           if git diff --cached --quiet; then
             echo "Rien de nouveau, pas de commit."
           else
