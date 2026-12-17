@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Calcule, à partir de data/offres.json (collecte France Travail) :
-volume, géographie, télétravail, contrats, salaires, compétences et outils,
-acteurs (recruteurs + « marché caché »), mouvement dans le temps.
+Calcule, à partir de data/offres.json (collecte France Travail, famille
+« marketing digital ») : tri des offres par métier, volume, géographie,
+télétravail, contrats, salaires, compétences et outils, acteurs (recruteurs +
+« marché caché »), mouvement dans le temps.
 
 Écrit data/analyse.json (lu par le site) et ajoute un relevé daté à
 data/historique.json (sert à voir les mots qui montent d'un relevé à l'autre).
@@ -28,14 +29,6 @@ F_HISTO = DATA / "historique.json"
 F_OUT = DATA / "analyse.json"
 F_OFFRES_SITE = DATA / "offres_site.json"
 DIR_CSV = DATA / "csv"
-
-# Repère externe affiché à titre de comparaison (cité avec sa source sur le site).
-REPERE_METIERSCOPE = {
-    "source": "France Travail, MétierScope (fiche Community manager), 1er trimestre 2026",
-    "salaire_min": 1802, "salaire_max": 2512,
-    "offres_12_mois": 4100,
-}
-
 
 # ---------------------------------------------------------------- utilitaires
 def fold(s: str) -> str:
@@ -97,6 +90,47 @@ def zone(o: dict) -> tuple[str, str | None]:
     if region:
         return "Autres régions de métropole", region
     return "Localisation non précisée (France entière / non renseignée)", None
+
+
+# ------------------------------------------------- métiers de la famille
+# Ordre = priorité : le premier métier dont les mots apparaissent dans l'intitulé
+# gagne. Le tri se fait sur l'intitulé, l'appellation et le libellé ROME (pas sur
+# la description, trop bruyante). Une offre sans correspondance est « hors périmètre ».
+# (nom, regex principale, regex de contexte facultative)
+M_CM = "Community manager / social media"
+M_TRAFIC = "Traffic manager / acquisition"
+M_SEO = "SEO / référencement"
+M_CRM = "CRM / emailing / marketing automation"
+M_CONTENU = "Contenu / rédaction web"
+M_ECOM = "E-commerce / marketplace"
+M_PROJET = "Chef de projet / produit digital"
+M_GENE = "Marketing et communication digitale (généraliste)"
+METIERS = [
+    (M_CM, r"community (?:manage|manag)|communaute (?:en ligne|virtuelle|digitale)|social media|social-media|reseaux? sociau|social content|\bsmo\b|animateur.{0,12}communaute|influen|tik ?tok|instagram", None),
+    (M_TRAFIC, r"traffic manager|trafic manager|acquisition|media buy|\bsea\b|\bsem\b|paid (?:media|social)|publicite en ligne|growth|performance marketing|responsable performance", None),
+    (M_SEO, r"\bseo\b|referenceur|referencement|search engine", None),
+    (M_CRM, r"\bcrm\b|emailing|e-mailing|marketing automation|fidelisation|retention|lifecycle|newsletter|e-?mail marketing", None),
+    (M_CONTENU, r"content (?:manager|marketing|creator|strategist|designer)|contenu|redact(?:eur|rice)|copywrit|editorial|storytelling|\bugc\b",
+     r"web|digital|numerique|social|marketing|seo|media|en ligne|communication|content|e-commerce|ecommerce"),
+    (M_ECOM, r"e-?commerce|marketplace|e-?merchandis|webmaster", None),
+    (M_PROJET, r"chef(?:fe)? de projets? (?:digital|web|webmarketing|marketing|numerique|internet)|(?:digital|web) project manager|product owner|chef(?:fe)? de produit digital|responsable digital|digital manager|gestionnaire de projet digital", None),
+    (M_GENE, r"marketing digital|digital marketing|webmarketing|web marketing|marketing numerique|marketing en ligne|communication digitale|communication numerique|(?:marketing|communication).{0,30}(?:digital|web|numerique)|(?:digital|web|numerique).{0,30}(?:marketing|communication)", None),
+]
+METIERS = [(n, re.compile(a), re.compile(b) if b else None) for n, a, b in METIERS]
+METIER_PAR_ROME = {"E1101": M_CM, "E1124": M_CM, "E1407": M_TRAFIC, "M1718": M_GENE, "M1716": M_GENE,
+                   "M1886": M_PROJET, "E1113": M_ECOM}
+
+
+def metier_de(o: dict) -> str | None:
+    """Métier de la famille pour une offre, ou None si l'offre est hors périmètre."""
+    titre = fold(" ".join(filter(None, [o.get("intitule"), o.get("appellation"), o.get("rome_libelle")])))
+    for nom, rx, ctx in METIERS:
+        if rx.search(titre) and (ctx is None or ctx.search(titre)):
+            return nom
+    return METIER_PAR_ROME.get(o.get("rome_code") or "")
+
+
+GENERIQUES = {"Anglais", "Créativité", "Gestion de projet / coordination", "Relation client / SAV", "Événementiel"}
 
 
 # ------------------------------------------------------------------ contrats
@@ -210,6 +244,12 @@ TERMES = [
     T("Emailing / newsletters", CAT_PUB, r"emailing|e-mailing|newsletter|mailchimp|brevo|sendinblue|klaviyo"),
     T("HubSpot / CRM", CAT_GEST, r"hubspot|salesforce|\bcrm\b"),
     T("WordPress / Shopify / CMS", CAT_GEST, r"wordpress|shopify|prestashop|wix|webflow|\bcms\b"),
+    T("Google Tag Manager", CAT_PUB, r"tag manager|\bgtm\b"),
+    T("Data et BI (Looker Studio, Power BI, SQL)", CAT_PUB, r"looker|data ?studio|power ?bi|\bsql\b|bigquery|tableau software"),
+    T("Test A/B / optimisation de conversion", CAT_PUB, r"a/b test|test a/b|ab test|\bcro\b|optimisation (?:du )?taux de conversion|conversion rate"),
+    T("Display / programmatique", CAT_PUB, r"programmatique|\bdisplay\b|media buying|achat media|trade desk"),
+    T("Marketing automation", CAT_GEST, r"marketing automation|automatisation marketing|marketo|pardot|activecampaign|braze|salesforce marketing"),
+    T("Growth marketing", CAT_MET, r"growth"),
     T("Notion / Trello / Asana", CAT_GEST, (r"\bNotion\b(?!\s+(?:de|d'|du|des)\b)", True), r"trello|asana|airtable|slack"),
     T("Pack Office (Excel, PowerPoint)", CAT_GEST, r"excel|powerpoint|pack office|suite office"),
     T("IA / IA générative", CAT_IA, (r"\bIA\b", True), r"intelligence artificielle|ia generative|genai|generative ai"),
@@ -236,7 +276,8 @@ TERMES = [(n, c, [(re.compile(p, 0 if cs else re.I), cs) for p, cs in pats]) for
 # Termes suivis pour « ce qui monte » (sous-ensemble parlant du tableau ci-dessus).
 SUIVI_MONTEE = {"IA / IA générative", "ChatGPT et outils d'IA", "Automatisation / no-code",
                 "GEO (optimisation pour moteurs d'IA)", "TikTok", "Vidéo / montage / Reels",
-                "Influence / partenariats", "Reporting / KPI / analyse", "Canva", "Meta Ads / publicité sociale"}
+                "Influence / partenariats", "Reporting / KPI / analyse", "Canva", "Meta Ads / publicité sociale",
+                "Growth marketing", "Data et BI (Looker Studio, Power BI, SQL)", "Marketing automation"}
 
 
 def texte_offre(o: dict) -> tuple[str, str]:
@@ -298,7 +339,14 @@ def main() -> None:
     src = load_json(F_OFFRES, None)
     if not src or not src.get("offres"):
         raise SystemExit("data/offres.json vide ou absent : lancez d'abord scripts/fetch_offres.py")
-    offres = src["offres"]
+    tous = src["offres"]
+    for o in tous:
+        o["metier"] = metier_de(o)
+    offres = [o for o in tous if o["metier"]]
+    hors_perimetre = len(tous) - len(offres)
+    exemples_hors = [t for t, _ in Counter(o.get("intitule") for o in tous if not o["metier"]).most_common(8)]
+    if not offres:
+        raise SystemExit("Aucune offre de la famille « marketing digital » dans data/offres.json.")
     n = len(offres)
     maj = src.get("derniere_maj")
     date_maj = datetime.fromisoformat(maj).date() if maj else datetime.now(timezone.utc).date()
@@ -347,7 +395,6 @@ def main() -> None:
         "renseigne": n_sal, "part_renseignee": pct(n_sal, n),
         "par_contrat": {c: stats_salaires(v) for c, v in sorted(par_cat.items(), key=lambda kv: -len(kv[1]))},
         "hors_alternance": stats_salaires([s for c, v in par_cat.items() if c != "Alternance" for s in v]),
-        "repere_externe": REPERE_METIERSCOPE,
         "unite": "salaire brut mensuel en euros (annuel ÷ durée en mois, horaire × 151,67 h)",
     }
 
@@ -378,6 +425,24 @@ def main() -> None:
     for x in outils:
         x["vu_en_formation"] = vu(x["terme"]) if formation_renseignee else None
     a_acquerir = [x for x in outils if x["vu_en_formation"] is False][:8]
+
+    # --- par métier de la famille (effectif, contrat, salaire, outils les plus cités)
+    par_metier = defaultdict(list)
+    for o in offres:
+        par_metier[o["metier"]].append(o)
+    metiers = []
+    for nom, os_ in sorted(par_metier.items(), key=lambda kv: -len(kv[1])):
+        k = len(os_)
+        sals = [s for o in os_ if cat_de[id(o)] != "Alternance" and (s := parse_salaire(o.get("salaire")))]
+        cnt = Counter(t for o in os_ for t in presence[id(o)] if t not in GENERIQUES)
+        metiers.append({
+            "metier": nom, "n": k, "pct": pct(k, n),
+            "intitules": [i for i, _ in Counter(o.get("intitule") for o in os_).most_common(3)],
+            "alternance_pct": pct(sum(1 for o in os_ if cat_de[id(o)] == "Alternance"), k),
+            "cdi_pct": pct(sum(1 for o in os_ if cat_de[id(o)] == "CDI"), k),
+            "salaire": stats_salaires(sals),
+            "top_outils": [{"terme": t, "pct": pct(c, k)} for t, c in cnt.most_common(5)],
+        })
 
     comp_api = Counter(c for o in offres for c in set(o.get("competences") or []))
     qual_api = Counter(q for o in offres for q in set(o.get("qualites") or []))
@@ -472,8 +537,10 @@ def main() -> None:
     # --- limites (affichées sur le site)
     limites = [
         f"Photographie du {date_maj.strftime('%d/%m/%Y')} : seules les offres déposées à France Travail (et ses partenaires) "
-        f"et encore ouvertes sont visibles. Ce n'est ni le total annuel (MétierScope annonce ~{REPERE_METIERSCOPE['offres_12_mois']} "
-        "offres sur 12 mois) ni l'ensemble du marché : beaucoup de recrutements ne passent jamais par une annonce.",
+        "et encore ouvertes sont visibles. Ce n'est ni le total annuel ni l'ensemble du marché : beaucoup de "
+        "recrutements ne passent jamais par une annonce.",
+        f"Le tri par métier est automatique (mots de l'intitulé, de l'appellation et du libellé ROME). {hors_perimetre} offres "
+        f"collectées sur {len(tous)} ont été écartées comme hors sujet : une offre mal classée reste possible dans les deux sens.",
         f"Le salaire n'est affiché que dans {pct(n_sal, n)} % des offres ; les moyennes ne reflètent que les employeurs "
         "qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
         "Une même offre peut être republiée plusieurs fois, ou par plusieurs agences : les volumes peuvent être gonflés.",
@@ -494,6 +561,8 @@ def main() -> None:
             "code_rome": src.get("code_rome"),
             "rome_libelle": (Counter(o.get("rome_libelle") for o in offres if o.get("rome_libelle")).most_common(1) or [[None]])[0][0],
             "nombre_offres": n, "offres_avec_texte": avec_texte,
+            "perimetre": {"offres_collectees": len(tous), "retenues": n, "hors_perimetre": hors_perimetre,
+                          "exemples_hors_perimetre": exemples_hors},
             "date_plus_ancienne": dates[0] if dates else None, "date_plus_recente": dates[-1] if dates else None,
         },
         "volume": {"total": n, "par_requete": dict(par_requete), "par_mois": dict(sorted(par_mois.items())),
@@ -510,6 +579,7 @@ def main() -> None:
         "contrats": [{"contrat": c, "n": k, "pct": pct(k, n)} for c, k in contrats.most_common()],
         "salaires": salaires,
         "intitules": intitules,
+        "metiers": metiers,
         "competences": {
             "outils": outils, "formation_renseignee": formation_renseignee,
             "a_acquerir": a_acquerir,
@@ -531,7 +601,7 @@ def main() -> None:
     for o in offres:
         s = parse_salaire(o.get("salaire"))
         liste.append({
-            "id": o.get("id"), "intitule": o.get("intitule"), "entreprise": o.get("entreprise"),
+            "id": o.get("id"), "intitule": o.get("intitule"), "entreprise": o.get("entreprise"), "metier": o["metier"],
             "lieu": o.get("lieu"), "zone": zone(o)[0], "contrat": cat_de[id(o)], "contrat_libelle": o.get("contrat"),
             "salaire": o.get("salaire"), "salaire_mensuel": [round(s[0]), round(s[1])] if s else None,
             "teletravail": teletravail(o), "date": o.get("date_publication"), "url": o.get("url"),
@@ -545,14 +615,14 @@ def main() -> None:
     jour = date_maj.isoformat()
     with open(DIR_CSV / f"offres_{jour}.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["date_releve", "canal", "id", "intitule", "entreprise", "lieu", "zone", "contrat",
+        w.writerow(["date_releve", "canal", "id", "intitule", "metier", "entreprise", "lieu", "zone", "contrat",
                     "salaire_affiche", "salaire_mensuel_min", "salaire_mensuel_max", "teletravail_mentionne",
                     "date_publication", "url"])
         for o in liste:
             sm = o["salaire_mensuel"] or ["", ""]
-            w.writerow([jour, "API France Travail - Offres d'emploi v2", o["id"], o["intitule"], o["entreprise"],
+            w.writerow([jour, "API France Travail - Offres d'emploi v2", o["id"], o["intitule"], o["metier"], o["entreprise"],
                         o["lieu"], o["zone"], o["contrat"], o["salaire"] or "", sm[0], sm[1],
-                        "oui" if o["teletravail"] else "non", o["date"], o["url"]])
+                        "oui" if o["teletravail"] != "non" else "non", o["date"], o["url"]])
     with open(DIR_CSV / f"termes_{jour}.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["date_releve", "terme", "categorie", "nombre_offres", "part_des_offres_pct", "vu_en_formation"])
