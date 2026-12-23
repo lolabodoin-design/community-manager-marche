@@ -1,7 +1,7 @@
 {
  "meta": {
-  "date_donnees": "2026-12-22T12:22:25+00:00",
-  "date_analyse": "2026-12-22T12:22:59+00:00",
+  "date_donnees": "2026-12-23T11:58:08+00:00",
+  "date_analyse": "2026-12-23T11:58:33+00:00",
   "canal": "API France Travail — Offres d'emploi v2",
   "requetes": [
    {
@@ -10,8 +10,8 @@
      "codeROME": "E1101"
     },
     "ok": true,
-    "recuperees": 72,
-    "total_api": 72
+    "recuperees": 71,
+    "total_api": 71
    },
    {
     "label": "ROME E1124 (Social media manager)",
@@ -19,8 +19,8 @@
      "codeROME": "E1124"
     },
     "ok": true,
-    "recuperees": 43,
-    "total_api": 43
+    "recuperees": 46,
+    "total_api": 46
    },
    {
     "label": "ROME E1407 (Traffic manager)",
@@ -28,8 +28,8 @@
      "codeROME": "E1407"
     },
     "ok": true,
-    "recuperees": 20,
-    "total_api": 20
+    "recuperees": 18,
+    "total_api": 18
    },
    {
     "label": "ROME M1718 (Chargé de marketing digital)",
@@ -37,8 +37,8 @@
      "codeROME": "M1718"
     },
     "ok": true,
-    "recuperees": 99,
-    "total_api": 99
+    "recuperees": 101,
+    "total_api": 101
    },
    {
     "label": "ROME M1716 (Directeur marketing digital)",
@@ -55,8 +55,8 @@
      "codeROME": "M1886"
     },
     "ok": true,
-    "recuperees": 119,
-    "total_api": 119
+    "recuperees": 120,
+    "total_api": 120
    },
    {
     "label": "ROME E1113 (Responsable e-commerce)",
@@ -64,8 +64,8 @@
      "codeROME": "E1113"
     },
     "ok": true,
-    "recuperees": 220,
-    "total_api": 220
+    "recuperees": 217,
+    "total_api": 217
    },
    {
     "label": "« marketing digital »",
@@ -73,8 +73,8 @@
      "motsCles": "marketing digital"
     },
     "ok": true,
-    "recuperees": 370,
-    "total_api": 370
+    "recuperees": 375,
+    "total_api": 375
    },
    {
     "label": "« webmarketing »",
@@ -82,8 +82,8 @@
      "motsCles": "webmarketing"
     },
     "ok": true,
-    "recuperees": 5,
-    "total_api": 5
+    "recuperees": 4,
+    "total_api": 4
    },
    {
     "label": "« community manager »",
@@ -91,8 +91,8 @@
      "motsCles": "community manager"
     },
     "ok": true,
-    "recuperees": 80,
-    "total_api": 80
+    "recuperees": 126,
+    "total_api": 126
    },
    {
     "label": "« social media »",
@@ -100,8 +100,8 @@
      "motsCles": "social media"
     },
     "ok": true,
-    "recuperees": 95,
-    "total_api": 95
+    "recuperees": 100,
+    "total_api": 100
    },
    {
     "label": "« traffic manager »",
@@ -109,8 +109,8 @@
      "motsCles": "traffic manager"
     },
     "ok": true,
-    "recuperees": 30,
-    "total_api": 30
+    "recuperees": 27,
+    "total_api": 27
    },
    {
     "label": "« acquisition digitale »",
@@ -128,7 +128,7 @@
     },
     "ok": true,
     "recuperees": 1050,
-    "total_api": 1187
+    "total_api": 1214
    },
    {
     "label": "« SEA »",
@@ -136,8 +136,8 @@
      "motsCles": "SEA"
     },
     "ok": true,
-    "recuperees": 20,
-    "total_api": 20
+    "recuperees": 19,
+    "total_api": 19
    },
    {
     "label": "« growth marketing »",
@@ -145,8 +145,8 @@
      "motsCles": "growth marketing"
     },
     "ok": true,
-    "recuperees": 24,
-    "total_api": 24
+    "recuperees": 25,
+    "total_api": 25
    },
    {
     "label": "« CRM emailing »",
@@ -172,8 +172,8 @@
      "motsCles": "content manager"
     },
     "ok": true,
-    "recuperees": 27,
-    "total_api": 27
+    "recuperees": 28,
+    "total_api": 28
    },
    {
     "label": "« chef de projet digital »",
@@ -181,8 +181,8 @@
      "motsCles": "chef de projet digital"
     },
     "ok": true,
-    "recuperees": 116,
-    "total_api": 116
+    "recuperees": 122,
+    "total_api": 122
    },
    {
     "label": "« e-commerce marketing »",
@@ -190,8 +190,8 @@
      "motsCles": "e-commerce marketing"
     },
     "ok": true,
-    "recuperees": 32,
-    "total_api": 32
+    "recuperees": 33,
+    "total_api": 33
    },
    {
     "label": "« communication digitale »",
@@ -199,23 +199,23 @@
      "motsCles": "communication digitale"
     },
     "ok": true,
-    "recuperees": 64,
-    "total_api": 64
+    "recuperees": 66,
+    "total_api": 66
    }
   ],
   "code_rome": "E1101, E1124, E1407, M1718, M1716, M1886, E1113",
   "rome_libelle": "Chef / Cheffe de projet Web",
-  "nombre_offres": 574,
-  "offres_avec_texte": 574,
+  "nombre_offres": 583,
+  "offres_avec_texte": 583,
   "perimetre": {
-   "offres_collectees": 1775,
-   "retenues": 574,
-   "hors_perimetre": 1201,
+   "offres_collectees": 1792,
+   "retenues": 583,
+   "hors_perimetre": 1209,
    "exemples_hors_perimetre": [
     "Développeur / Développeuse full-stack (H/F)",
     "Technicien Photovoltaïque / Poseur Web & Raccordement (H/F)",
-    "CHEF(FE) DE CHANTIER GSM MOBILE (H/F)",
     "Développeur / Développeuse web (H/F)",
+    "CHEF(FE) DE CHANTIER GSM MOBILE (H/F)",
     "Commercial H/F",
     "Négociateur / Négociatrice immobilier (H/F)",
     "CHEF-FE DE PROJET (La Réunion) #TET14569 (H/F)",
@@ -223,65 +223,65 @@
    ]
   },
   "date_plus_ancienne": "2026-07-17",
-  "date_plus_recente": "2026-12-22"
+  "date_plus_recente": "2026-12-23"
  },
  "volume": {
-  "total": 574,
+  "total": 583,
   "par_requete": {
-   "ROME E1101 (Community manager)": 65,
-   "« community manager »": 73,
-   "ROME E1124 (Social media manager)": 41,
-   "« social media »": 65,
-   "« SEO »": 236,
-   "« content manager »": 22,
-   "ROME E1407 (Traffic manager)": 13,
-   "« traffic manager »": 16,
-   "« SEA »": 13,
-   "ROME M1718 (Chargé de marketing digital)": 85,
-   "« marketing digital »": 175,
+   "ROME E1101 (Community manager)": 66,
+   "« community manager »": 119,
+   "ROME E1124 (Social media manager)": 44,
+   "« social media »": 68,
+   "ROME M1718 (Chargé de marketing digital)": 86,
+   "« marketing digital »": 177,
    "ROME M1716 (Directeur marketing digital)": 54,
+   "« SEO »": 231,
+   "« chef de projet digital »": 95,
+   "ROME M1886 (Chef de projet web)": 89,
+   "ROME E1113 (Responsable e-commerce)": 35,
+   "« SEA »": 14,
+   "« communication digitale »": 55,
+   "« e-commerce marketing »": 25,
+   "« content manager »": 22,
+   "ROME E1407 (Traffic manager)": 12,
+   "« traffic manager »": 14,
+   "« growth marketing »": 23,
    "« acquisition digitale »": 14,
-   "« communication digitale »": 53,
-   "ROME M1886 (Chef de projet web)": 87,
-   "« chef de projet digital »": 88,
-   "ROME E1113 (Responsable e-commerce)": 32,
-   "« e-commerce marketing »": 24,
-   "« growth marketing »": 22,
-   "« webmarketing »": 4,
+   "« webmarketing »": 3,
    "« marketing automation »": 3
   },
   "par_mois": {
    "2026-07": 1,
    "2026-08": 2,
    "2026-09": 6,
-   "2026-10": 24,
-   "2026-11": 107,
-   "2026-12": 434
+   "2026-10": 22,
+   "2026-11": 101,
+   "2026-12": 451
   },
-  "publiees_7_jours": 205,
-  "publiees_30_jours": 486
+  "publiees_7_jours": 202,
+  "publiees_30_jours": 499
  },
  "geographie": {
   "zones": [
    {
     "zone": "Puy-de-Dôme (63)",
-    "n": 3,
-    "pct": 0.5
+    "n": 4,
+    "pct": 0.7
    },
    {
     "zone": "Auvergne-Rhône-Alpes hors Puy-de-Dôme (ou département non précisé)",
-    "n": 59,
-    "pct": 10.3
+    "n": 64,
+    "pct": 11.0
    },
    {
     "zone": "Autres régions de métropole",
-    "n": 487,
-    "pct": 84.8
+    "n": 490,
+    "pct": 84.0
    },
    {
     "zone": "Outre-mer",
     "n": 17,
-    "pct": 3.0
+    "pct": 2.9
    },
    {
     "zone": "Localisation non précisée (France entière / non renseignée)",
@@ -290,65 +290,65 @@
    }
   ],
   "clermont_ferrand": 0,
-  "puy_de_dome": 3,
+  "puy_de_dome": 4,
   "regions": [
    {
     "region": "Île-de-France",
-    "n": 270,
-    "pct": 47.0
+    "n": 272,
+    "pct": 46.7
    },
    {
     "region": "Auvergne-Rhône-Alpes",
-    "n": 62,
-    "pct": 10.8
+    "n": 68,
+    "pct": 11.7
    },
    {
     "region": "Provence-Alpes-Côte d'Azur",
     "n": 43,
-    "pct": 7.5
+    "pct": 7.4
    },
    {
     "region": "Occitanie",
-    "n": 40,
+    "n": 41,
     "pct": 7.0
    },
    {
     "region": "Hauts-de-France",
-    "n": 35,
-    "pct": 6.1
+    "n": 33,
+    "pct": 5.7
    },
    {
     "region": "Pays de la Loire",
     "n": 25,
-    "pct": 4.4
+    "pct": 4.3
    },
    {
     "region": "Nouvelle-Aquitaine",
-    "n": 22,
-    "pct": 3.8
+    "n": 20,
+    "pct": 3.4
    },
    {
     "region": "Bretagne",
-    "n": 18,
-    "pct": 3.1
+    "n": 19,
+    "pct": 3.3
+   },
+   {
+    "region": "Grand Est",
+    "n": 17,
+    "pct": 2.9
    },
    {
     "region": "Outre-mer",
     "n": 17,
-    "pct": 3.0
-   },
-   {
-    "region": "Grand Est",
-    "n": 15,
-    "pct": 2.6
-   },
-   {
-    "region": "Centre-Val de Loire",
-    "n": 7,
-    "pct": 1.2
+    "pct": 2.9
    },
    {
     "region": "Normandie",
+    "n": 8,
+    "pct": 1.4
+   },
+   {
+    "region": "Centre-Val de Loire",
     "n": 7,
     "pct": 1.2
    },
@@ -366,19 +366,19 @@
   "departements": [
    {
     "departement": "75",
-    "n": 138
+    "n": 139
    },
    {
     "departement": "92",
-    "n": 65
+    "n": 67
    },
    {
     "departement": "69",
-    "n": 39
+    "n": 43
    },
    {
     "departement": "59",
-    "n": 26
+    "n": 24
    },
    {
     "departement": "13",
@@ -390,7 +390,7 @@
    },
    {
     "departement": "31",
-    "n": 14
+    "n": 15
    },
    {
     "departement": "91",
@@ -399,36 +399,36 @@
   ]
  },
  "teletravail": {
-  "mentionne": 119,
+  "mentionne": 122,
   "complet": 0,
-  "pct_mentionne": 20.7,
+  "pct_mentionne": 20.9,
   "pct_complet": 0.0
  },
  "contrats": [
   {
    "contrat": "CDI",
-   "n": 280,
-   "pct": 48.8
+   "n": 283,
+   "pct": 48.5
   },
   {
    "contrat": "Alternance",
    "n": 144,
-   "pct": 25.1
+   "pct": 24.7
   },
   {
    "contrat": "Indépendant / freelance",
-   "n": 64,
-   "pct": 11.1
+   "n": 69,
+   "pct": 11.8
   },
   {
    "contrat": "CDD",
-   "n": 52,
-   "pct": 9.1
+   "n": 51,
+   "pct": 8.7
   },
   {
    "contrat": "Intérim",
-   "n": 31,
-   "pct": 5.4
+   "n": 33,
+   "pct": 5.7
   },
   {
    "contrat": "Stage",
@@ -437,45 +437,45 @@
   }
  ],
  "salaires": {
-  "renseigne": 148,
-  "part_renseignee": 25.8,
+  "renseigne": 152,
+  "part_renseignee": 26.1,
   "par_contrat": {
    "CDI": {
-    "n": 110,
+    "n": 113,
     "mediane": 3125,
-    "min": 890,
+    "min": 1626,
     "max": 9167,
-    "q1": 2515,
+    "q1": 2529,
     "q3": 4500
    },
    "CDD": {
-    "n": 27,
-    "mediane": 2417,
+    "n": 26,
+    "mediane": 2408,
     "min": 504,
-    "max": 3750,
-    "q1": 2200,
-    "q3": 2708
+    "max": 3417,
+    "q1": 2175,
+    "q3": 2702
    },
    "Intérim": {
-    "n": 6,
-    "mediane": 4595,
+    "n": 7,
+    "mediane": 4792,
     "min": 2333,
     "max": 9167
    },
    "Alternance": {
-    "n": 5,
-    "mediane": 1325,
-    "min": 800,
+    "n": 6,
+    "mediane": 1276,
+    "min": 598,
     "max": 2200
    }
   },
   "hors_alternance": {
-   "n": 143,
+   "n": 146,
    "mediane": 3000,
    "min": 504,
    "max": 9167,
    "q1": 2500,
-   "q3": 4208
+   "q3": 4375
   },
   "unite": "salaire brut mensuel en euros (annuel ÷ durée en mois, horaire × 151,67 h)"
  },
@@ -483,12 +483,17 @@
   {
    "intitule": "Community manager (H/F)",
    "n": 21,
-   "pct": 3.7
+   "pct": 3.6
   },
   {
    "intitule": "Chef de projet digital (H/F)",
-   "n": 12,
-   "pct": 2.1
+   "n": 13,
+   "pct": 2.2
+  },
+  {
+   "intitule": "Chargé / Chargée marketing digital (H/F)",
+   "n": 6,
+   "pct": 1.0
   },
   {
    "intitule": "Manager H/F",
@@ -501,16 +506,6 @@
    "pct": 1.0
   },
   {
-   "intitule": "Chargé de marketing digital (H/F)",
-   "n": 5,
-   "pct": 0.9
-  },
-  {
-   "intitule": "Chargé / Chargée marketing digital (H/F)",
-   "n": 5,
-   "pct": 0.9
-  },
-  {
    "intitule": "DIRECTEUR / DIRECTRICE COMMUNICATION ET MARKETING DIGITAL (H/F)",
    "n": 5,
    "pct": 0.9
@@ -521,31 +516,36 @@
    "pct": 0.9
   },
   {
-   "intitule": "Responsable Marketing Digital (H/F)",
+   "intitule": "Chargé de Marketing Digital H/F",
    "n": 4,
    "pct": 0.7
   },
   {
-   "intitule": "Chargé de Communication Digitale H/F",
+   "intitule": "Chef de projet Marketing Digital (F/H)",
    "n": 4,
    "pct": 0.7
+  },
+  {
+   "intitule": "Assistant / Assistante community manager (H/F)",
+   "n": 3,
+   "pct": 0.5
   }
  ],
  "metiers": [
   {
    "metier": "Marketing et communication digitale (généraliste)",
-   "n": 141,
-   "pct": 24.6,
+   "n": 140,
+   "pct": 24.0,
    "intitules": [
     "Chargé / Chargée marketing digital (H/F)",
     "DIRECTEUR / DIRECTRICE COMMUNICATION ET MARKETING DIGITAL (H/F)",
-    "Responsable Marketing Digital (H/F)"
+    "Chef de projet communication (H/F)"
    ],
-   "alternance_pct": 36.9,
-   "cdi_pct": 39.0,
+   "alternance_pct": 37.9,
+   "cdi_pct": 39.3,
    "salaire": {
     "n": 38,
-    "mediane": 2955,
+    "mediane": 2934,
     "min": 504,
     "max": 9167,
     "q1": 2500,
@@ -554,85 +554,85 @@
    "top_outils": [
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 47.5
+     "pct": 47.1
     },
     {
      "terme": "Vidéo / montage / Reels",
-     "pct": 43.3
+     "pct": 44.3
     },
     {
      "terme": "Création de contenu",
-     "pct": 37.6
+     "pct": 40.0
     },
     {
-     "terme": "Rédaction / copywriting",
-     "pct": 35.5
+     "terme": "Emailing / newsletters",
+     "pct": 35.7
     },
     {
      "terme": "Veille",
-     "pct": 34.8
+     "pct": 35.7
     }
    ]
   },
   {
    "metier": "Community manager / social media",
-   "n": 136,
-   "pct": 23.7,
+   "n": 139,
+   "pct": 23.8,
    "intitules": [
     "Community manager (H/F)",
     "Manager H/F",
     "Social Media Manager (H/F)"
    ],
-   "alternance_pct": 34.6,
-   "cdi_pct": 36.0,
+   "alternance_pct": 33.1,
+   "cdi_pct": 36.7,
    "salaire": {
     "n": 27,
     "mediane": 2450,
-    "min": 890,
+    "min": 1125,
     "max": 5667,
-    "q1": 2083,
+    "q1": 2250,
     "q3": 3000
    },
    "top_outils": [
     {
      "terme": "Vidéo / montage / Reels",
-     "pct": 50.0
+     "pct": 50.4
     },
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 46.3
+     "pct": 44.6
     },
     {
      "terme": "Influence / partenariats",
-     "pct": 40.4
+     "pct": 41.7
     },
     {
      "terme": "Création de contenu",
-     "pct": 39.0
+     "pct": 38.8
     },
     {
      "terme": "Instagram",
-     "pct": 36.8
+     "pct": 38.1
     }
    ]
   },
   {
    "metier": "Chef de projet / produit digital",
-   "n": 102,
-   "pct": 17.8,
+   "n": 107,
+   "pct": 18.4,
    "intitules": [
     "Chef de projet digital (H/F)",
     "CHEF DE PROJET DIGITAL (H/F)",
-    "Chef de projet Web (H/F)"
+    "Chef de Projet Marketing Digital - CDD de remplacement 3 mois H/F"
    ],
-   "alternance_pct": 1.0,
-   "cdi_pct": 57.8,
+   "alternance_pct": 0.9,
+   "cdi_pct": 56.1,
    "salaire": {
-    "n": 25,
-    "mediane": 4398,
+    "n": 28,
+    "mediane": 4449,
     "min": 1864,
     "max": 9167,
-    "q1": 2617,
+    "q1": 2797,
     "q3": 5417
    },
    "top_outils": [
@@ -642,15 +642,15 @@
     },
     {
      "terme": "Pack Office (Excel, PowerPoint)",
-     "pct": 35.3
+     "pct": 33.6
     },
     {
      "terme": "IA / IA générative",
-     "pct": 23.5
+     "pct": 27.1
     },
     {
      "terme": "Influence / partenariats",
-     "pct": 22.5
+     "pct": 24.3
     },
     {
      "terme": "Rédaction / copywriting",
@@ -660,139 +660,139 @@
   },
   {
    "metier": "Traffic manager / acquisition",
-   "n": 75,
-   "pct": 13.1,
+   "n": 78,
+   "pct": 13.4,
    "intitules": [
     "Growth hacker (H/F)",
     "Responsable Communication Digitale & Acquisition Santé Bien-être (F/H)",
     "Traffic Manager (H-F) (H/F)"
    ],
-   "alternance_pct": 33.3,
-   "cdi_pct": 60.0,
+   "alternance_pct": 32.1,
+   "cdi_pct": 61.5,
    "salaire": {
     "n": 19,
     "mediane": 3333,
-    "min": 2333,
+    "min": 2200,
     "max": 5833,
-    "q1": 2867,
+    "q1": 2800,
     "q3": 4167
    },
    "top_outils": [
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 78.7
+     "pct": 79.5
     },
     {
      "terme": "Google Ads / SEA",
-     "pct": 53.3
+     "pct": 55.1
     },
     {
      "terme": "SEO",
-     "pct": 45.3
-    },
-    {
-     "terme": "Growth marketing",
-     "pct": 38.7
+     "pct": 51.3
     },
     {
      "terme": "Meta Ads / publicité sociale",
-     "pct": 37.3
+     "pct": 39.7
+    },
+    {
+     "terme": "Growth marketing",
+     "pct": 38.5
     }
    ]
   },
   {
    "metier": "E-commerce / marketplace",
-   "n": 64,
-   "pct": 11.1,
+   "n": 66,
+   "pct": 11.3,
    "intitules": [
     "Responsable e-commerce (H/F)",
     "Commerce #ADE10095 (H/F)",
-    "CHEF DE PROJET e-Commerce (H/F)"
+    "Release Manager E-commerce Expert Freelance - +10 ans - Freelance (H/F)"
    ],
-   "alternance_pct": 18.8,
-   "cdi_pct": 51.6,
+   "alternance_pct": 18.2,
+   "cdi_pct": 51.5,
    "salaire": {
-    "n": 18,
-    "mediane": 2704,
+    "n": 19,
+    "mediane": 2708,
     "min": 1897,
     "max": 7500,
-    "q1": 2281,
-    "q3": 3354
+    "q1": 2292,
+    "q3": 3333
    },
    "top_outils": [
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 51.6
+     "pct": 50.0
     },
     {
      "terme": "SEO",
-     "pct": 42.2
+     "pct": 42.4
     },
     {
      "terme": "Veille",
-     "pct": 35.9
+     "pct": 34.8
     },
     {
      "terme": "Pack Office (Excel, PowerPoint)",
-     "pct": 32.8
+     "pct": 33.3
     },
     {
      "terme": "WordPress / Shopify / CMS",
-     "pct": 29.7
+     "pct": 30.3
     }
    ]
   },
   {
    "metier": "Contenu / rédaction web",
-   "n": 26,
-   "pct": 4.5,
+   "n": 25,
+   "pct": 4.3,
    "intitules": [
     "Manager H/F",
     "Responsable Communication & Création de Contenus (H/F)",
     "Chef de projet IT données produit - Freelance (H/F)"
    ],
-   "alternance_pct": 15.4,
-   "cdi_pct": 65.4,
+   "alternance_pct": 16.0,
+   "cdi_pct": 64.0,
    "salaire": {
-    "n": 5,
-    "mediane": 2375,
+    "n": 4,
+    "mediane": 2232,
     "min": 2000,
     "max": 5833
    },
    "top_outils": [
     {
      "terme": "Création de contenu",
-     "pct": 57.7
+     "pct": 60.0
     },
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 50.0
-    },
-    {
-     "terme": "IA / IA générative",
-     "pct": 42.3
+     "pct": 48.0
     },
     {
      "terme": "Vidéo / montage / Reels",
-     "pct": 42.3
+     "pct": 40.0
     },
     {
-     "terme": "Pack Office (Excel, PowerPoint)",
-     "pct": 38.5
+     "terme": "IA / IA générative",
+     "pct": 40.0
+    },
+    {
+     "terme": "Premiere Pro / After Effects / Final Cut",
+     "pct": 36.0
     }
    ]
   },
   {
    "metier": "SEO / référencement",
-   "n": 20,
-   "pct": 3.5,
+   "n": 18,
+   "pct": 3.1,
    "intitules": [
-    "RESPONSABLE WEB & PERFORMANCE - H/F",
-    "Chargé de référencement (H/F)",
-    "Chargé de Référencement (H/F)"
+    "WOLD I CONSULTANT SEO PART TIME URGENT  - Freelance (H/F)",
+    "Spécialiste SEO (H/F)",
+    "Chargé de référencement (H/F)"
    ],
-   "alternance_pct": 10.0,
-   "cdi_pct": 65.0,
+   "alternance_pct": 11.1,
+   "cdi_pct": 55.6,
    "salaire": {
     "n": 6,
     "mediane": 3042,
@@ -802,23 +802,23 @@
    "top_outils": [
     {
      "terme": "SEO",
-     "pct": 70.0
+     "pct": 66.7
     },
     {
      "terme": "GEO (optimisation pour moteurs d'IA)",
-     "pct": 60.0
+     "pct": 50.0
     },
     {
      "terme": "IA / IA générative",
-     "pct": 60.0
+     "pct": 50.0
     },
     {
      "terme": "Reporting / KPI / analyse",
-     "pct": 60.0
+     "pct": 50.0
     },
     {
      "terme": "Google Analytics / GA4",
-     "pct": 45.0
+     "pct": 38.9
     }
    ]
   },
@@ -853,11 +853,11 @@
      "pct": 60.0
     },
     {
-     "terme": "Marketing automation",
+     "terme": "Automatisation / no-code",
      "pct": 50.0
     },
     {
-     "terme": "Automatisation / no-code",
+     "terme": "Marketing automation",
      "pct": 50.0
     }
    ]
@@ -869,260 +869,260 @@
     "terme": "Reporting / KPI / analyse",
     "categorie": "Compétences métier",
     "n": 317,
-    "pct": 55.2,
+    "pct": 54.4,
     "vu_en_formation": true
    },
    {
     "terme": "Gestion de projet / coordination",
     "categorie": "Compétences métier",
     "n": 218,
-    "pct": 38.0,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Veille",
-    "categorie": "Compétences métier",
-    "n": 172,
-    "pct": 30.0,
+    "pct": 37.4,
     "vu_en_formation": true
    },
    {
     "terme": "Vidéo / montage / Reels",
     "categorie": "Compétences métier",
-    "n": 171,
-    "pct": 29.8,
+    "n": 173,
+    "pct": 29.7,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Veille",
+    "categorie": "Compétences métier",
+    "n": 173,
+    "pct": 29.7,
     "vu_en_formation": true
    },
    {
     "terme": "Pack Office (Excel, PowerPoint)",
     "categorie": "CRM, CMS et gestion",
-    "n": 164,
-    "pct": 28.6,
+    "n": 169,
+    "pct": 29.0,
     "vu_en_formation": true
    },
    {
     "terme": "Rédaction / copywriting",
     "categorie": "Compétences métier",
-    "n": 161,
-    "pct": 28.0,
+    "n": 164,
+    "pct": 28.1,
     "vu_en_formation": true
    },
    {
     "terme": "Influence / partenariats",
     "categorie": "Compétences métier",
-    "n": 154,
-    "pct": 26.8,
+    "n": 159,
+    "pct": 27.3,
     "vu_en_formation": false
    },
    {
     "terme": "Création de contenu",
     "categorie": "Compétences métier",
-    "n": 150,
-    "pct": 26.1,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "SEO",
-    "categorie": "Publicité et analytics",
-    "n": 149,
-    "pct": 26.0,
+    "n": 154,
+    "pct": 26.4,
     "vu_en_formation": true
    },
    {
     "terme": "IA / IA générative",
     "categorie": "IA et automatisation",
-    "n": 145,
-    "pct": 25.3,
+    "n": 153,
+    "pct": 26.2,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "SEO",
+    "categorie": "Publicité et analytics",
+    "n": 152,
+    "pct": 26.1,
     "vu_en_formation": true
    },
    {
     "terme": "Événementiel",
     "categorie": "Compétences métier",
-    "n": 137,
-    "pct": 23.9,
+    "n": 139,
+    "pct": 23.8,
     "vu_en_formation": true
    },
    {
     "terme": "Anglais",
     "categorie": "Compétences métier",
-    "n": 130,
-    "pct": 22.6,
+    "n": 131,
+    "pct": 22.5,
     "vu_en_formation": true
    },
    {
     "terme": "Créativité",
     "categorie": "Compétences métier",
-    "n": 124,
+    "n": 126,
     "pct": 21.6,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Stratégie social media",
-    "categorie": "Compétences métier",
-    "n": 110,
-    "pct": 19.2,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Premiere Pro / After Effects / Final Cut",
-    "categorie": "Création visuelle et vidéo",
-    "n": 106,
-    "pct": 18.5,
     "vu_en_formation": true
    },
    {
     "terme": "Emailing / newsletters",
     "categorie": "Publicité et analytics",
-    "n": 103,
-    "pct": 17.9,
+    "n": 108,
+    "pct": 18.5,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Premiere Pro / After Effects / Final Cut",
+    "categorie": "Création visuelle et vidéo",
+    "n": 108,
+    "pct": 18.5,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Stratégie social media",
+    "categorie": "Compétences métier",
+    "n": 108,
+    "pct": 18.5,
     "vu_en_formation": true
    },
    {
     "terme": "LinkedIn",
     "categorie": "Réseaux et plateformes",
     "n": 98,
-    "pct": 17.1,
+    "pct": 16.8,
     "vu_en_formation": true
    },
    {
     "terme": "HubSpot / CRM",
     "categorie": "CRM, CMS et gestion",
-    "n": 97,
-    "pct": 16.9,
+    "n": 93,
+    "pct": 16.0,
     "vu_en_formation": false
-   },
-   {
-    "terme": "Google Ads / SEA",
-    "categorie": "Publicité et analytics",
-    "n": 91,
-    "pct": 15.9,
-    "vu_en_formation": true
    },
    {
     "terme": "Google Analytics / GA4",
     "categorie": "Publicité et analytics",
-    "n": 91,
-    "pct": 15.9,
+    "n": 93,
+    "pct": 16.0,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Google Ads / SEA",
+    "categorie": "Publicité et analytics",
+    "n": 92,
+    "pct": 15.8,
     "vu_en_formation": true
    },
    {
     "terme": "Instagram",
     "categorie": "Réseaux et plateformes",
-    "n": 86,
-    "pct": 15.0,
+    "n": 89,
+    "pct": 15.3,
     "vu_en_formation": true
    },
    {
     "terme": "TikTok",
     "categorie": "Réseaux et plateformes",
-    "n": 81,
-    "pct": 14.1,
+    "n": 85,
+    "pct": 14.6,
     "vu_en_formation": true
    },
    {
     "terme": "Calendrier / ligne éditoriale",
     "categorie": "Compétences métier",
-    "n": 75,
-    "pct": 13.1,
+    "n": 78,
+    "pct": 13.4,
     "vu_en_formation": true
    },
    {
     "terme": "WordPress / Shopify / CMS",
     "categorie": "CRM, CMS et gestion",
-    "n": 75,
-    "pct": 13.1,
+    "n": 73,
+    "pct": 12.5,
     "vu_en_formation": true
    },
    {
     "terme": "Relation client / SAV",
     "categorie": "Compétences métier",
-    "n": 72,
-    "pct": 12.5,
+    "n": 71,
+    "pct": 12.2,
     "vu_en_formation": true
    },
    {
     "terme": "Facebook",
     "categorie": "Réseaux et plateformes",
-    "n": 68,
-    "pct": 11.8,
+    "n": 70,
+    "pct": 12.0,
     "vu_en_formation": true
    },
    {
     "terme": "Meta Ads / publicité sociale",
     "categorie": "Publicité et analytics",
-    "n": 67,
-    "pct": 11.7,
+    "n": 70,
+    "pct": 12.0,
     "vu_en_formation": true
    },
    {
     "terme": "Automatisation / no-code",
     "categorie": "IA et automatisation",
-    "n": 67,
+    "n": 68,
     "pct": 11.7,
     "vu_en_formation": true
    },
    {
     "terme": "Suite Adobe (Photoshop, Illustrator…)",
     "categorie": "Création visuelle et vidéo",
-    "n": 65,
+    "n": 66,
     "pct": 11.3,
     "vu_en_formation": true
    },
    {
     "terme": "Canva",
     "categorie": "Création visuelle et vidéo",
-    "n": 55,
+    "n": 56,
     "pct": 9.6,
     "vu_en_formation": true
    },
    {
     "terme": "Modération / e-réputation",
     "categorie": "Compétences métier",
-    "n": 49,
-    "pct": 8.5,
+    "n": 54,
+    "pct": 9.3,
     "vu_en_formation": true
    },
    {
     "terme": "GEO (optimisation pour moteurs d'IA)",
     "categorie": "IA et automatisation",
-    "n": 45,
-    "pct": 7.8,
+    "n": 44,
+    "pct": 7.5,
     "vu_en_formation": true
    },
    {
     "terme": "Growth marketing",
     "categorie": "Compétences métier",
     "n": 41,
-    "pct": 7.1,
-    "vu_en_formation": false
-   },
-   {
-    "terme": "Test A/B / optimisation de conversion",
-    "categorie": "Publicité et analytics",
-    "n": 32,
-    "pct": 5.6,
+    "pct": 7.0,
     "vu_en_formation": false
    },
    {
     "terme": "CapCut",
     "categorie": "Création visuelle et vidéo",
-    "n": 31,
-    "pct": 5.4,
+    "n": 35,
+    "pct": 6.0,
     "vu_en_formation": true
    },
    {
     "terme": "Data et BI (Looker Studio, Power BI, SQL)",
     "categorie": "Publicité et analytics",
-    "n": 31,
-    "pct": 5.4,
+    "n": 34,
+    "pct": 5.8,
     "vu_en_formation": false
    },
    {
     "terme": "YouTube",
     "categorie": "Réseaux et plateformes",
-    "n": 31,
-    "pct": 5.4,
+    "n": 33,
+    "pct": 5.7,
     "vu_en_formation": true
+   },
+   {
+    "terme": "Test A/B / optimisation de conversion",
+    "categorie": "Publicité et analytics",
+    "n": 27,
+    "pct": 4.6,
+    "vu_en_formation": false
    },
    {
     "terme": "ChatGPT et outils d'IA",
@@ -1134,48 +1134,48 @@
    {
     "terme": "Marketing automation",
     "categorie": "CRM, CMS et gestion",
-    "n": 25,
-    "pct": 4.4,
+    "n": 23,
+    "pct": 3.9,
     "vu_en_formation": false
    },
    {
     "terme": "Display / programmatique",
     "categorie": "Publicité et analytics",
     "n": 20,
-    "pct": 3.5,
+    "pct": 3.4,
     "vu_en_formation": false
    },
    {
     "terme": "Meta Business Suite",
     "categorie": "Réseaux et plateformes",
-    "n": 17,
-    "pct": 3.0,
+    "n": 15,
+    "pct": 2.6,
+    "vu_en_formation": false
+   },
+   {
+    "terme": "Google Tag Manager",
+    "categorie": "Publicité et analytics",
+    "n": 14,
+    "pct": 2.4,
     "vu_en_formation": false
    },
    {
     "terme": "Pinterest",
     "categorie": "Réseaux et plateformes",
     "n": 13,
-    "pct": 2.3,
-    "vu_en_formation": true
-   },
-   {
-    "terme": "Google Tag Manager",
-    "categorie": "Publicité et analytics",
-    "n": 13,
-    "pct": 2.3,
-    "vu_en_formation": false
-   },
-   {
-    "terme": "Notion / Trello / Asana",
-    "categorie": "CRM, CMS et gestion",
-    "n": 8,
-    "pct": 1.4,
+    "pct": 2.2,
     "vu_en_formation": true
    },
    {
     "terme": "Figma",
     "categorie": "Création visuelle et vidéo",
+    "n": 8,
+    "pct": 1.4,
+    "vu_en_formation": true
+   },
+   {
+    "terme": "Notion / Trello / Asana",
+    "categorie": "CRM, CMS et gestion",
     "n": 7,
     "pct": 1.2,
     "vu_en_formation": true
@@ -1228,90 +1228,95 @@
    {
     "terme": "Influence / partenariats",
     "categorie": "Compétences métier",
-    "n": 154,
-    "pct": 26.8,
+    "n": 159,
+    "pct": 27.3,
     "vu_en_formation": false
    },
    {
     "terme": "HubSpot / CRM",
     "categorie": "CRM, CMS et gestion",
-    "n": 97,
-    "pct": 16.9,
+    "n": 93,
+    "pct": 16.0,
     "vu_en_formation": false
    },
    {
     "terme": "Growth marketing",
     "categorie": "Compétences métier",
     "n": 41,
-    "pct": 7.1,
-    "vu_en_formation": false
-   },
-   {
-    "terme": "Test A/B / optimisation de conversion",
-    "categorie": "Publicité et analytics",
-    "n": 32,
-    "pct": 5.6,
+    "pct": 7.0,
     "vu_en_formation": false
    },
    {
     "terme": "Data et BI (Looker Studio, Power BI, SQL)",
     "categorie": "Publicité et analytics",
-    "n": 31,
-    "pct": 5.4,
+    "n": 34,
+    "pct": 5.8,
+    "vu_en_formation": false
+   },
+   {
+    "terme": "Test A/B / optimisation de conversion",
+    "categorie": "Publicité et analytics",
+    "n": 27,
+    "pct": 4.6,
     "vu_en_formation": false
    },
    {
     "terme": "Marketing automation",
     "categorie": "CRM, CMS et gestion",
-    "n": 25,
-    "pct": 4.4,
+    "n": 23,
+    "pct": 3.9,
     "vu_en_formation": false
    },
    {
     "terme": "Display / programmatique",
     "categorie": "Publicité et analytics",
     "n": 20,
-    "pct": 3.5,
+    "pct": 3.4,
     "vu_en_formation": false
    },
    {
     "terme": "Meta Business Suite",
     "categorie": "Réseaux et plateformes",
-    "n": 17,
-    "pct": 3.0,
+    "n": 15,
+    "pct": 2.6,
     "vu_en_formation": false
    }
   ],
   "api_competences": [
    {
-    "libelle": "Optimiser la visibilité des publications sur les réseaux sociaux",
-    "n": 29,
+    "libelle": "Animer un réseau, une communauté",
+    "n": 30,
     "pct": 5.1
    },
    {
-    "libelle": "Concevoir des supports de communication et d'image",
-    "n": 27,
-    "pct": 4.7
-   },
-   {
-    "libelle": "Animer un réseau, une communauté",
-    "n": 26,
-    "pct": 4.5
+    "libelle": "Optimiser la visibilité des publications sur les réseaux sociaux",
+    "n": 30,
+    "pct": 5.1
    },
    {
     "libelle": "Analyser des échanges communautaires en ligne",
-    "n": 25,
-    "pct": 4.4
+    "n": 29,
+    "pct": 5.0
+   },
+   {
+    "libelle": "Concevoir des supports de communication et d'image",
+    "n": 28,
+    "pct": 4.8
    },
    {
     "libelle": "Mettre en place des solutions d'amélioration de la performance",
-    "n": 15,
-    "pct": 2.6
+    "n": 16,
+    "pct": 2.7
    },
    {
     "libelle": "Identifier, traiter une demande client",
+    "n": 16,
+    "pct": 2.7
+   },
+   {
+    "libelle": "Réaliser des enquêtes et des sondages en ligne",
     "n": 13,
-    "pct": 2.3
+    "pct": 2.2
    },
    {
     "libelle": "Mettre en oeuvre des actions de communication",
@@ -1324,61 +1329,56 @@
     "pct": 1.9
    },
    {
-    "libelle": "Marketing des réseaux sociaux",
-    "n": 11,
-    "pct": 1.9
-   },
-   {
     "libelle": "Effectuer un reporting régulier à la hiérarchie",
     "n": 11,
     "pct": 1.9
    },
    {
-    "libelle": "Rédiger le contenu d'un support de communication",
-    "n": 10,
-    "pct": 1.7
+    "libelle": "Marketing des réseaux sociaux",
+    "n": 11,
+    "pct": 1.9
    },
    {
-    "libelle": "Réaliser des actions de relation publique, de diffusion et de promotion de l'information",
-    "n": 10,
-    "pct": 1.7
+    "libelle": "Veiller à la cohérence de l'image de l'entreprise sur l'ensemble des déclinaisons de la communication et des supports (éditorial, Web, Intranet, événements, médias, réseaux sociaux)",
+    "n": 11,
+    "pct": 1.9
    }
   ],
   "api_qualites": [
    {
-    "libelle": "Etre force de proposition",
-    "n": 37,
-    "pct": 6.4
+    "libelle": "Organiser son travail selon les priorités et les objectifs",
+    "n": 41,
+    "pct": 7.0
    },
    {
-    "libelle": "Organiser son travail selon les priorités et les objectifs",
-    "n": 36,
-    "pct": 6.3
+    "libelle": "Etre force de proposition",
+    "n": 40,
+    "pct": 6.9
    },
    {
     "libelle": "Faire preuve de créativité, d'inventivité",
-    "n": 28,
-    "pct": 4.9
+    "n": 29,
+    "pct": 5.0
+   },
+   {
+    "libelle": "Faire preuve d'autonomie",
+    "n": 23,
+    "pct": 3.9
+   },
+   {
+    "libelle": "Faire preuve de rigueur et de précision",
+    "n": 21,
+    "pct": 3.6
    },
    {
     "libelle": "Avoir l'esprit d'équipe",
     "n": 21,
-    "pct": 3.7
-   },
-   {
-    "libelle": "Faire preuve d'autonomie",
-    "n": 20,
-    "pct": 3.5
-   },
-   {
-    "libelle": "Faire preuve de rigueur et de précision",
-    "n": 20,
-    "pct": 3.5
+    "pct": 3.6
    },
    {
     "libelle": "Faire preuve de leadership",
-    "n": 8,
-    "pct": 1.4
+    "n": 9,
+    "pct": 1.5
    },
    {
     "libelle": "Faire preuve de réactivité",
@@ -1400,173 +1400,173 @@
  },
  "mouvement": {
   "recent_vs_ancien": {
-   "n_recent": 486,
-   "n_ancien": 88,
-   "seuil": "2026-11-22",
+   "n_recent": 499,
+   "n_ancien": 84,
+   "seuil": "2026-11-23",
    "lignes": [
     {
      "terme": "Gestion de projet / coordination",
-     "pct_recent": 39.9,
-     "pct_ancien": 27.3,
-     "ecart": 12.6,
+     "pct_recent": 39.1,
+     "pct_ancien": 27.4,
+     "ecart": 11.7,
      "n": 218
     },
     {
      "terme": "Anglais",
-     "pct_recent": 24.5,
-     "pct_ancien": 12.5,
-     "ecart": 12.0,
-     "n": 130
-    },
-    {
-     "terme": "Événementiel",
-     "pct_recent": 25.3,
-     "pct_ancien": 15.9,
-     "ecart": 9.4,
-     "n": 137
+     "pct_recent": 24.0,
+     "pct_ancien": 13.1,
+     "ecart": 10.9,
+     "n": 131
     },
     {
      "terme": "Rédaction / copywriting",
-     "pct_recent": 29.4,
-     "pct_ancien": 20.5,
-     "ecart": 8.9,
-     "n": 161
-    },
-    {
-     "terme": "Pack Office (Excel, PowerPoint)",
-     "pct_recent": 29.6,
-     "pct_ancien": 22.7,
-     "ecart": 6.9,
+     "pct_recent": 29.5,
+     "pct_ancien": 20.2,
+     "ecart": 9.3,
      "n": 164
     },
     {
-     "terme": "Growth marketing",
-     "pct_recent": 8.0,
-     "pct_ancien": 2.3,
-     "ecart": 5.7,
-     "n": 41
+     "terme": "Événementiel",
+     "pct_recent": 24.8,
+     "pct_ancien": 17.9,
+     "ecart": 6.9,
+     "n": 139
+    },
+    {
+     "terme": "Pack Office (Excel, PowerPoint)",
+     "pct_recent": 29.9,
+     "pct_ancien": 23.8,
+     "ecart": 6.1,
+     "n": 169
     },
     {
      "terme": "Vidéo / montage / Reels",
-     "pct_recent": 30.7,
+     "pct_recent": 30.5,
      "pct_ancien": 25.0,
-     "ecart": 5.7,
-     "n": 171
+     "ecart": 5.5,
+     "n": 173
+    },
+    {
+     "terme": "Growth marketing",
+     "pct_recent": 7.8,
+     "pct_ancien": 2.4,
+     "ecart": 5.4,
+     "n": 41
     },
     {
      "terme": "Canva",
-     "pct_recent": 10.1,
-     "pct_ancien": 6.8,
-     "ecart": 3.3,
-     "n": 55
-    },
-    {
-     "terme": "ChatGPT et outils d'IA",
-     "pct_recent": 4.9,
-     "pct_ancien": 2.3,
-     "ecart": 2.6,
-     "n": 26
-    },
-    {
-     "terme": "Marketing automation",
-     "pct_recent": 4.7,
-     "pct_ancien": 2.3,
-     "ecart": 2.4,
-     "n": 25
-    },
-    {
-     "terme": "Data et BI (Looker Studio, Power BI, SQL)",
-     "pct_recent": 5.8,
-     "pct_ancien": 3.4,
-     "ecart": 2.4,
-     "n": 31
+     "pct_recent": 10.2,
+     "pct_ancien": 6.0,
+     "ecart": 4.2,
+     "n": 56
     },
     {
      "terme": "Reporting / KPI / analyse",
-     "pct_recent": 55.6,
-     "pct_ancien": 53.4,
-     "ecart": 2.2,
+     "pct_recent": 54.9,
+     "pct_ancien": 51.2,
+     "ecart": 3.7,
      "n": 317
     },
     {
-     "terme": "TikTok",
-     "pct_recent": 14.4,
-     "pct_ancien": 12.5,
-     "ecart": 1.9,
-     "n": 81
+     "terme": "IA / IA générative",
+     "pct_recent": 26.7,
+     "pct_ancien": 23.8,
+     "ecart": 2.9,
+     "n": 153
     },
     {
-     "terme": "Création de contenu",
-     "pct_recent": 26.3,
-     "pct_ancien": 25.0,
-     "ecart": 1.3,
-     "n": 150
-    },
-    {
-     "terme": "Veille",
-     "pct_recent": 30.0,
-     "pct_ancien": 29.5,
-     "ecart": 0.5,
-     "n": 172
+     "terme": "Data et BI (Looker Studio, Power BI, SQL)",
+     "pct_recent": 6.2,
+     "pct_ancien": 3.6,
+     "ecart": 2.6,
+     "n": 34
     },
     {
      "terme": "Automatisation / no-code",
-     "pct_recent": 11.7,
-     "pct_ancien": 11.4,
-     "ecart": 0.3,
-     "n": 67
+     "pct_recent": 12.0,
+     "pct_ancien": 9.5,
+     "ecart": 2.5,
+     "n": 68
     },
     {
-     "terme": "Influence / partenariats",
-     "pct_recent": 26.7,
-     "pct_ancien": 27.3,
-     "ecart": -0.6,
-     "n": 154
-    },
-    {
-     "terme": "IA / IA générative",
-     "pct_recent": 25.1,
-     "pct_ancien": 26.1,
-     "ecart": -1.0,
-     "n": 145
+     "terme": "ChatGPT et outils d'IA",
+     "pct_recent": 4.8,
+     "pct_ancien": 2.4,
+     "ecart": 2.4,
+     "n": 26
     },
     {
      "terme": "GEO (optimisation pour moteurs d'IA)",
-     "pct_recent": 7.6,
-     "pct_ancien": 9.1,
-     "ecart": -1.5,
-     "n": 45
+     "pct_recent": 7.8,
+     "pct_ancien": 6.0,
+     "ecart": 1.8,
+     "n": 44
+    },
+    {
+     "terme": "Marketing automation",
+     "pct_recent": 4.2,
+     "pct_ancien": 2.4,
+     "ecart": 1.8,
+     "n": 23
+    },
+    {
+     "terme": "TikTok",
+     "pct_recent": 14.8,
+     "pct_ancien": 13.1,
+     "ecart": 1.7,
+     "n": 85
+    },
+    {
+     "terme": "Veille",
+     "pct_recent": 29.9,
+     "pct_ancien": 28.6,
+     "ecart": 1.3,
+     "n": 173
+    },
+    {
+     "terme": "Création de contenu",
+     "pct_recent": 26.5,
+     "pct_ancien": 26.2,
+     "ecart": 0.3,
+     "n": 154
     },
     {
      "terme": "Meta Ads / publicité sociale",
-     "pct_recent": 11.3,
-     "pct_ancien": 13.6,
-     "ecart": -2.3,
-     "n": 67
+     "pct_recent": 12.0,
+     "pct_ancien": 11.9,
+     "ecart": 0.1,
+     "n": 70
+    },
+    {
+     "terme": "Influence / partenariats",
+     "pct_recent": 27.3,
+     "pct_ancien": 27.4,
+     "ecart": -0.1,
+     "n": 159
     },
     {
      "terme": "SEO",
-     "pct_recent": 25.3,
-     "pct_ancien": 29.5,
-     "ecart": -4.2,
-     "n": 149
+     "pct_recent": 25.9,
+     "pct_ancien": 27.4,
+     "ecart": -1.5,
+     "n": 152
     }
    ],
    "avertissement": "Comparaison indicative : échantillons modestes, et une offre ancienne encore ouverte n'est pas représentative de toutes les offres passées."
   },
   "vs_releve_precedent": null,
-  "nb_releves": 6
+  "nb_releves": 7
  },
  "acteurs": {
   "recruteurs": [
    {
     "entreprise": "Collective.work",
-    "n": 66,
+    "n": 71,
     "type": "Employeur direct (présumé)",
     "lieux": [
      "34 - Montpellier",
-     "51 - Épernay",
-     "57 - Metz"
+     "35 - Rennes",
+     "44 - Nantes"
     ]
    },
    {
@@ -1581,7 +1581,7 @@
    },
    {
     "entreprise": "Michael Page",
-    "n": 13,
+    "n": 11,
     "type": "Intermédiaire (recrutement, école, formation)",
     "lieux": [
      "13 - Marseille 7e Arrondissement",
@@ -1591,7 +1591,7 @@
    },
    {
     "entreprise": "Forums Talents Handicap",
-    "n": 9,
+    "n": 10,
     "type": "Intermédiaire (recrutement, école, formation)",
     "lieux": [
      "01 - Saint-Laurent-sur-Saône",
@@ -1601,12 +1601,12 @@
    },
    {
     "entreprise": "Randstad professional",
-    "n": 7,
+    "n": 8,
     "type": "Intermédiaire (recrutement, école, formation)",
     "lieux": [
+     "13 - Marignane",
      "35 - Rennes",
-     "65 - Lourdes",
-     "69 - Lyon 1er Arrondissement"
+     "65 - Lourdes"
     ]
    },
    {
@@ -1627,16 +1627,6 @@
      "13 - Aix-en-Provence",
      "13 - Vitrolles",
      "59 - Lille"
-    ]
-   },
-   {
-    "entreprise": "AXA",
-    "n": 4,
-    "type": "Employeur direct (présumé)",
-    "lieux": [
-     "75 - Paris",
-     "92 - Nanterre",
-     "92 - Suresnes"
     ]
    },
    {
@@ -1686,7 +1676,7 @@
     "lieux": [
      "31 - Haute-Garonne",
      "33 - Gironde",
-     "94 - Val-de-Marne"
+     "63 - Puy-de-Dôme"
     ]
    },
    {
@@ -1696,24 +1686,6 @@
     "lieux": [
      "973 - Cayenne",
      "973 - Matoury"
-    ]
-   },
-   {
-    "entreprise": "Akanea",
-    "n": 2,
-    "type": "Employeur direct (présumé)",
-    "lieux": [
-     "31 - Blagnac",
-     "69 - Limonest"
-    ]
-   },
-   {
-    "entreprise": "ALENTA",
-    "n": 2,
-    "type": "Employeur direct (présumé)",
-    "lieux": [
-     "75 - Paris 8e Arrondissement",
-     "92 - Boulogne-Billancourt"
     ]
    },
    {
@@ -1731,6 +1703,14 @@
     "lieux": [
      "29 - Châteaulin",
      "69 - Bron"
+    ]
+   },
+   {
+    "entreprise": "Co-Efficience",
+    "n": 2,
+    "type": "Employeur direct (présumé)",
+    "lieux": [
+     "69 - Lyon 9e Arrondissement"
     ]
    },
    {
@@ -1793,13 +1773,29 @@
      "69 - Lyon",
      "69 - Lyon 9e Arrondissement"
     ]
+   },
+   {
+    "entreprise": "French Mush",
+    "n": 2,
+    "type": "Employeur direct (présumé)",
+    "lieux": [
+     "75 - Paris"
+    ]
+   },
+   {
+    "entreprise": "Groupama",
+    "n": 2,
+    "type": "Employeur direct (présumé)",
+    "lieux": [
+     "92 - Nanterre"
+    ]
    }
   ],
-  "n_recruteurs": 247,
-  "sans_employeur": 148,
+  "n_recruteurs": 256,
+  "sans_employeur": 149,
   "marche_cache": {
    "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
-   "date": "2026-12-22T12:22:56+00:00",
+   "date": "2026-12-23T11:58:30+00:00",
    "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z · siège dans le 63",
    "total": 330,
    "par_naf": {
@@ -2034,16 +2030,16 @@
      "publie_une_offre": false
     }
    ],
-   "exclus_opposition_diffusion": 207
+   "exclus_opposition_diffusion": 208
   }
  },
  "limites": [
-  "Photographie du 22/12/2026 : seules les offres déposées à France Travail (et ses partenaires) et encore ouvertes sont visibles. Ce n'est ni le total annuel ni l'ensemble du marché : beaucoup de recrutements ne passent jamais par une annonce.",
-  "Le tri par métier est automatique (mots de l'intitulé, puis de l'appellation). 1201 offres collectées sur 1775 ont été écartées (hors sujet, dont 168 annonces identiques répétées par un même recruteur) : une offre mal classée reste possible dans les deux sens.",
-  "Le salaire n'est affiché que dans 25.8 % des offres ; les moyennes ne reflètent que les employeurs qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
+  "Photographie du 23/12/2026 : seules les offres déposées à France Travail (et ses partenaires) et encore ouvertes sont visibles. Ce n'est ni le total annuel ni l'ensemble du marché : beaucoup de recrutements ne passent jamais par une annonce.",
+  "Le tri par métier est automatique (mots de l'intitulé, puis de l'appellation). 1209 offres collectées sur 1792 ont été écartées (hors sujet, dont 167 annonces identiques répétées par un même recruteur) : une offre mal classée reste possible dans les deux sens.",
+  "Le salaire n'est affiché que dans 26.1 % des offres ; les moyennes ne reflètent que les employeurs qui le publient. Les salaires d'alternance suivent une grille légale et sont séparés.",
   "Une même offre peut être republiée plusieurs fois, ou par plusieurs agences : les volumes peuvent être gonflés.",
   "Compétences, outils et télétravail sont détectés par mots-clés dans le texte des annonces : une mention n'est pas une exigence, et un outil non cité peut quand même être utilisé.",
-  "148 offres (25.8 %) n'indiquent pas l'employeur (annonces anonymisées).",
+  "149 offres (25.6 %) n'indiquent pas l'employeur (annonces anonymisées).",
   "Le classement « intermédiaire / employeur direct » est automatique (mots du nom) et à vérifier."
  ]
 }
