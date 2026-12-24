@@ -1,8 +1,8 @@
 {
- "date": "2026-12-23T11:58:30+00:00",
+ "date": "2026-12-24T12:04:27+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 73.12Z, 70.21Z",
- "exclus_opposition": 208,
+ "exclus_opposition": 209,
  "entreprises": [
   {
    "siren": "622044501",
